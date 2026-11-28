@@ -78,6 +78,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://cloud.tencent.com/developer/article/2791712 ；源码：https://github.com/CoderWanFeng/wanfeng-skills
 - 收录：2026-11-28
 
+### 网易《我用 WorkBuddy 做了个「小白解释器」Skill》（2026-11-29）
+在 WorkBuddy 里从 0 到 1 做出第一个 Skill 的完整流程：先调好一次性提示（一句专业定义 + 一句人话 + 一个小例子），再用 Skill Creator 固化成 SKILL.md，最后换新会话、选新技能试跑。
+
+- 亮点：把「什么值得做成 Skill」讲得很直白——同一类要求反复出现就该固化；并给出「去 AI 味」的具体约束（别用破折号、别三段式排太齐、允许带观点的大白话）和「风格嫁接」做法（把自己旧文丢进去提炼句式）。
+- 注意：自媒体写作视角的经验贴，Skill Creator 选下载量最高的版本即可，不必纠结。
+- 来源：https://www.163.com/dy/article/LCSIKQCN055616YL.html
+- 收录：2026-11-29
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -105,14 +113,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,365 ★
+### xiaohongshu-mcp（xpzouying） — 17,366 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-11-28
+- 更新：2026-11-29
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
@@ -128,3 +136,11 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：属平台治理口径，具体判定与申诉以小红书社区规范与官方公告为准，不要据此推断个案结果。
 - 来源：https://mp.weixin.qq.com/s?__biz=Mzg2MzA2ODUwMg==&mid=2247694828&idx=1&sn=6d5e859783642a73bc929f331b0c66ad&chksm=cfc020d8c542793c6423b2e45d73981ba3e4845fd1a6a8c3894e2e8c97676101371c97759c2d&scene=27
 - 收录：2026-11-28
+
+### 腾讯云《AI Skills 做小红书笔记的工作流：封面、标题、排版》（2026-11-28）
+把小红书笔记 Skill 拆成「读者 → 标题正文 → 图文分页 → 发布前核对」的链条，附一段可直接落成 SKILL.md 的排版提示词：封面 3:4 / 1080×1440、主标题 8–12 字、字体≤2 种、配色 60/30/10、每页只讲一个要点。
+
+- 亮点：给的是可验收的硬指标（缩到 50% 仍可读、封面文字不超画面 1/3、底部 150px 避遮挡），并把「事实核实」「素材授权」做成两层审核关卡，比只堆文案模板更能保证不翻车。
+- 注意：属于个人经验整理（作者署名 contentany），引用其提示词时建议按自己的品牌规范再改一轮。
+- 来源：https://cloud.tencent.com/developer/article/2796463
+- 收录：2026-11-29
