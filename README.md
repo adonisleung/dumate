@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-11-29 18:51（Asia/Shanghai）
+最近更新：2026-11-30 06:58（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 22 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 22 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 16 库 + 10 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 20 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 25 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 25 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 17 库 + 12 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 23 |
 
 ## 条目格式
 
@@ -26,6 +26,7 @@
 
 ## 更新日志
 
+- 2026-11-30 06:58：新增 12 条（skills 3 / mcp 3 / prompts 3 / community 3），刷新 51 条 Star；skills 为 anthropics/knowledge-work-plugins（Anthropic 官方）、cloudflare/security-audit-skill（Cloudflare 官方）、addyosmani/agent-skills；mcp 为 cloudflare/mcp（Cloudflare 官方，Code Mode 单入口）、vercel/next-devtools-mcp（Vercel 官方）、prometheus/prometheus-mcp-server（Prometheus 官方）；prompts 新增 HisMax/RedInk 与模板 11（虚拟模特换装）、模板 12（撕纸分层叠加）；community 3 条为掘金 Code Mode 实测（11-27）、启元机器人 × 小红书机器人 IP 大赛与 PrimeStore 技能商店（11-28）、掘金招聘 Agent 工具越权注入实验（11-20）。本轮未用「官方大发布」例外。
 - 2026-11-29 18:51：新增 1 条、刷新 53 条 Star（skills 21 / mcp 21 / prompts 10 / community 1）；当日 06:30 轮已用 11 条新增配额，按「每类每日 ≤3、合计每日 ≤12、当日合计最多 13」的规则，本轮仅剩 community 1 个名额，故 skills / mcp / prompts 三类不再新增；新增 1 条为小红书小工具官方「复制口令让 AI 按 SKILL.md 开发送审」流程（11-28，附官方容器文档）。本轮未用「官方大发布」例外。
 - 2026-11-29 06:35：新增 11 条（skills 3 / mcp 3 / prompts 3 / community 2），刷新 44 条 Star；skills 为 mattpocock/skills、EveryInc/compound-engineering-plugin（官方团队维护）、Graphify-Labs/graphify；mcp 为 PrefectHQ/fastmcp（Prefect 官方）、apify/apify-mcp-server（Apify 官方）、czlonkowski/n8n-mcp；prompts 新增 wuyoscar/GPT-Image2-Skill、shanliuling/dsh-image-gen 与模板 10（六格编辑部讽刺漫画）；community 2 条为腾讯云小红书笔记 Skill 工作流（11-28）与 WorkBuddy「小白解释器」教程（11-29）。本轮未用「官方大发布」例外。
 - 2026-11-28 18:30：新增 11 条（skills 3 / mcp 3 / prompts 2 / community 3），刷新 36 条 Star；新增以官方来源为主（anthropics/claude-plugins-official、google-labs-code/stitch-skills、github/awesome-copilot、googleapis/mcp-toolbox、modelcontextprotocol/inspector），另补 MCP 总索引 punkpeye/awesome-mcp-servers、跨模型提示词 skill 与 1 个新中式茶饮海报模板，社区 3 条为 SkillHub 上架案例、WorkBuddy 触发机制与小红书 11-27 AIGC 治理披露。
