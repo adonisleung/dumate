@@ -113,7 +113,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,366 ★
+### xiaohongshu-mcp（xpzouying） — 17,378 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
@@ -143,4 +143,12 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 亮点：给的是可验收的硬指标（缩到 50% 仍可读、封面文字不超画面 1/3、底部 150px 避遮挡），并把「事实核实」「素材授权」做成两层审核关卡，比只堆文案模板更能保证不翻车。
 - 注意：属于个人经验整理（作者署名 contentany），引用其提示词时建议按自己的品牌规范再改一轮。
 - 来源：https://cloud.tencent.com/developer/article/2796463
+- 收录：2026-11-29
+
+### 小红书小工具「复制口令让 AI 按 SKILL.md 干活」（2026-11-28）
+官方把小工具开发写成一条 Skill 路径：复制上传页给的完整改写口令，让 AI 助手加载对应版本的 Skill，严格按 SKILL.md 完成开发、兼容处理、校验与打包；还允许把账号的小工具管理权限开放给第三方 Agent，在 Agent 里跑完开发、测试、真机预览、上传与审核状态查询。
+
+- 亮点：容器那堆硬约束（资源必须全量打包、不得请求外部服务、ES2017 + Chrome/WebView 61 双兼容、禁用 localStorage / Service Worker）已经固化进 Skill，不用逐条啃文档；版本判断给了一行 `Math.floor(buildVersion / 1000)`，并明确末 3 位是编译序号要忽略、拿不到版本只能记「版本未知」。
+- 注意：AI 文本生成、云存储与排行榜仍是内测加白；`postNote` 的成功回调只代表发布页被唤起，不代表过审，不能当强一致状态；已接入关注弹窗的小工具须在 2026-11-30 24:00 前更新包移除该调用。
+- 来源：https://blog.csdn.net/zx950401/article/details/171552505（2026-11-28）；官方容器文档：https://miniapp-sandbox.xiaohongshu.com/minitool/doc
 - 收录：2026-11-29
