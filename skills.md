@@ -6,7 +6,7 @@
 
 ## 官方与高星
 
-### anthropics/skills — 201,911 ★
+### anthropics/skills — 202,094 ★
 Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx / xlsx）开源，附 skill 规范与模板。
 
 - 亮点：可直接当作 skill 写法参考；官方维护，兼容性最好。
@@ -14,7 +14,7 @@ Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### obra/superpowers — 329,076 ★
+### obra/superpowers — 329,403 ★
 agentic 技能框架与软件开发方法论。
 
 - 亮点：`/brainstorm` → `/write-plan` → `/execute-plan` 三段式，强制先问清需求再动手。
@@ -22,7 +22,7 @@ agentic 技能框架与软件开发方法论。
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### VoltAgent/awesome-agent-skills — 37,608 ★
+### VoltAgent/awesome-agent-skills — 37,622 ★
 1000+ 精选技能目录，人工筛选并标注兼容 Claude Code / Codex / Cursor / Gemini CLI 等。
 
 - 亮点：找技能比翻 GitHub topics 快，适合当索引用。
@@ -30,7 +30,7 @@ agentic 技能框架与软件开发方法论。
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### heygen-com/hyperframes — 92,045 ★
+### heygen-com/hyperframes — 92,337 ★
 HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude Code / Codex 从零重做一条视频。
 
 - 亮点：写 HTML 再渲成 MP4，动效走 GSAP，成片可版本化；Apache-2.0，另有免费 Studio 桌面版。
@@ -38,7 +38,7 @@ HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude C
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### alibaba/open-code-review — 57,068 ★
+### alibaba/open-code-review — 57,141 ★
 阿里开源的代码审查工具：确定性流水线 + LLM Agent 混合架构，精确到行级评论。
 
 - 亮点：内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI / Anthropic 接口，可挂 Claude Code、Codex、Cursor。
@@ -46,7 +46,7 @@ HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude C
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### obsidianmd/obsidian-skills — 54,593 ★
+### obsidianmd/obsidian-skills — 54,793 ★
 Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，以及 Markdown、Bases、JSON Canvas 这些开放格式。
 
 - 亮点：严格按 Agent Skills 规范写，Claude / ChatGPT / Codex / Cursor / Copilot / OpenCode 都能装；Obsidian 本身已是 Claude、ChatGPT、Cursor、Kiro 的官方插件；Claude Code 里 `claude plugin marketplace add obsidianmd/obsidian-skills` 两行装完，之后 `claude plugin update` 跟着官方升级。
@@ -54,7 +54,7 @@ Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，�
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### affaan-m/ECC — 312,440 ★
+### affaan-m/ECC — 312,683 ★
 agent harness 性能优化系统：skills、instincts、memory、安全约束与研究优先的开发流程，一套装到 Claude Code / Codex / OpenCode / Cursor。
 
 - 亮点：年初建仓、11 月已 31 万星，是 skills 类里星数最高的一档；以 `ecc@ecc` 插件形态安装，MIT 永久开源，Pro 是面向私有仓库的托管 GitHub App（19 美元/席位/月起）；11-23 仍有提交。
@@ -63,7 +63,7 @@ agent harness 性能优化系统：skills、instincts、memory、安全约束与
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### anthropics/claude-plugins-official — 48,562 ★
+### anthropics/claude-plugins-official — 48,615 ★
 Anthropic 官方的 Claude 插件市场与自维护插件仓库，第三方插件的提交入口已统一到 claude.ai/directory/manage。
 
 - 亮点：官方一手渠道，`/plugin install {plugin-name}@claude-plugins-official` 直接装；仓库分 `/plugins`（Anthropic 团队自研）与 `/external_plugins`（早期收录的第三方，以及 Discord、iMessage、Telegram 等通道插件）；`/plugins/example-plugin` 是官方给的插件写法参考实现，每个插件目录在 PR 时都会过检查。
@@ -72,7 +72,7 @@ Anthropic 官方的 Claude 插件市场与自维护插件仓库，第三方插�
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### google-labs-code/stitch-skills — 13,885 ★
+### google-labs-code/stitch-skills — 14,030 ★
 Google Stitch 的 Agent Skills 与插件集，按 Agent Skills 开放标准组织，把「设计稿 → 可运行前端」这一段落进编码 agent。
 
 - 亮点：拆成 stitch-design / stitch-build / stitch-utilities 三个插件，按需要装；Codex、Antigravity、Gemini CLI、Claude Code、Cursor、OpenCode 均支持，Codex 可用 `codex plugin marketplace add ... --sparse` 只拉插件目录，clone 快；11-28 仍在提交。
@@ -81,7 +81,7 @@ Google Stitch 的 Agent Skills 与插件集，按 Agent Skills 开放标准组�
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### github/awesome-copilot — 41,647 ★
+### github/awesome-copilot — 41,659 ★
 GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skills、hooks、workflows、plugins，内容由社区贡献。
 
 - 亮点：官网 awesome-copilot.github.com 支持全文检索与筛选，另有机器可读的 `llms.txt`，agent 可直接取清单；skills 以自包含文件夹交付（说明 + 随附资源），与 Agent Skills 结构一致，能当跨生态的写法参照；11-27 仍有提交。
@@ -90,7 +90,7 @@ GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skil
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### mattpocock/skills — 334,740 ★
+### mattpocock/skills — 335,125 ★
 Matt Pocock 公开的日常工程技能集，口号是「做真工程，不是 vibe coding」：不接管你的流程，每个 skill 都小而可改、可组合，任何模型都能用。
 
 - 亮点：刻意区别于 GSD / BMAD / Spec-Kit 那种「包住整个流程」的做法，技能本身就是可改的文件，改坏了容易定位；Claude Code 走 `claude plugin install mattpocock-skills@claude-plugins-official` 自动更新，Codex / Copilot / Gemini CLI 各有安装入口，skills.sh 上有独立页面。
@@ -98,7 +98,7 @@ Matt Pocock 公开的日常工程技能集，口号是「做真工程，不是 v
 - 链接：https://github.com/mattpocock/skills
 - 收录：2026-11-29
 
-### EveryInc/compound-engineering-plugin — 26,251 ★
+### EveryInc/compound-engineering-plugin — 26,263 ★
 Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑风暴 → 计划 → 构建 → 评审 → 把学到的东西写下来」的闭环，让每次改动的经验能被下一次读到。
 
 - 亮点：官方团队（Kieran Klaassen、Trevin Chow）维护，覆盖 14 个 agent 宿主（Claude Code / Cursor / Codex / Grok Bot 等），Claude Code 两条 marketplace 命令装完；`ce-explain` 先问清既有行为与原因、`ce-pov` 给方案倾向，「oracle this」拉独立模型意见。
@@ -108,7 +108,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 
 ## 单点能力 skill
 
-### morluto/rea — 482,134 ★
+### morluto/rea — 482,694 ★
 把逆向分析装进 agent：本地读取原生二进制、Electron / JS、.NET 程序集与网站，讲清某个功能是怎么实现的。
 
 - 亮点：`npx rea-agents setup` 自动注册 MCP 连接与调查 skill；可复用已有的 Hopper / Ghidra / IDA，分析全程在本地，结论附证据与局限。
@@ -117,7 +117,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### kajisho5/ffmpeg-skill — 12,277 ★
+### kajisho5/ffmpeg-skill — 12,448 ★
 给编码 agent 用的本地视频编辑器，42 个 FFmpeg 工具封装成机器可读契约，附 MCP server。
 
 - 亮点：切割、字幕、转码可用一句话调用，输出可验证。
@@ -125,7 +125,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### Agents365-ai/drawio-skill — 10,971 ★
+### Agents365-ai/drawio-skill — 10,995 ★
 自然语言、代码、Terraform / K8s / SQL / OpenAPI 转可编辑 drawio 架构图。
 
 - 亮点：支持增量同步、漂移对比，可导出 HTML / PPTX / Mermaid，架构图能进 CI。
@@ -133,7 +133,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### op7418/guizang-social-card-skill — 8,294 ★
+### op7418/guizang-social-card-skill — 8,302 ★
 小红书图文与公众号封面成套产出。
 
 - 亮点：28 种版式、10 套主题，单文件 HTML 直接渲染 PNG，做图不靠试提示词。
@@ -141,7 +141,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### heydamir/unslop — 23,092 ★
+### heydamir/unslop — 23,311 ★
 把「一眼 AI 感」的界面重做成有设计感的成品：喂进 Claude 一段 vibecoded UI，它按设计规范改写。
 
 - 亮点：10 月底建仓，一个月涨到 2.2 万星，说明「去 AI 味 UI」是刚需；README 给的是诊断清单和改造步骤，适合当设计审稿的第二双眼睛。
@@ -149,7 +149,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-27
 - 更新：2026-11-29
 
-### patch-gg/pixelfx — 9,744 ★
+### patch-gg/pixelfx — 9,826 ★
 244 种像素艺术特效，每种都是一小段可读代码，另附一个 Claude Code skill 让 agent 直接调用。
 
 - 亮点：不是滤镜参数堆砌，效果以代码为单位，可复用也可改；做像素风、复古游戏美术时省掉手搓 shader。
@@ -157,7 +157,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-27
 - 更新：2026-11-29
 
-### mromidev/claude-animated-shorts — 5,367 ★
+### mromidev/claude-animated-shorts — 5,489 ★
 免费 Claude skill：用 three.js 在 3D 世界里驱动 2D 角色，产出短视频动画。
 
 - 注意：末次提交 2026-11-01，属于「能跑但迭代放缓」，用前先翻 issues 看已知问题。
@@ -165,7 +165,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-27
 - 更新：2026-11-29
 
-### DietrichGebert/ponytail — 200,758 ★
+### DietrichGebert/ponytail — 201,062 ★
 让 agent 像「屋里最懒的资深工程师」那样思考：先看仓库里已经有什么，能不写的代码就不写。
 
 - 亮点：Ponytail 5 在 Claude Code 实测（39 个任务、含真实 FastAPI + React 仓库，Opus 5.5，各跑 5 次）代码量 -53%、耗时 -41%、成本 -26%、token -45%，而 98% 的风险逻辑仍带测试（不用它时 68%）；`/ponytail-review` 按改动审查、`/ponytail-audit` 全库审查，都只报「变差」的项并给出怎么修、不修会怎样；Claude Code 2.1.290+ 可在 prompt 上方挂一条用量/成本/复用率/测试状态条。
@@ -174,7 +174,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### Graphify-Labs/graphify — 154,584 ★
+### Graphify-Labs/graphify — 154,760 ★
 Claude Code 里的 `/graphify` 技能：把代码、PDF、Markdown、截图、白板照片甚至外文图片读成一张知识图谱，产出可交互图、Obsidian 库、wiki 与 GRAPH_REPORT。
 
 - 亮点：真正多模态（靠 Claude 视觉抽概念与关系），查询比直接读原始文件省 token（作者称 71.5×），图持久化、隔几周再问不用重读；SHA256 缓存让重跑只处理改动文件。
