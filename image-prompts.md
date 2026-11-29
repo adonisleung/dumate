@@ -5,27 +5,27 @@
 
 ## 提示词库
 
-### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,896 ★
+### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,904 ★
 目前最大的 Nano Banana Pro 提示词库，1 万+ 条、16 种语言、带预览图，当日有提交。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### YouMind-OpenLab/awesome-gpt-image-2 — 10,340 ★
+### YouMind-OpenLab/awesome-gpt-image-2 — 10,341 ★
 2000+ 条 GPT Image 2 提示词，每日更新，带预览与多语言版本。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-gpt-image-2
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### ZeroLu/awesome-nanobanana-pro — 10,422 ★
+### ZeroLu/awesome-nanobanana-pro — 10,421 ★
 Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创意实验」等章节组织，每条附上原文 prompt 与出处。
 
 - 亮点：模板都是可直接套的完整句式，不是效果图堆砌；同一作者另有 Seedance 视频提示词库，图文一条线。
 - 链接：https://github.com/ZeroLu/awesome-nanobanana-pro
 - 收录：2026-11-26
-- 更新：2026-11-28
+- 更新：2026-11-29
 
 ### TanShilongMario/PromptFill — 1,957 ★
 给 AI 绘图用的可视化「填空」提示词工作台：把长 prompt 拆成槽位，构建、管理、迭代。
@@ -35,7 +35,7 @@ Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### VigoZhao/AI-Visual-Prompt-Cookbook — 919 ★
+### VigoZhao/AI-Visual-Prompt-Cookbook — 923 ★
 把提示词做成 JSON 风格包，抄一份 style 即可保持整组图统一调性。
 
 - 适用：批量出系列图、电商套图。
@@ -43,7 +43,7 @@ Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### Jermic/awesome-aiart-pics-prompts — 631 ★
+### Jermic/awesome-aiart-pics-prompts — 633 ★
 3000+ Gemini Nano Banana Pro 提示词与生成案例，中英双语，覆盖摄影、设计、艺术、营销。
 
 - 注意：末次提交 2026-08，更新放缓。
@@ -56,6 +56,7 @@ GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考�
 
 - 链接：https://github.com/langgptai/Awesome-Multimodal-Prompts
 - 收录：2026-11-26
+- 更新：2026-11-29
 
 ### gpt-img-2/ai-image-prompt-cookbook — 114 ★
 纯中文提示词库，专攻女装、童装、电商主图、产品摄影、小红书封面、广告海报。
@@ -63,14 +64,16 @@ GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考�
 - 注意：末次提交 2026-07，内容偏电商模板。
 - 链接：https://github.com/gpt-img-2/ai-image-prompt-cookbook
 - 收录：2026-11-26
+- 更新：2026-11-29
 
 ### junxiaopang/all-image-prompts — 64 ★
 聚合 Gemini、Midjourney、GPT、Flux、Grok、Seedream 多模型提示词，含在线预览。
 
 - 链接：https://github.com/junxiaopang/all-image-prompts
 - 收录：2026-11-26
+- 更新：2026-11-29
 
-### freestylefly/awesome-gpt-image-2 — 36,249 ★
+### freestylefly/awesome-gpt-image-2 — 36,264 ★
 Prompt as Code：GPT Image 2 / 2.5 的逆向工程案例库，546 个案例、20 多套工业级模板，每个案例附完整提示词与生成记录。
 
 - 亮点：完整 prompt 可一键复制，还有 2.5 同提示词对比专区（可拖动分割看差异）；另附 Claude Code skill 与插件市场入口，prompt 能被 agent 直接调用。
@@ -78,7 +81,7 @@ Prompt as Code：GPT Image 2 / 2.5 的逆向工程案例库，546 个案例、20
 - 收录：2026-11-27
 - 更新：2026-11-29
 
-### ai-boost/awesome-image-video-prompts — 3,546 ★
+### ai-boost/awesome-image-video-prompts — 3,548 ★
 主流图像 / 视频模型的 copy-ready 提示词合集，每条都配真实生成结果。
 
 - 亮点：同一创意跨模型横向对照，适合选模型、定参数；11-24 仍有更新。
@@ -94,12 +97,13 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill — 1,922 ★
+### YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill — 1,924 ★
 把 1 万+ 条 Nano Banana Pro 提示词做成 agent 技能：按用途检索、内容改写、附样例图。
 
 - 亮点：不用先想关键词，描述想要的画面它就从句库里挑候选；支持 Claude Code 与 OpenClaw，装完即能在对话里找 prompt、改写再出图；与同作者的提示词库仓库配套，库更新它跟着更新。
 - 链接：https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill
 - 收录：2026-11-28
+- 更新：2026-11-29
 
 ### YouMind-OpenLab/ai-image-prompts-skill — 1,416 ★
 跨模型的提示词检索 skill：1 万+ 条精选 prompt，按 11 个用途分类（社媒图 6,382 条、产品营销 3,709 条、头像 1,064 条…），一句话描述就返回最多 3 条候选。
@@ -110,7 +114,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### wuyoscar/GPT-Image2-Skill — 6,211 ★
+### wuyoscar/GPT-Image2-Skill — 6,215 ★
 GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个 CLI：171 条编号案例分 31 类，每条配参考图，中英文档齐全。
 
 - 亮点：`gpt-image` 管生成与编辑、`get-prompt-from-image` 从成图反推 prompt，CLI 默认 2.6 Flare；还把「图 → GIF」「图 → 网页」这两步也写成可跑的命令，静态图能继续往下走。
@@ -118,7 +122,7 @@ GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个
 - 链接：https://github.com/wuyoscar/GPT-Image2-Skill
 - 收录：2026-11-29
 
-### shanliuling/dsh-image-gen — 1,883 ★
+### shanliuling/dsh-image-gen — 1,906 ★
 DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能读画布草图和圈选，还会先去 500+ 灵感库里检索合适的风格模板。
 
 - 亮点：一条消息最多出 10 张且单张失败不影响其余；支持角色一致性（保持同一主体只换场景）、圈哪改哪的局部重绘、同 prompt 多模型对比、GIF 动图；已有 ChatGPT / Grok / Google 订阅可直接登录，不必另买 API Key；覆盖 Gemini、OpenAI 兼容、Seedream、DashScope、GLM-Image 与本地 ComfyUI。
