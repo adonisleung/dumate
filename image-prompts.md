@@ -1,31 +1,31 @@
 # 生图 Prompt：库与模板
 
 > 图像生成提示词库（Nano Banana Pro / GPT Image / Midjourney / Flux / Seedream 等）与可直接复用的模板。
-> 维护：每天 06:30 / 18:30 增量追加；Star 为采集当日数值（2026-11-29）。
+> 维护：每天 06:30 / 18:30 增量追加；Star 为采集当日数值（2026-11-30）。
 
 ## 提示词库
 
-### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,904 ★
+### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,907 ★
 目前最大的 Nano Banana Pro 提示词库，1 万+ 条、16 种语言、带预览图，当日有提交。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-11-30
 
-### YouMind-OpenLab/awesome-gpt-image-2 — 10,341 ★
+### YouMind-OpenLab/awesome-gpt-image-2 — 10,342 ★
 2000+ 条 GPT Image 2 提示词，每日更新，带预览与多语言版本。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-gpt-image-2
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-11-30
 
-### ZeroLu/awesome-nanobanana-pro — 10,421 ★
+### ZeroLu/awesome-nanobanana-pro — 10,423 ★
 Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创意实验」等章节组织，每条附上原文 prompt 与出处。
 
 - 亮点：模板都是可直接套的完整句式，不是效果图堆砌；同一作者另有 Seedance 视频提示词库，图文一条线。
 - 链接：https://github.com/ZeroLu/awesome-nanobanana-pro
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-11-30
 
 ### TanShilongMario/PromptFill — 1,957 ★
 给 AI 绘图用的可视化「填空」提示词工作台：把长 prompt 拆成槽位，构建、管理、迭代。
@@ -35,21 +35,21 @@ Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### VigoZhao/AI-Visual-Prompt-Cookbook — 923 ★
+### VigoZhao/AI-Visual-Prompt-Cookbook — 925 ★
 把提示词做成 JSON 风格包，抄一份 style 即可保持整组图统一调性。
 
 - 适用：批量出系列图、电商套图。
 - 链接：https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-11-30
 
-### Jermic/awesome-aiart-pics-prompts — 633 ★
+### Jermic/awesome-aiart-pics-prompts — 634 ★
 3000+ Gemini Nano Banana Pro 提示词与生成案例，中英双语，覆盖摄影、设计、艺术、营销。
 
 - 注意：末次提交 2026-08，更新放缓。
 - 链接：https://github.com/Jermic/awesome-aiart-pics-prompts
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-11-30
 
 ### langgptai/Awesome-Multimodal-Prompts — 288 ★
 GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考。
@@ -58,13 +58,13 @@ GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### gpt-img-2/ai-image-prompt-cookbook — 114 ★
+### gpt-img-2/ai-image-prompt-cookbook — 115 ★
 纯中文提示词库，专攻女装、童装、电商主图、产品摄影、小红书封面、广告海报。
 
 - 注意：末次提交 2026-07，内容偏电商模板。
 - 链接：https://github.com/gpt-img-2/ai-image-prompt-cookbook
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-11-30
 
 ### junxiaopang/all-image-prompts — 64 ★
 聚合 Gemini、Midjourney、GPT、Flux、Grok、Seedream 多模型提示词，含在线预览。
@@ -73,21 +73,21 @@ GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考�
 - 收录：2026-11-26
 - 更新：2026-11-29
 
-### freestylefly/awesome-gpt-image-2 — 36,264 ★
+### freestylefly/awesome-gpt-image-2 — 36,269 ★
 Prompt as Code：GPT Image 2 / 2.5 的逆向工程案例库，546 个案例、20 多套工业级模板，每个案例附完整提示词与生成记录。
 
 - 亮点：完整 prompt 可一键复制，还有 2.5 同提示词对比专区（可拖动分割看差异）；另附 Claude Code skill 与插件市场入口，prompt 能被 agent 直接调用。
 - 链接：https://github.com/freestylefly/awesome-gpt-image-2
 - 收录：2026-11-27
-- 更新：2026-11-29
+- 更新：2026-11-30
 
-### ai-boost/awesome-image-video-prompts — 3,548 ★
+### ai-boost/awesome-image-video-prompts — 3,552 ★
 主流图像 / 视频模型的 copy-ready 提示词合集，每条都配真实生成结果。
 
 - 亮点：同一创意跨模型横向对照，适合选模型、定参数；11-24 仍有更新。
 - 链接：https://github.com/ai-boost/awesome-image-video-prompts
 - 收录：2026-11-27
-- 更新：2026-11-29
+- 更新：2026-11-30
 
 ### ZeroLu/awesome-gpt-image — 2,311 ★
 GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，按摄影写实、游戏、UI 与社媒、排版海报等分类，每条都附原文 prompt 与作者链接。
@@ -105,30 +105,41 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-11-29
 
-### YouMind-OpenLab/ai-image-prompts-skill — 1,416 ★
+### YouMind-OpenLab/ai-image-prompts-skill — 1,417 ★
 跨模型的提示词检索 skill：1 万+ 条精选 prompt，按 11 个用途分类（社媒图 6,382 条、产品营销 3,709 条、头像 1,064 条…），一句话描述就返回最多 3 条候选。
 
 - 亮点：prompt 与模型解耦，同一句可套 Nano Banana Pro / 2、Seedream 5.0、GPT Image 1.5、Midjourney、FLUX；另有「内容配图」模式，贴文章正文让它按主题挑风格再改写；Claude Code 用 `npx skills i YouMind-OpenLab/ai-image-prompts-skill` 装，OpenClaw 走 clawhub，每日同步两次。
 - 注意：与同组织的 nano-banana-pro-prompts-recommend-skill 共用句库但面向全部模型，两个装一个即可。
 - 链接：https://github.com/YouMind-OpenLab/ai-image-prompts-skill
 - 收录：2026-11-28
-- 更新：2026-11-29
+- 更新：2026-11-30
 
-### wuyoscar/GPT-Image2-Skill — 6,215 ★
+### wuyoscar/GPT-Image2-Skill — 6,221 ★
 GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个 CLI：171 条编号案例分 31 类，每条配参考图，中英文档齐全。
 
 - 亮点：`gpt-image` 管生成与编辑、`get-prompt-from-image` 从成图反推 prompt，CLI 默认 2.6 Flare；还把「图 → GIF」「图 → 网页」这两步也写成可跑的命令，静态图能继续往下走。
 - 注意：作者自标最后更新 2026-11-09，2.6 样例较新但整体节奏放缓；CLI 出图按 OpenAI 接口计费。
 - 链接：https://github.com/wuyoscar/GPT-Image2-Skill
 - 收录：2026-11-29
+- 更新：2026-11-30
 
-### shanliuling/dsh-image-gen — 1,906 ★
+### shanliuling/dsh-image-gen — 1,914 ★
 DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能读画布草图和圈选，还会先去 500+ 灵感库里检索合适的风格模板。
 
 - 亮点：一条消息最多出 10 张且单张失败不影响其余；支持角色一致性（保持同一主体只换场景）、圈哪改哪的局部重绘、同 prompt 多模型对比、GIF 动图；已有 ChatGPT / Grok / Google 订阅可直接登录，不必另买 API Key；覆盖 Gemini、OpenAI 兼容、Seedream、DashScope、GLM-Image 与本地 ComfyUI。
 - 注意：只在 DSH 里跑，需要 Node ^22.19 或 ≥24；文档以中文为主。
 - 链接：https://github.com/shanliuling/dsh-image-gen
 - 收录：2026-11-29
+- 更新：2026-11-30
+
+### HisMax/RedInk — 5,752 ★
+开源的小红书图文一站式生成器：给主题或商品图，产出标题、正文、封面与内页成图，底层用 Nano Banana。
+
+- 亮点：中文界面、可 Docker 自部署（官方镜像 histonemax/redink），版式与提示词已经固化，不必自己拼 prompt；11-27 仍有提交，Watcha 上有 100+ 条用户评价可先看效果再决定。
+- 注意：许可证 CC BY-NC-SA 4.0，商用前先确认授权；官网 RedInk 需邀请码，自部署可绕开。
+
+- 链接：https://github.com/HisMax/RedInk
+- 收录：2026-11-30
 
 ## 可复用模板
 
@@ -291,3 +302,85 @@ DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能
 - 用法：把 `Title` 与六段 `Panel` 的情节换掉即可，其余结构别动：先写死「同一角色每格都在场」（发型、衣服、眼镜逐项列出），再给每格一个物理动作而不是情绪描述，最后用 `crisp ink and flat spot colours on warm white paper, readable exact short text, no extra panels` 压住画风与格数。第 6 格的「回到原样、一切白干」是笑点落点，通常要保留。
 - 来源：https://github.com/wuyoscar/GPT-Image2-Skill （画廊 171 条、31 类，作者 @wuyoscar）
 - 收录：2026-11-29
+
+### 模板 11：虚拟模特换装，双图输入（Nano Banana Pro）
+
+> Using Image 1 (the garment) and Image 2 (the model), create a hyper-realistic full-body fashion photo where the model is wearing the garment. Crucial Fit Details : The [T-shirt/Jacket] must drape naturally on the model's body, conforming to their posture and creating realistic folds and wrinkles . High-Fidelity Preservation : Preserve the original fabric texture, color, and any logos from Image 1 with extreme accuracy. Seamless Integration : Blend the garment into Image 2 by perfectly matching the ambient lighting, color temperature, and shadow direction . Photography Style : Clean e-commerce lookbook, shot on a Canon EOS R5 with a 50mm f/1.8 lens for a natural, professional look.
+
+- 适用模型：Nano Banana Pro（原案例出自该模型；GPT Image 2 走双图编辑同样能跑）。
+- 用法：Image 1 放衣服、Image 2 放模特，三段各管一件事——`Crucial Fit Details` 让衣服按姿势自然垂坠起褶，`High-Fidelity Preservation` 锁住面料与 logo，`Seamless Integration` 对齐环境光与影向；最后一句 `Clean e-commerce lookbook, shot on a Canon EOS R5 with a 50mm f/1.8` 定电商调性，删掉就退化成普通换装图。
+- 来源：ZeroLu/awesome-nanobanana-pro 第 4.1 节，原作者案例来自公众号文章。
+- 收录：2026-11-30
+
+### 模板 12：撕纸分层叠加（Nano Banana Pro，YAML 结构化编辑指令）
+
+> task: "edit-image: add widened torn-paper layered effect"
+>
+> base_image:
+>   use_reference_image: true
+>   preserve_everything:
+>     - character identity
+>     - facial features and expression
+>     - hairstyle and anatomy
+>     - outfit design and colors
+>     - background, lighting, composition
+>     - overall art style
+>
+> rules:
+>   - Only modify the torn-paper interior areas.
+>   - Do not change pose, anatomy, proportions, clothing details, shading, or scene elements.
+>
+> effects:
+>   - effect: "torn-paper-reveal"
+>     placement: "across chest height"
+>     description:
+>       - Add a wide, natural horizontal tear across the chest area.
+>       - The torn interior uses the style defined in `interior_style`.
+>
+>   - effect: "torn-paper-reveal"
+>     placement: "lower abdomen height"
+>     description:
+>       - Add a wide horizontal tear across the lower abdomen.
+>       - The torn interior uses the style defined in `interior_style`.
+>
+> interior_style:
+>   mode: "line-art"
+>
+>   style_settings:
+>     line-art:
+>       palette: "monochrome"
+>       line_quality: "clean, crisp"
+>       paper: "notebook paper with subtle ruled lines"
+>
+>     sumi-e:
+>       palette: "black ink tones"
+>       brush_texture: "soft bleeding edges"
+>       paper: "plain textured paper"
+>
+>     figure-render:
+>       material: "PVC-like"
+>       shading: "semi-realistic highlights"
+>       paper: "plain smooth surface"
+>
+>     colored-pencil:
+>       stroke_texture: "visible pencil grain"
+>       palette: "soft layered hues"
+>       paper: "rough sketchbook paper"
+>
+>     watercolor:
+>       palette: "soft transparent pigments"
+>       blending: "smooth bleeding"
+>       edges: "soft contours"
+>       paper: "watercolor paper texture"
+>
+>     pencil-drawing:
+>       graphite_texture: "visible pencil grain"
+>       shading: "smooth gradients"
+>       line_quality: "mixed sharp and soft"
+>       tone: "gray-scale"
+>       paper: "notebook paper with faint ruled lines"
+
+- 适用模型：Nano Banana Pro（图生图编辑；GPT Image 2 也能吃这类结构化指令，但要拆成单步）。
+- 用法：`preserve_everything` 先把人物与画面锁死，`effects` 指定撕口位置（胸口、下腹），`interior_style.mode` 一行切换内层画风（line-art / sumi-e / colored-pencil / watercolor / pencil-drawing / figure-render）；换风格只改这一行，其余别动。
+- 来源：ZeroLu/awesome-nanobanana-pro 第 2.15 节，原作者 @munou_ac（X）。
+- 收录：2026-11-30
