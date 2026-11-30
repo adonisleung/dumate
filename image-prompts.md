@@ -1,23 +1,23 @@
 # 生图 Prompt：库与模板
 
 > 图像生成提示词库（Nano Banana Pro / GPT Image / Midjourney / Flux / Seedream 等）与可直接复用的模板。
-> 维护：每天 06:30 / 18:30 增量追加；Star 为采集当日数值（2026-11-30）。
+> 维护：每天 06:30 / 18:30 增量追加；Star 为采集当日数值（2026-12-01）。
 
 ## 提示词库
 
-### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,911 ★
+### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,912 ★
 目前最大的 Nano Banana Pro 提示词库，1 万+ 条、16 种语言、带预览图，当日有提交。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
 - 收录：2026-11-26
-- 更新：2026-11-30
+- 更新：2026-12-01
 
-### YouMind-OpenLab/awesome-gpt-image-2 — 10,343 ★
+### YouMind-OpenLab/awesome-gpt-image-2 — 10,347 ★
 2000+ 条 GPT Image 2 提示词，每日更新，带预览与多语言版本。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-gpt-image-2
 - 收录：2026-11-26
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### ZeroLu/awesome-nanobanana-pro — 10,423 ★
 Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创意实验」等章节组织，每条附上原文 prompt 与出处。
@@ -25,38 +25,38 @@ Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创�
 - 亮点：模板都是可直接套的完整句式，不是效果图堆砌；同一作者另有 Seedance 视频提示词库，图文一条线。
 - 链接：https://github.com/ZeroLu/awesome-nanobanana-pro
 - 收录：2026-11-26
-- 更新：2026-11-30
+- 更新：2026-12-01
 
-### TanShilongMario/PromptFill — 1,957 ★
+### TanShilongMario/PromptFill — 1,958 ★
 给 AI 绘图用的可视化「填空」提示词工作台：把长 prompt 拆成槽位，构建、管理、迭代。
 
 - 亮点：中文界面，适合把一次性灵感沉淀成可复用结构；支持 GPT / Midjourney / Nano Banana。
 - 链接：https://github.com/TanShilongMario/PromptFill
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-12-01
 
-### VigoZhao/AI-Visual-Prompt-Cookbook — 926 ★
+### VigoZhao/AI-Visual-Prompt-Cookbook — 927 ★
 把提示词做成 JSON 风格包，抄一份 style 即可保持整组图统一调性。
 
 - 适用：批量出系列图、电商套图。
 - 链接：https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook
 - 收录：2026-11-26
-- 更新：2026-11-30
+- 更新：2026-12-01
 
-### Jermic/awesome-aiart-pics-prompts — 634 ★
+### Jermic/awesome-aiart-pics-prompts — 633 ★
 3000+ Gemini Nano Banana Pro 提示词与生成案例，中英双语，覆盖摄影、设计、艺术、营销。
 
 - 注意：末次提交 2026-08，更新放缓。
 - 链接：https://github.com/Jermic/awesome-aiart-pics-prompts
 - 收录：2026-11-26
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### langgptai/Awesome-Multimodal-Prompts — 288 ★
 GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考。
 
 - 链接：https://github.com/langgptai/Awesome-Multimodal-Prompts
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-12-01
 
 ### gpt-img-2/ai-image-prompt-cookbook — 115 ★
 纯中文提示词库，专攻女装、童装、电商主图、产品摄影、小红书封面、广告海报。
@@ -64,30 +64,30 @@ GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考�
 - 注意：末次提交 2026-07，内容偏电商模板。
 - 链接：https://github.com/gpt-img-2/ai-image-prompt-cookbook
 - 收录：2026-11-26
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### junxiaopang/all-image-prompts — 64 ★
 聚合 Gemini、Midjourney、GPT、Flux、Grok、Seedream 多模型提示词，含在线预览。
 
 - 链接：https://github.com/junxiaopang/all-image-prompts
 - 收录：2026-11-26
-- 更新：2026-11-29
+- 更新：2026-12-01
 
-### freestylefly/awesome-gpt-image-2 — 36,289 ★
+### freestylefly/awesome-gpt-image-2 — 36,299 ★
 Prompt as Code：GPT Image 2 / 2.5 的逆向工程案例库，546 个案例、20 多套工业级模板，每个案例附完整提示词与生成记录。
 
 - 亮点：完整 prompt 可一键复制，还有 2.5 同提示词对比专区（可拖动分割看差异）；另附 Claude Code skill 与插件市场入口，prompt 能被 agent 直接调用。
 - 链接：https://github.com/freestylefly/awesome-gpt-image-2
 - 收录：2026-11-27
-- 更新：2026-11-30
+- 更新：2026-12-01
 
-### ai-boost/awesome-image-video-prompts — 3,554 ★
+### ai-boost/awesome-image-video-prompts — 3,611 ★
 主流图像 / 视频模型的 copy-ready 提示词合集，每条都配真实生成结果。
 
 - 亮点：同一创意跨模型横向对照，适合选模型、定参数；11-24 仍有更新。
 - 链接：https://github.com/ai-boost/awesome-image-video-prompts
 - 收录：2026-11-27
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### ZeroLu/awesome-gpt-image — 2,313 ★
 GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，按摄影写实、游戏、UI 与社媒、排版海报等分类，每条都附原文 prompt 与作者链接。
@@ -95,7 +95,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 亮点：多数案例同时给出 Nano Banana 2 与 GPT-Image 的对照成图，选模型、定参数时有据可依；README 顶部带 Last updated 时间戳，更新节奏一眼可见；本文件新增的模板 8 就出自这里。
 - 链接：https://github.com/ZeroLu/awesome-gpt-image
 - 收录：2026-11-28
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill — 1,925 ★
 把 1 万+ 条 Nano Banana Pro 提示词做成 agent 技能：按用途检索、内容改写、附样例图。
@@ -103,16 +103,16 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 亮点：不用先想关键词，描述想要的画面它就从句库里挑候选；支持 Claude Code 与 OpenClaw，装完即能在对话里找 prompt、改写再出图；与同作者的提示词库仓库配套，库更新它跟着更新。
 - 链接：https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill
 - 收录：2026-11-28
-- 更新：2026-11-30
+- 更新：2026-12-01
 
-### YouMind-OpenLab/ai-image-prompts-skill — 1,417 ★
+### YouMind-OpenLab/ai-image-prompts-skill — 1,415 ★
 跨模型的提示词检索 skill：1 万+ 条精选 prompt，按 11 个用途分类（社媒图 6,382 条、产品营销 3,709 条、头像 1,064 条…），一句话描述就返回最多 3 条候选。
 
 - 亮点：prompt 与模型解耦，同一句可套 Nano Banana Pro / 2、Seedream 5.0、GPT Image 1.5、Midjourney、FLUX；另有「内容配图」模式，贴文章正文让它按主题挑风格再改写；Claude Code 用 `npx skills i YouMind-OpenLab/ai-image-prompts-skill` 装，OpenClaw 走 clawhub，每日同步两次。
 - 注意：与同组织的 nano-banana-pro-prompts-recommend-skill 共用句库但面向全部模型，两个装一个即可。
 - 链接：https://github.com/YouMind-OpenLab/ai-image-prompts-skill
 - 收录：2026-11-28
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### wuyoscar/GPT-Image2-Skill — 6,230 ★
 GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个 CLI：171 条编号案例分 31 类，每条配参考图，中英文档齐全。
@@ -121,16 +121,16 @@ GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个
 - 注意：作者自标最后更新 2026-11-09，2.6 样例较新但整体节奏放缓；CLI 出图按 OpenAI 接口计费。
 - 链接：https://github.com/wuyoscar/GPT-Image2-Skill
 - 收录：2026-11-29
-- 更新：2026-11-30
+- 更新：2026-12-01
 
-### shanliuling/dsh-image-gen — 1,934 ★
+### shanliuling/dsh-image-gen — 1,932 ★
 DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能读画布草图和圈选，还会先去 500+ 灵感库里检索合适的风格模板。
 
 - 亮点：一条消息最多出 10 张且单张失败不影响其余；支持角色一致性（保持同一主体只换场景）、圈哪改哪的局部重绘、同 prompt 多模型对比、GIF 动图；已有 ChatGPT / Grok / Google 订阅可直接登录，不必另买 API Key；覆盖 Gemini、OpenAI 兼容、Seedream、DashScope、GLM-Image 与本地 ComfyUI。
 - 注意：只在 DSH 里跑，需要 Node ^22.19 或 ≥24；文档以中文为主。
 - 链接：https://github.com/shanliuling/dsh-image-gen
 - 收录：2026-11-29
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### HisMax/RedInk — 5,752 ★
 开源的小红书图文一站式生成器：给主题或商品图，产出标题、正文、封面与内页成图，底层用 Nano Banana。
@@ -140,6 +140,15 @@ DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能
 
 - 链接：https://github.com/HisMax/RedInk
 - 收录：2026-11-30
+
+### youart-open-source/awesome-gpt-image-2-5-prompts — 577 ★
+150 条 GPT Image 2.5 提示词库，每条照录原作者原文并标注作者与原帖链接，覆盖 9 类用途。
+
+- 亮点：110 位作者署名、可回溯到 X 原帖，不是二手改写；25 条用 JSON 结构化写法（便于只改一个键而不重写整句）；按海报 / 图上文字 / 信息图 / UI mockup / 产品摄影 / 广告 / 角色概念 / 人像 / 插画分类。
+- 注意：星数不算高，质量靠「原文可追溯」而不是规模；README 与 prompts/ 分文件由脚本构建，PR 需改源数据。
+- 链接：https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts
+- 收录：2026-12-01
+
 
 ## 可复用模板
 
@@ -384,3 +393,49 @@ DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能
 - 用法：`preserve_everything` 先把人物与画面锁死，`effects` 指定撕口位置（胸口、下腹），`interior_style.mode` 一行切换内层画风（line-art / sumi-e / colored-pencil / watercolor / pencil-drawing / figure-render）；换风格只改这一行，其余别动。
 - 来源：ZeroLu/awesome-nanobanana-pro 第 2.15 节，原作者 @munou_ac（X）。
 - 收录：2026-11-30
+
+### 模板 13：霓虹涂鸦画廊快照（GPT Image 2.5，填空式 + 负向提示，英文原文可直用）
+
+> Create a 9:16 image in the "Neon Doodle Gallery Snapshot" style.
+>
+> Subject: [SUBJECT].
+> Subject action: [SUBJECT_ACTION].
+> Prop or product: [PRODUCT_OR_PROP].
+> Location: [kashmir].
+> Background elements: [wooden interior ].
+> Main handwritten text: "[Focus mode on]".
+> Secondary handwritten text: "[keep going]".
+> Accent symbol: [ACCENT_SYMBOL].
+> Wardrobe style: [WARDROBE_STYLE].
+>
+> Use a realistic candid phone-photo as the base layer. The setting should feel specific and ordinary: visible walls, art, shelves, labels, tables, lamps, posters, people, bags, shadows, grain, and imperfect handheld framing.
+>
+> Draw a loud digital marker layer directly on top of the photo. Wrap the main subject with a thick hot-pink contour and a cyan offset glow. Add yellow-orange monster spikes, horns, rays, fins, or sunburst shapes around the silhouette. Scatter rough hand-drawn symbols around the frame: stars, paw prints, spiderweb corners, halos, abstract eyes, plants, flowers, scribble underlines, tally marks, arrows, hearts, and sticker-like blobs.
+>
+> Place rough uppercase handwritten marker text in open areas, using white, yellow, or lime green. The text should feel funny, personal, distracted, and student-made. Preserve the contrast between a real candid photo and chaotic handmade doodles.
+>
+> Avoid watermarks, usernames, platform logos, creator IDs, app marks, QR codes, clean vector-only illustration, fully illustrated backgrounds, polished ad layout, luxury editorial styling, perfect typography, empty sterile locations, identifiable celebrities, and tiny unreadable text.
+>
+> --- VARIABLES ---
+>
+> [ACCENT_SYMBOL] — star, paw print, spiderweb, halo, abstract eye, plant, flower, underline, arrow, tally mark, or scribble
+> [BACKGROUND_ELEMENTS] — real photo details such as wall art, labels, shelves, posters, tables, lamps, signage, crowds, fabric, shadows, and phone-camera grain
+> [LOCATION] — art gallery, campus hallway, library, studio critique room, classroom, night market, cafe, bookstore, museum, or city wall
+> [MAIN_TEXT] — large hand-drawn caption or emotional headline
+> [PRODUCT_OR_PROP] — notebook, tote bag, coffee, phone, headphones, sketchbook, jacket, snack, poster, camera, book, or exhibition card
+> [SECONDARY_TEXT] — small handwritten notes, repeated words, short joke, date-like label, or study annotation
+> [SUBJECT] — main person, group, student, artist, friend, commuter, shopper, or quiet candid figure
+> [SUBJECT_ACTION] — looking at art, studying, walking, waiting, browsing, reacting, hiding, laughing, or holding a prop
+> [WARDROBE_STYLE] — casual student streetwear, oversized shirt, hoodie, tote bag, loose trousers, jacket, headphones, sneakers, or art-school layers
+>
+> --- NEGATIVE PROMPT ---
+>
+> watermark, username, creator ID, platform logo, app mark, QR code, clean vector poster, fully illustrated scene, polished advertising layout, luxury editorial shoot, sterile studio, perfect typography, perfect sticker sheet, subtle doodles, empty background, corporate mascot, identifiable celebrity, real public figure, tiny unreadable text
+
+- 适用模型：GPT Image 2.5（原帖用该模型；2.x 系可试，但手绘层次与文字准确性会掉）。
+- 参数：9:16 竖版；`[]` 内为必填槽位，示例值（kashmir / wooden interior / Focus mode on）可直接替换，留空会让模型自行发挥。
+- 成图效果：真实手持手机照打底（墙面、货架、颗粒感），上面叠一层粗厚数字马克笔图层——洋红描边 + 青色偏移辉光 + 黄橙怪兽尖刺，四周散布星星、爪印、蛛网、眼睛等涂鸦符号，叠手写大写标题。作用是「照片 + 涂鸦」的强对比，适合校园 / 展陈 / 市集类封面。
+- 用法提示：负向提示已写在正向里（Avoid ...），部分平台支持单独 negative 字段时把它拆过去更稳。
+- 来源：https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts/blob/HEAD/prompts/gpt-image-2-5-poster-prompts.md （原作者 @im_shahid7）
+- 收录：2026-12-01
+
