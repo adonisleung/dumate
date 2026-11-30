@@ -71,10 +71,10 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 收录：2026-11-28
 
 ### 「晚枫模特换装」Skill 上架 SkillHub（2026-11-23）
-一张模特全身照 + 每套衣服一张四宫格图，产出同脸同机位的换装走秀竖屏短片，可直接发抖音 / 视频号 / 快手。
+一张模特全身照 + 每套衣服一张四宫格图，产出同脸同机位的换装走秀竖屏短片，可直接发拖音 / 视频号 / 快手。
 
 - 亮点：流程是完整的——素材缺了可代生成、程序化生成 120BPM 卡点音乐、输出 1080×1920 9:16、抽帧逐张质检拦脸崩 / 串色 / 机位漂移；同时给出 SkillHub 发布页与 GitHub 源码，可对照 SKILL.md 学「一条视频流水线怎么封装成 Skill」。
-- 注意：GitHub 仓库仅 5 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
+- 注意：GitHub 仓库仅 4 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
 - 来源：https://cloud.tencent.com/developer/article/2791712 ；源码：https://github.com/CoderWanFeng/wanfeng-skills
 - 收录：2026-11-28
 
@@ -110,6 +110,23 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://article.juejin.cn/post/7712561672912683035
 - 收录：2026-11-30
 
+### 中移互联网「短信通知」Skill（@chinamobileinternet/sms-notify，SkillHub 官方技能）
+中国移动旗下中移互联网上架 SkillHub 的官方 Skill，让 agent 把用户设定的提醒以短信发到本人手机，免去自建短信网关。
+
+- 亮点：双通道触达——优先走新消息通道，手机不支持时自动转短信；场景覆盖待办、定时提醒、通勤接送、家庭账单、天气订阅等，未指定文案时按场景套模板。
+- 注意：仅支持中国移动号码，且只能发给完成授权的本人；技能本身免费但消耗 agent token；条目的规格整理来自百科词条，落地前请在 SkillHub 核对最新版本与授权流程。
+- 来源：https://baike.baidu.com/item/短信通知（技能）/69789455
+- 收录：2026-12-01
+
+### 钛动科技 × 腾讯云 WorkBuddy 技能市场（Tec-Do 2.0 营销 Skill，2026-11-27 报道）
+企业级 SaaS 把「行业数据 + 工作流」直接封装成 Skill 上架 WorkBuddy 技能市场，是 skill 商业化形态的一个样本。
+
+- 亮点：2026 年 8 月起 WorkBuddy 技能市场接入钛动的「Tec-Do 2.0 广告与增长情报」Skill 集合，背后是覆盖 200+ 国家、约 700 万家媒体与 1.5 亿达人资源的投放数据；双方把算力、模型、Agent—Skill 協同打通的链路讲得比较完整。
+- 注意：属厂商合作新闻而非实操教程，Skill 的实际能力与计费要在 WorkBuddy 内验证后再用。
+- 来源：https://baijiahao.baidu.com/s?id=1883013728461798570&wfr=spider&for=pc
+- 收录：2026-12-01
+
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -137,14 +154,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,394 ★
+### xiaohongshu-mcp（xpzouying） — 17,398 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-11-30
+- 更新：2026-12-01
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
@@ -172,7 +189,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 ### 小红书小工具「复制口令让 AI 按 SKILL.md 干活」（2026-11-28）
 官方把小工具开发写成一条 Skill 路径：复制上传页给的完整改写口令，让 AI 助手加载对应版本的 Skill，严格按 SKILL.md 完成开发、兼容处理、校验与打包；还允许把账号的小工具管理权限开放给第三方 Agent，在 Agent 里跑完开发、测试、真机预览、上传与审核状态查询。
 
-- 亮点：容器那堆硬约束（资源必须全量打包、不得请求外部服务、ES2017 + Chrome/WebView 61 双兼容、禁用 localStorage / Service Worker）已经固化进 Skill，不用逐条啃文档；版本判断给了一行 `Math.floor(buildVersion / 1000)`，并明确末 3 位是编译序号要忽略、拿不到版本只能记「版本未知」。
-- 注意：AI 文本生成、云存储与排行榜仍是内测加白；`postNote` 的成功回调只代表发布页被唤起，不代表过审，不能当强一致状态；已接入关注弹窗的小工具须在 2026-11-30 24:00 前更新包移除该调用。
+- 亮点：容器那堆硬约束（资源必须全量打包、不得请求外部服务、ES2017 + Chrome/WebView 61 双兼容、禁用 localStorage / Service Worker）已经固化进 Skill，不用逐条咁文档；版本判断给了一行 `Math.floor(buildVersion / 1000)`，并明确末 3 位是编译序号要忽略、拿不到版本只能记「版本未知」。
+- 注意：AI 文本生成、云存储与排行榜仍是内测加白；`postNote` 的成功回调只代表发布页被唤起，不代表过审，不能当强一致状态；已接入关注弹窗的小工具須在 2026-11-30 24:00 前更新包移除该调用。
 - 来源：https://blog.csdn.net/zx950401/article/details/171552505（2026-11-28）；官方容器文档：https://miniapp-sandbox.xiaohongshu.com/minitool/doc
 - 收录：2026-11-29
