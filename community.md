@@ -74,7 +74,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 一张模特全身照 + 每套衣服一张四宫格图，产出同脸同机位的换装走秀竖屏短片，可直接发抖音 / 视频号 / 快手。
 
 - 亮点：流程是完整的——素材缺了可代生成、程序化生成 120BPM 卡点音乐、输出 1080×1920 9:16、抽帧逐张质检拦脸崩 / 串色 / 机位漂移；同时给出 SkillHub 发布页与 GitHub 源码，可对照 SKILL.md 学「一条视频流水线怎么封装成 Skill」。
-- 注意：GitHub 仓库仅 4 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
+- 注意：GitHub 仓库仅 5 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
 - 来源：https://cloud.tencent.com/developer/article/2791712 ；源码：https://github.com/CoderWanFeng/wanfeng-skills
 - 收录：2026-11-28
 
@@ -137,7 +137,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,383 ★
+### xiaohongshu-mcp（xpzouying） — 17,394 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。

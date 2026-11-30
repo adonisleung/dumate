@@ -4,7 +4,7 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-11-30 06:58（Asia/Shanghai）
+最近更新：2026-11-30 18:45（Asia/Shanghai）
 
 ## 目录
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-11-30 18:45：无新增——当日 12 条新增配额已由 06:30 轮用满（skills 3 / mcp 3 / prompts 3 / community 3），本轮未出现可按「官方大发布」例外放宽的一手发布（检索到的 Skills over MCP 报道仍源自 11-24 官方公告，已收录），按 v7 规则不突破上限；仅刷新 57 条 Star（skills 25 / mcp 22 / prompts 9 / community 1），并修正 prometheus 仓库改名为 prometheus/prometheus-mcp。
 
 - 2026-11-30 06:58：新增 12 条（skills 3 / mcp 3 / prompts 3 / community 3），刷新 51 条 Star；skills 为 anthropics/knowledge-work-plugins（Anthropic 官方）、cloudflare/security-audit-skill（Cloudflare 官方）、addyosmani/agent-skills；mcp 为 cloudflare/mcp（Cloudflare 官方，Code Mode 单入口）、vercel/next-devtools-mcp（Vercel 官方）、prometheus/prometheus-mcp-server（Prometheus 官方）；prompts 新增 HisMax/RedInk 与模板 11（虚拟模特换装）、模板 12（撕纸分层叠加）；community 3 条为掘金 Code Mode 实测（11-27）、启元机器人 × 小红书机器人 IP 大赛与 PrimeStore 技能商店（11-28）、掘金招聘 Agent 工具越权注入实验（11-20）。本轮未用「官方大发布」例外。
 - 2026-11-29 18:51：新增 1 条、刷新 53 条 Star（skills 21 / mcp 21 / prompts 10 / community 1）；当日 06:30 轮已用 11 条新增配额，按「每类每日 ≤3、合计每日 ≤12、当日合计最多 13」的规则，本轮仅剩 community 1 个名额，故 skills / mcp / prompts 三类不再新增；新增 1 条为小红书小工具官方「复制口令让 AI 按 SKILL.md 开发送审」流程（11-28，附官方容器文档）。本轮未用「官方大发布」例外。
