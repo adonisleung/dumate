@@ -195,13 +195,13 @@ Python 抓取框架 + MCP server + Agent Skill 三件套：静态页、JS 渲染
 - 收录：2026-11-29
 - 更新：2026-12-01
 
-### prometheus/prometheus-mcp-server — 150 ★
+### prometheus/prometheus-mcp（原 prometheus-mcp-server）— 150 ★
 Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标与告警规则、检索官方文档。
 
 - 亮点：监控排障从「贴截图问模型」变成「自己跑查询再解释」——支持执行 PromQL、列指标与元数据、看告警与规则、查文档，官方仓库跟着 Prometheus 版本走；适合把「为什么这条延迟高」这类问题交给 agent 自查。
-- 注意：星数只有 132，属小而官方；末次提交 2026-10-31，接生产 Prometheus 前先用只读账号试，避免 agent 误删规则。
+- 注意：星数只有 150，属小而官方；已改名为 prometheus-mcp，末次提交 2026-11-30，接生产 Prometheus 前先用只读账号试，避免 agent 误删规则。
 
-- 链接：https://github.com/prometheus/prometheus-mcp-server
+- 链接：https://github.com/prometheus/prometheus-mcp
 - 收录：2026-11-30
 - 更新：2026-12-01
 
