@@ -5,21 +5,21 @@
 
 ## 提示词库
 
-### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,912 ★
+### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 13,915 ★
 目前最大的 Nano Banana Pro 提示词库，1 万+ 条、16 种语言、带预览图，当日有提交。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
 - 收录：2026-11-26
 - 更新：2026-12-01
 
-### YouMind-OpenLab/awesome-gpt-image-2 — 10,347 ★
+### YouMind-OpenLab/awesome-gpt-image-2 — 10,350 ★
 2000+ 条 GPT Image 2 提示词，每日更新，带预览与多语言版本。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-gpt-image-2
 - 收录：2026-11-26
 - 更新：2026-12-01
 
-### ZeroLu/awesome-nanobanana-pro — 10,423 ★
+### ZeroLu/awesome-nanobanana-pro — 10,425 ★
 Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创意实验」等章节组织，每条附上原文 prompt 与出处。
 
 - 亮点：模板都是可直接套的完整句式，不是效果图堆砌；同一作者另有 Seedance 视频提示词库，图文一条线。
@@ -27,7 +27,7 @@ Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创�
 - 收录：2026-11-26
 - 更新：2026-12-01
 
-### TanShilongMario/PromptFill — 1,958 ★
+### TanShilongMario/PromptFill — 1,957 ★
 给 AI 绘图用的可视化「填空」提示词工作台：把长 prompt 拆成槽位，构建、管理、迭代。
 
 - 亮点：中文界面，适合把一次性灵感沉淀成可复用结构；支持 GPT / Midjourney / Nano Banana。
@@ -35,7 +35,7 @@ Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 创�
 - 收录：2026-11-26
 - 更新：2026-12-01
 
-### VigoZhao/AI-Visual-Prompt-Cookbook — 927 ★
+### VigoZhao/AI-Visual-Prompt-Cookbook — 935 ★
 把提示词做成 JSON 风格包，抄一份 style 即可保持整组图统一调性。
 
 - 适用：批量出系列图、电商套图。
@@ -73,7 +73,7 @@ GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考�
 - 收录：2026-11-26
 - 更新：2026-12-01
 
-### freestylefly/awesome-gpt-image-2 — 36,299 ★
+### freestylefly/awesome-gpt-image-2 — 36,319 ★
 Prompt as Code：GPT Image 2 / 2.5 的逆向工程案例库，546 个案例、20 多套工业级模板，每个案例附完整提示词与生成记录。
 
 - 亮点：完整 prompt 可一键复制，还有 2.5 同提示词对比专区（可拖动分割看差异）；另附 Claude Code skill 与插件市场入口，prompt 能被 agent 直接调用。
@@ -81,7 +81,7 @@ Prompt as Code：GPT Image 2 / 2.5 的逆向工程案例库，546 个案例、20
 - 收录：2026-11-27
 - 更新：2026-12-01
 
-### ai-boost/awesome-image-video-prompts — 3,611 ★
+### ai-boost/awesome-image-video-prompts — 3,636 ★
 主流图像 / 视频模型的 copy-ready 提示词合集，每条都配真实生成结果。
 
 - 亮点：同一创意跨模型横向对照，适合选模型、定参数；11-24 仍有更新。
@@ -105,7 +105,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-12-01
 
-### YouMind-OpenLab/ai-image-prompts-skill — 1,415 ★
+### YouMind-OpenLab/ai-image-prompts-skill — 1,417 ★
 跨模型的提示词检索 skill：1 万+ 条精选 prompt，按 11 个用途分类（社媒图 6,382 条、产品营销 3,709 条、头像 1,064 条…），一句话描述就返回最多 3 条候选。
 
 - 亮点：prompt 与模型解耦，同一句可套 Nano Banana Pro / 2、Seedream 5.0、GPT Image 1.5、Midjourney、FLUX；另有「内容配图」模式，贴文章正文让它按主题挑风格再改写；Claude Code 用 `npx skills i YouMind-OpenLab/ai-image-prompts-skill` 装，OpenClaw 走 clawhub，每日同步两次。
@@ -114,7 +114,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-12-01
 
-### wuyoscar/GPT-Image2-Skill — 6,230 ★
+### wuyoscar/GPT-Image2-Skill — 6,236 ★
 GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个 CLI：171 条编号案例分 31 类，每条配参考图，中英文档齐全。
 
 - 亮点：`gpt-image` 管生成与编辑、`get-prompt-from-image` 从成图反推 prompt，CLI 默认 2.6 Flare；还把「图 → GIF」「图 → 网页」这两步也写成可跑的命令，静态图能继续往下走。
@@ -123,7 +123,7 @@ GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个
 - 收录：2026-11-29
 - 更新：2026-12-01
 
-### shanliuling/dsh-image-gen — 1,932 ★
+### shanliuling/dsh-image-gen — 1,917 ★
 DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能读画布草图和圈选，还会先去 500+ 灵感库里检索合适的风格模板。
 
 - 亮点：一条消息最多出 10 张且单张失败不影响其余；支持角色一致性（保持同一主体只换场景）、圈哪改哪的局部重绘、同 prompt 多模型对比、GIF 动图；已有 ChatGPT / Grok / Google 订阅可直接登录，不必另买 API Key；覆盖 Gemini、OpenAI 兼容、Seedream、DashScope、GLM-Image 与本地 ComfyUI。
@@ -149,6 +149,14 @@ DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能
 - 链接：https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts
 - 收录：2026-12-01
 
+
+### LunarXuan/image-prompt-reverse — 1,218 ★
+高还原度「图片反推提示词」Skill（Codex / Claude Code 及兼容 Agent Skills 的环境）：把参考图拆成内容骨架与画风指纹，输出可直接生图的正向词，覆盖整图复现 / 画风迁移 / 构图复用 / 成图定点修词四种模式。
+
+- 亮点：开篇先锁定最影响相似度的 3–5 个视觉锚点，再分层描述，避免"看图说话"式的泛泛概括；默认输出 450–700 中文字符的连续自然语言正向词 + 英文等义版，目标工具支持独立负向词时再补 10–15 条英文负面词；附 17 组参考图/成图对照，每个案例给出中英正向词与中英负向词四份 TXT，可直接复制；末次提交 2026-11-27。
+- 注意：GPL-3.0；反推出的是"能复现这张图的描述"，不等于原作者当时的原始 prompt，商业稿仍需自己复核细节。
+- 链接：https://github.com/LunarXuan/image-prompt-reverse
+- 收录：2026-12-01
 
 ## 可复用模板
 
@@ -438,4 +446,3 @@ DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能
 - 用法提示：负向提示已写在正向里（Avoid ...），部分平台支持单独 negative 字段时把它拆过去更稳。
 - 来源：https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts/blob/HEAD/prompts/gpt-image-2-5-poster-prompts.md （原作者 @im_shahid7）
 - 收录：2026-12-01
-
