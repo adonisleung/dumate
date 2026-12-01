@@ -4,7 +4,7 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-01 06:40（Asia/Shanghai）
+最近更新：2026-12-01 18:57（Asia/Shanghai）
 
 ## 目录
 
@@ -12,8 +12,8 @@
 | --- | --- | --- |
 | [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 28 |
 | [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 28 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 18 库 + 13 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 25 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 19 库 + 13 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 26 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-01 18:30：新增 2 条（prompts 1 / community 1），刷新 62 条 Star（skills 27 / mcp 24 / prompts 10 / community 1）；当日 06:30 轮已用 10/12 新增配额，本轮仅剩 prompts 1、community 1 两个名额，skills / mcp 不再新增；新增为 LunarXuan/image-prompt-reverse（图片反推提示词 Skill，1,218 星，17 组案例带中英正向 + 负向词 TXT）与博客园《把 Skill 做成应用》（Skill 产品化的两层路径）。本轮未用「官方大发布」例外。
 
 - 2026-12-01 06:40：新增 10 条（skills 3 / mcp 3 / prompts 2 / community 2），刷新 65 条 Star；skills 为 google/skills、google/agents-cli（Google 官方）与 nextlevelbuilder/ui-ux-pro-max-skill（15.6 万星设计智能）；mcp 为 modelcontextprotocol/registry、modelcontextprotocol/ext-apps（MCP 官方）与 headroomlabs-ai/headroom（上下文压缩，8.1 万星）；prompts 新增 youart-open-source/awesome-gpt-image-2-5-prompts 与模板 13（霓虹涂鸦画廊快照）；community 2 条为中国移动「短信通知」SkillHub 官方技能、钛动科技 × 腾讯云 WorkBuddy 技能市场。当日新增配额已用 10/12，余 2 条留给 18:30 轮；本轮未用「官方大发布」例外。
 
