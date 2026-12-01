@@ -126,7 +126,6 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://baijiahao.baidu.com/s?id=1883013728461798570&wfr=spider&for=pc
 - 收录：2026-12-01
 
-
 ### 博客园《把 Skill 做成应用，才是 AI 真正"长出手脚"的时刻》（2026-11-24）
 作者 Frank3a 从"装了十几个 Skill 却用不顺"切入：Skill 只解决"AI 会不会做"，没解决"人能不能稳定用起来"——每次开新会话要重新解释用哪个 Skill、七八个参数要一条条敲。
 
@@ -134,6 +133,29 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：个人观点文，没有量化数据；适合已经囤了一堆 Skill、却觉得每次调用都费劲的人对照自查。
 - 来源：https://www.cnblogs.com/aigc/p/23764368
 - 收录：2026-12-01
+
+### 腾讯 Chatterfly 上线 Skills：首批 6 个，随口说的话直接成稿
+腾讯 12 月 1 日上线的 AI 语音助手，开启 Skills 后把口述内容整理成会议纪要、工作汇报、编程提示词等成稿；首批上线 6 个 Skill，覆盖电脑与手机四个平台。
+
+- 亮点：把 Skill 从「开发者装配件」推到「语音入口默认能力」，是 Skill 消费化的一个样本。
+- 注意：目前为一手产品发布后的转述（腾讯研究院 AI 速递 20261201），尚未见独立官方公告页。
+- 链接：https://m.sohu.com/a/1108527919_455313
+- 收录：2026-12-02
+
+### 腾讯云《WorkBuddy 完整使用教程：网络运营的 AI 执行体实战手册》（2026-12-01）
+把 WorkBuddy 拆成 Expert / Skill / Connector 三层，用运营场景讲清 Skill 该封什么、定时任务该怎么配。
+
+- 亮点：Skill 与 Prompt 的差别讲得清楚——「Prompt 是一次性指令，Skill 是可持久化、可调度、带版本和权限的工作流单元」；附「对象 + 要求 + 约束 + 验收」四段指令模板与 7 条避坑清单。
+- 链接：https://cloud.tencent.com/developer/article/2798848
+- 收录：2026-12-02
+
+### 腾讯云《GitHub 日榜趋势速报 | 2026-12-01》
+每日一期的 GitHub 日榜速报，按 24 小时涨星排序，每个仓库给一句话定位与仓库链接。
+
+- 亮点：查「当天哪些 skill / 工具在涨」比刷 trending 更快；本期把 Claude-BugHunter 排在第 3（30,114 星，24h +1,560），可与 skills.md 的条目前后对照。
+- 注意：文内星数为 12-01 08:01 抓取值，与仓库当前值有差，引用时以仓库为准。
+- 链接：https://cloud.tencent.com/developer/article/2798085
+- 收录：2026-12-02
 
 ## 小红书相关工具
 
@@ -162,14 +184,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,413 ★
+### xiaohongshu-mcp（xpzouying） — 17,417 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-01
+- 更新：2026-12-02
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
