@@ -127,6 +127,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 收录：2026-12-01
 
 
+### 博客园《把 Skill 做成应用，才是 AI 真正"长出手脚"的时刻》（2026-11-24）
+作者 Frank3a 从"装了十几个 Skill 却用不顺"切入：Skill 只解决"AI 会不会做"，没解决"人能不能稳定用起来"——每次开新会话要重新解释用哪个 Skill、七八个参数要一条条敲。
+
+- 亮点：把路径拆成两层——"想法 → Skill"是把经验固化成给 AI 看的说明书，"Skill → 应用"是给它配表单、历史记录与"最近打开"，让重复参数变成一次点选；并举了开源 AI 应用集 3acloud/openair 作为落地例子（每个应用背后对应一个 Skill）。
+- 注意：个人观点文，没有量化数据；适合已经囤了一堆 Skill、却觉得每次调用都费劲的人对照自查。
+- 来源：https://www.cnblogs.com/aigc/p/23764368
+- 收录：2026-12-01
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -154,7 +162,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,398 ★
+### xiaohongshu-mcp（xpzouying） — 17,413 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
