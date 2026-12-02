@@ -157,6 +157,30 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 链接：https://cloud.tencent.com/developer/article/2798085
 - 收录：2026-12-02
 
+### 腾讯云《Agent Skills 完全指南：从原理到实战》（2026-12-02）
+把 Skills 讲成三层：SKILL.md 结构（YAML 元信息 + 指令 + scripts/references/assets）、渐进式披露的加载顺序、以及与 MCP / Subagent 的分工边界，最后落到「怎么写、怎么调、怎么发」的流程。
+
+- 亮点：口径与官方规范对齐（Anthropic 2025-12 把 Agent Skills 做成开放标准、发布在 agentskills.io），并引用 Simon Willison「Skills 可能比 MCP 更重要」的判断解释为什么两条路线在合流；对「装了不触发」的解释停在 description 与 allowed-tools 层面，可直接当排查顺序用。
+- 注意：平台专栏文章，示例以 Claude Code 为主，迁到 Codex / Cursor 时目录位置与调用方式要另查各自文档。
+- 来源：https://cloud.tencent.com/developer/article/2800265
+- 收录：2026-12-03
+
+### CSDN《Agent Skills 工程化系列（二）：Skill 不是长提示词，也不是另一个 MCP》（2026-12-02）
+用一张五行对照表把 Prompt / Skill / MCP Tool / RAG / 工作流引擎摆在同一张手术台上，按形态、生命周期、触发权、可否执行、典型失败逐格判断，再给出「一个需求进来先问四个问题」的归属决策树。
+
+- 亮点：讲的是边界而不是概念——例如「有输入 schema、有副作用、要幂等，就别塞进 Skill」「流程文档丢进 RAG，检索到一段就当全文执行」这两条，直接对应技能库腐烂的真实原因；还给了该拆该合的硬信号（trigger 重叠率超三成、reference 零共享引用、评测指标分裂）。
+- 注意：作者个人方法论，没有量化实验；适合正在做技能库评审、被「更全」的 PR 卡住的人对照自查。
+- 来源：https://lubuxun.blog.csdn.net/article/details/171728850
+- 收录：2026-12-03
+
+### 什么值得买《这周AI圈都在装Skill，装十个不如装对三个》（2026-12-02）
+把十一月 Skills 热潮的数据与踩坑合成一篇：Skills 就是文件夹、靠 name+description 自动加载，瓶颈不在「不会装」而在「装了不调用」。
+
+- 亮点：给了三条可执行的装机纪律——先装 find-skills 这类元技能、第二装「你每周重复最多的那件活」、第三个留空位观察两周；点出两个高频故障（description 写成人话「Helps with PDFs.」导致不触发、name 与父目录不一致导致列表里不出现）；安全提醒写得直白：脚本不进上下文，来路不明的技能理论上能读环境变量里的 API 密钥。
+- 观察：文中引用的「小红书 codex 装 skill 教程 4.1 万赞 / 6.5 万收藏」与 GitHub 周榜（last30days-skill +4,898）可与 skills.md 条目前后对照；小红书上「求 Skill」的付费打包多数是开源文件转手卖。
+- 来源：https://post.smzdm.com/p/arzlooxw/
+- 收录：2026-12-03
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -184,14 +208,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,417 ★
+### xiaohongshu-mcp（xpzouying） — 17,435 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-02
+- 更新：2026-12-03
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
