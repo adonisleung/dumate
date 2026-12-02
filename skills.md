@@ -165,13 +165,14 @@ Google 官方 agents-cli：一套 CLI + 7 个 Agent Skills，把任意编码 age
 - 收录：2026-12-01
 - 更新：2026-12-02
 
-### elementalsouls/Claude-BugHunter — 31,640 ★
+### elementalsouls/Claude-BugHunter — 32,365 ★
 一套面向漏洞挖掘与外网红队工作的 Claude Code 技能包，仓库自述收录 85 个技能，覆盖侦察、攻击链构建、证据管理与报告交付。
 
 - 亮点：把「找洞 → 串联攻击链 → 存证 → 出报告」做成一条可复用的流水线，而不是单点提示词；2026-05-05 建库、12-01 仍有提交，24 小时涨星约 1,500（腾讯云 GitHub 日榜 12-01 记 30,114 星）。
 - 注意：仅限授权范围内的安全测试；技能包会调用命令行工具，装前先读 SKILL.md 与脚本。
 - 链接：https://github.com/elementalsouls/Claude-BugHunter
 - 收录：2026-12-02
+- 更新：2026-12-02
 
 ## 单点能力 skill
 
@@ -250,19 +251,21 @@ Claude Code 里的 `/graphify` 技能：把代码、PDF、Markdown、截图、�
 - 收录：2026-11-29
 - 更新：2026-12-02
 
-### DeadInternetStudios/100x-engineer-skill — 3,251 ★
+### DeadInternetStudios/100x-engineer-skill — 3,434 ★
 前 Cursor 工程师维护的编码 agent skill：把需求切成小块、逐块做形式化验证，再检查各块能否协同。
 
 - 亮点：直击「agent 说做完了、打开只算勉强能跑」的最后一公里；MIT 许可，带 CI 与 OpenSSF Scorecard，README 提供 20 种语言版本；2026-11-23 建库、12-01 仍在提交。
 - 链接：https://github.com/DeadInternetStudios/100x-engineer-skill
 - 收录：2026-12-02
+- 更新：2026-12-02
 
-### sybil-solutions/inference-optimisation-skill — 3,024 ★
+### sybil-solutions/inference-optimisation-skill — 3,030 ★
 本地 LLM 服务提速用的 agent skill，覆盖单并发/多并发 decode、投机解码、prefill、KV cache、启动与首 token 时延。
 
 - 亮点：不是罗列启动参数，而是给出「先算理论上限 → 一次只改一项 → 交错对照测量 → 长上下文回归把关」的爬山流程；README 附 Intel Arc、RTX 3090、4×H200 的实测前后数据，另有 PROMPT.md 供不支持 skill 的模型照做。
 - 链接：https://github.com/sybil-solutions/inference-optimisation-skill
 - 收录：2026-12-02
+- 更新：2026-12-02
 
 ## 候选待观察
 
