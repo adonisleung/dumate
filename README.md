@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-02 18:52（Asia/Shanghai）
+最近更新：2026-12-03 06:41（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 31 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 31 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 20 库 + 14 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 29 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 34 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 34 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 22 库 + 15 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 32 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-03 06:30：新增 11 条（skills 3 / mcp 3 / prompts 3 / community 3，未超当日配额），刷新 71 条 Star（skills 30 / mcp 26 / prompts 14 / community 1）；skills 为 cursor/plugins（Cursor 官方插件规范 + 官方插件，2.1 万星）、trailofbits/skills（Trail of Bits 官方安全技能）、mvanhorn/last30days-skill（7.95 万星，11 月最后一周单周 +4,898）；mcp 为 firecrawl/firecrawl-mcp-server（Firecrawl 官方）、apache/gravitino 的 MCP Gateway 0.1.0（Apache 官方首个版本，统一入口 + 身份透传 + 审计日志）、zhouxiaoka/autoclip（2.09 万星，本地 AI 剪辑 + MCP server）；prompts 为 jamez-bondos/awesome-gpt4o-images、NanmiCoder/open-image-prompts 与模板 15（便利店深夜群像，英文原文可直用）；community 为腾讯云《Agent Skills 完全指南》、CSDN《Agent Skills 工程化系列（二）》与什么值得买《装十个不如装对三个》。本轮未用「官方大发布」例外。
 
 - 2026-12-02 18:30：新增 1 条（mcp 1），刷新 7 条 Star（skills 3 / mcp 3 / prompts 1）；当日 06:30 轮已用 10 条新增配额，本轮只剩 1 个 mcp 名额，新增为 koala73/worldmonitor（91,406 星，托管 MCP server `worldmonitor.app/mcp` + REST API + 官方 SDK，按 MCP 草案 skills 扩展同时发布 Agent Skills）；skills / community 当日配额已满，prompts 检索收敛到已收录库与无原文的低质内容，按「宁少写不硬凑」保留 1 个名额未用。本轮未用「官方大发布」例外。
 - 2026-12-02 06:30：新增 10 条（skills 3 / mcp 2 / prompts 2 / community 3），刷新 61 条 Star（skills 27 / mcp 23 / prompts 10 / community 1）；skills 为 elementalsouls/Claude-BugHunter（3.1 万星，85 技能安全包）、DeadInternetStudios/100x-engineer-skill（逐块形式化验证）、sybil-solutions/inference-optimisation-skill（本地推理提速爬山流程）；mcp 为 shanselman/sandbox-mcp（一次性 Windows 11 真机）与 hridaya423/phonedriver（手机操作，自述省 6.9 倍 token）；prompts 新增 Yila-AI/awesome-scientific-figure-prompts 与模板 14（科学图形摘要三栏叙事）；community 3 条为腾讯 Chatterfly 首批 6 个 Skill、腾讯云 WorkBuddy Expert/Skill/Connector 教程、腾讯云 GitHub 日榜速报。mcp 只取 2 条：当轮新库中没有更符合「官方 > 高星 > 活跃」优先级的候选；本轮未用「官方大发布」例外。
