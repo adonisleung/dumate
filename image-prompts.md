@@ -114,7 +114,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-12-02
 
-### wuyoscar/GPT-Image2-Skill — 6,237 ★
+### wuyoscar/GPT-Image2-Skill — 6,249 ★
 GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个 CLI：171 条编号案例分 31 类，每条配参考图，中英文档齐全。
 
 - 亮点：`gpt-image` 管生成与编辑、`get-prompt-from-image` 从成图反推 prompt，CLI 默认 2.6 Flare；还把「图 → GIF」「图 → 网页」这两步也写成可跑的命令，静态图能继续往下走。
@@ -341,6 +341,7 @@ Style: journal graphical-abstract illustration. Soft semi-realistic medical illu
 - 用法：把 `Title` 与六段 `Panel` 的情节换掉即可，其余结构别动：先写死「同一角色每格都在场」（发型、衣服、眼镜逐项列出），再给每格一个物理动作而不是情绪描述，最后用 `crisp ink and flat spot colours on warm white paper, readable exact short text, no extra panels` 压住画风与格数。第 6 格的「回到原样、一切白干」是笑点落点，通常要保留。
 - 来源：https://github.com/wuyoscar/GPT-Image2-Skill （画廊 171 条、31 类，作者 @wuyoscar）
 - 收录：2026-11-29
+- 更新：2026-12-02
 
 ### 模板 11：虚拟模特换装，双图输入（Nano Banana Pro）
 
