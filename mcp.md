@@ -197,7 +197,7 @@ Python 抓取框架 + MCP server + Agent Skill 三件套：静态页、JS 渲染
 - 收录：2026-11-29
 - 更新：2026-12-02
 
-### prometheus/prometheus-mcp（原 prometheus-mcp-server）— 150 ★
+### prometheus/prometheus-mcp（原 prometheus-mcp-server）— 151 ★
 Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标与告警规则、检索官方文档。
 
 - 亮点：监控排障从「贴截图问模型」变成「自己跑查询再解释」——支持执行 PromQL、列指标与元数据、看告警与规则、查文档，官方仓库跟着 Prometheus 版本走；适合把「为什么这条延迟高」这类问题交给 agent 自查。
@@ -205,7 +205,7 @@ Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标�
 
 - 链接：https://github.com/prometheus/prometheus-mcp
 - 收录：2026-11-30
-- 更新：2026-12-01
+- 更新：2026-12-02
 
 ### headroomlabs-ai/headroom — 81,270 ★
 给 agent 压缩上下文的工具，三种用法：Python/TS 库、本地代理、MCP server，把工具输出、日志、JSON、RAG 片段压到更少 token 再喂给模型。
@@ -216,19 +216,29 @@ Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标�
 - 收录：2026-12-01
 - 更新：2026-12-02
 
-### shanselman/sandbox-mcp — 501 ★
+### shanselman/sandbox-mcp — 502 ★
 给 agent 一台全新、用完即毁的 Windows 11 真机（不是容器伪装的 Windows）：开机、部署、点按控件、抓崩溃、留证据、销毁。
 
 - 亮点：`sbx` CLI 可独立使用，MCP adapter 为可选层；官方实测端到端 GUI 采样约 40–50 秒；适合复现「在我机器上是好的」类问题与冒烟测试；v1.2.0 便携版自带 Node，无需 npm。
 - 注意：会启动真实虚拟机并涉及管理员级操作，首次安装按其 agent-setup 文档逐步确认。
 - 链接：https://github.com/shanselman/sandbox-mcp
 - 收录：2026-12-02
+- 更新：2026-12-02
 
-### hridaya423/phonedriver — 454 ★
+### hridaya423/phonedriver — 455 ★
 让 agent 操作真机或模拟器的 Android / iPhone：读屏、点按、回报变化，付款类动作前先向人确认。
 
 - 亮点：自述在九类手机任务上 token 总量比 mobile-mcp 少 6.9 倍；MCP（Claude Code / Codex / Cursor）与 CLI 两种用法；AGPL-3.0，2026-11-08 建库、12-01 仍在提交。
 - 链接：https://github.com/hridaya423/phonedriver
+- 收录：2026-12-02
+- 更新：2026-12-02
+
+### koala73/worldmonitor — 91,406 ★
+实时全球情报仪表盘，同时对外提供托管 MCP server（`https://worldmonitor.app/mcp`）与 REST API，把新闻、地缘冲突、航运卡点、市场行情、国家风险等公开数据直接喂给 agent。
+
+- 亮点：MCP 走 Streamable HTTP，`tools/list` 公开无需密钥，`tools/call` 用 `X-WorldMonitor-Key` 头或 OAuth 鉴权；先用 `npx worldmonitor tools` 即可在终端点出全部工具再决定接入。同一份数据有多入口：Tauri 桌面端、`npx worldmonitor` 终端仪表盘（地图、新闻、市场、冲突、军机、气候、预测市场、直播电视，免 API key）、`api.worldmonitor.app` 的 OpenAPI 规范，以及 Python / Node / Ruby / Go / Rust 官方 SDK。还按 MCP 草案 skills 扩展（`skills/list`、`skill://` 资源读取）发布自家 Agent Skills，「MCP + Skills 双栈」的少见样本。
+- 注意：AGPL-3.0；MCP 是托管服务不是本地进程，`tools/call` 需申请 API key（worldmonitor.app/pro），引用数据前核对其口径与时效。
+- 链接：https://github.com/koala73/worldmonitor
 - 收录：2026-12-02
 
 ## 调试、评测与索引
