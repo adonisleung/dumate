@@ -4,14 +4,14 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-03 18:40（Asia/Shanghai）
+最近更新：2026-12-04 06:31（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 34 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 34 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 37 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 37 |
 | [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 22 库 + 15 模板 |
 | [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 32 |
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-04 06:30：新增 6 条（skills 3 / mcp 3），刷新 skills 34 条、mcp 32 条 Star；skills 为 vercel-labs/skills（Vercel 官方 `npx skills` 工具链，42,199 星）、janestreet/agent_skills（Jane Street 官方，socratic-tutor 一个技能，15,229 星）、scenario-labs/skills（Scenario 官方，经其 MCP 出图 / 视频 / 3D，4,690 星）；mcp 为 exa-labs/exa-mcp-server（Exa 官方语义搜索，5,297 星）、1Panel-dev/mcp-1panel（1Panel 官方面板运维，172 星）、haris-musa/excel-mcp-server（Excel 读写含图表与透视表，4,397 星）。prompts / community 两类本轮无符合优先级的更新：prompt 候选（1lamech/ai-image-generator-prompts 163 星、fujc683/awesome-gpt-image-2-6-prompts 86 星）均无官方来源、星数过低，community 检索只命中短视频号与培训广告，小红书站内需登录无法核实一手内容，按「宁可少写」未收录。本轮未用「官方大发布」例外，剩余 6 个新增名额留给 18:30 轮。
 
 - 2026-12-03 18:30：无新增——当日 12 条新增配额已由 06:30 轮用满（skills 3 / mcp 3 / prompts 3 / community 3；上一条日志记「新增 11」为笔误），本轮未检索到可按「官方大发布」例外放宽的新一手发布（Skills over MCP 仍源自 11-24 官方公告，已收录且当日例外名额已用过），按 v7 规则不突破上限；实际刷新 skills 33 条、mcp 31 条 Star（较 06:41 普遍为 +1～+687 的小幅上涨，如 anthropics/skills 203,623 → 203,851、elementalsouls/Claude-BugHunter 33,075 → 33,762、morluto/rea 487,262 → 487,879），并为 4 条前一日采集的 mcp 条目（vercel/next-devtools-mcp、tadata-org/fastapi_mcp、shanselman/sandbox-mcp、hridaya423/phonedriver）补记更新日期；prompts / community 两类漂移均 ≤19 星（community 仅 xiaohongshu-mcp +19），按无实质变化未重写，Star 仍为 06:41 采集值。明日优先候选（本轮因配额未收录）：sickn33/agentic-awesome-skills（50,766 星）、K-Dense-AI/scientific-agent-skills（59,401 星）、vercel-labs/skills（42,116 星）。
 
