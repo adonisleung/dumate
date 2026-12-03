@@ -4,7 +4,7 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-03 06:41（Asia/Shanghai）
+最近更新：2026-12-03 18:40（Asia/Shanghai）
 
 ## 目录
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-03 18:30：无新增——当日 12 条新增配额已由 06:30 轮用满（skills 3 / mcp 3 / prompts 3 / community 3；上一条日志记「新增 11」为笔误），本轮未检索到可按「官方大发布」例外放宽的新一手发布（Skills over MCP 仍源自 11-24 官方公告，已收录且当日例外名额已用过），按 v7 规则不突破上限；实际刷新 skills 33 条、mcp 31 条 Star（较 06:41 普遍为 +1～+687 的小幅上涨，如 anthropics/skills 203,623 → 203,851、elementalsouls/Claude-BugHunter 33,075 → 33,762、morluto/rea 487,262 → 487,879），并为 4 条前一日采集的 mcp 条目（vercel/next-devtools-mcp、tadata-org/fastapi_mcp、shanselman/sandbox-mcp、hridaya423/phonedriver）补记更新日期；prompts / community 两类漂移均 ≤19 星（community 仅 xiaohongshu-mcp +19），按无实质变化未重写，Star 仍为 06:41 采集值。明日优先候选（本轮因配额未收录）：sickn33/agentic-awesome-skills（50,766 星）、K-Dense-AI/scientific-agent-skills（59,401 星）、vercel-labs/skills（42,116 星）。
 
 - 2026-12-03 06:30：新增 11 条（skills 3 / mcp 3 / prompts 3 / community 3，未超当日配额），刷新 71 条 Star（skills 30 / mcp 26 / prompts 14 / community 1）；skills 为 cursor/plugins（Cursor 官方插件规范 + 官方插件，2.1 万星）、trailofbits/skills（Trail of Bits 官方安全技能）、mvanhorn/last30days-skill（7.95 万星，11 月最后一周单周 +4,898）；mcp 为 firecrawl/firecrawl-mcp-server（Firecrawl 官方）、apache/gravitino 的 MCP Gateway 0.1.0（Apache 官方首个版本，统一入口 + 身份透传 + 审计日志）、zhouxiaoka/autoclip（2.09 万星，本地 AI 剪辑 + MCP server）；prompts 为 jamez-bondos/awesome-gpt4o-images、NanmiCoder/open-image-prompts 与模板 15（便利店深夜群像，英文原文可直用）；community 为腾讯云《Agent Skills 完全指南》、CSDN《Agent Skills 工程化系列（二）》与什么值得买《装十个不如装对三个》。本轮未用「官方大发布」例外。
 
