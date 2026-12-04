@@ -197,6 +197,30 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://www.163.com/dy/article/LD3ASPSG05118K7K.html
 - 收录：2026-12-04
 
+### 腾讯云《AI 圈都在装 Skill，装对三个就够了》（2026-12-02）
+把「提示词用完即散」与 Skill 的渐进式披露讲清楚了：启动时只扫 name + description（约 100 token），需要时才读全量，所以能挂几十个技能而不撑爆上下文。
+
+- 亮点：给出可核对的行业数据——Anthropic 官方 skills 仓库累计 20.2 万星、单月涨 1.8 万；小红书一条「codex 怎么装 skill」教程 4.1 万赞、6.5 万收藏；结论是「装十个不如装对三个」。
+- 注意：个人专栏文章，数据引自公开榜单，未附原始链接。
+- 来源：https://cloud.tencent.com/developer/article/2800283
+- 收录：2026-12-05
+
+### 研趣考研开源「真题 Skill」：教育行业首个（2026-12-03）
+考研机构把服务付费学员的真题解析做成 Skill，同步上线豆包技能库、SkillHub、GitHub、Gitee 四个渠道，全部免费。
+
+- 亮点：首批开放数学（一）、英语（二）、思政 3 科，每份含真题原卷 + 逐题解析 + 7 个规律维度（考点频次、章节关联、干扰项设置等）；后续分批开放择校、学习计划、复试框架。
+- 注意：机构公关稿（网易号发布），「行业首个」为对方口径；真题版权归教育部教育考试院，解析以仓库最新版为准。
+- 来源：https://www.163.com/dy/article/LD814MT105529X6T.html
+- 收录：2026-12-05
+
+### 网易号《你的 AI 编程助手能读 .env 吗？十分钟自查清单》（2026-12-05）
+按 Claude Code / Codex / Cursor 三套配置，把「本该拦住 AI 的开关」逐项过一遍，并盘点每个 MCP 服务器的权限半径。
+
+- 亮点：清单可照做——`permissions.deny` / `ask`、`sandbox.filesystem.denyRead`、Codex 的 `approval_policy`（`untrusted` 已废弃）、Cursor 的 `.cursorignore` 挡不住终端与 MCP；收尾用「让它读 .env 应被拒绝」做 60 秒实弹验证。
+- 注意：自媒体转述 PTS 咨询机构做法，键名核对于 2026-12-03，版本不符时以厂商文档为准。
+- 来源：https://www.163.com/dy/article/LDC54TDL05561FZD.html
+- 收录：2026-12-05
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -224,14 +248,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,435 ★
+### xiaohongshu-mcp（xpzouying） — 17,465 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-03
+- 更新：2026-12-05
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
