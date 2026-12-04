@@ -2,17 +2,17 @@
 
 > 面向 Claude Code、Codex、Cursor 等编码 agent 的 Skill 与插件仓库。
 > 维护：每天 06:30 / 18:30 增量追加，已收录条目不再重复写入。
-> Star 为采集当日数值（2026-12-04），仅作参考。
+> Star 为采集当日数值（2026-12-05），仅作参考。
 
 ## 官方与高星
 
-### anthropics/skills — 203,985 ★
+### anthropics/skills — 204,371 ★
 Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx / xlsx）开源，附 skill 规范与模板。
 
 - 亮点：可直接当作 skill 写法参考；官方维护，兼容性最好。
 - 链接：https://github.com/anthropics/skills
 - 收录：2026-11-26
-- 更新：2026-12-04
+- 更新：2026-12-05
 
 ### obra/superpowers — 332,321 ★
 agentic 技能框架与软件开发方法论。
@@ -22,21 +22,21 @@ agentic 技能框架与软件开发方法论。
 - 收录：2026-11-26
 - 更新：2026-12-04
 
-### VoltAgent/awesome-agent-skills — 37,754 ★
+### VoltAgent/awesome-agent-skills — 37,788 ★
 1000+ 精选技能目录，人工筛选并标注兼容 Claude Code / Codex / Cursor / Gemini CLI 等。
 
 - 亮点：找技能比翻 GitHub topics 快，适合当索引用。
 - 链接：https://github.com/VoltAgent/awesome-agent-skills
 - 收录：2026-11-26
-- 更新：2026-12-04
+- 更新：2026-12-05
 
-### heygen-com/hyperframes — 95,205 ★
+### heygen-com/hyperframes — 95,751 ★
 HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude Code / Codex 从零重做一条视频。
 
 - 亮点：写 HTML 再渲成 MP4，动效走 GSAP，成片可版本化；Apache-2.0，另有免费 Studio 桌面版。
 - 链接：https://github.com/heygen-com/hyperframes
 - 收录：2026-11-26
-- 更新：2026-12-04
+- 更新：2026-12-05
 
 ### alibaba/open-code-review — 58,094 ★
 阿里开源的代码审查工具：确定性流水线 + LLM Agent 混合架构，精确到行级评论。
@@ -46,40 +46,40 @@ HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude C
 - 收录：2026-11-26
 - 更新：2026-12-04
 
-### obsidianmd/obsidian-skills — 56,045 ★
+### obsidianmd/obsidian-skills — 56,245 ★
 Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，以及 Markdown、Bases、JSON Canvas 这些开放格式。
 
 - 亮点：严格按 Agent Skills 规范写，Claude / ChatGPT / Codex / Cursor / Copilot / OpenCode 都能装；Obsidian 本身已是 Claude、ChatGPT、Cursor、Kiro 的官方插件；Claude Code 里 `claude plugin marketplace add obsidianmd/obsidian-skills` 两行装完，之后 `claude plugin update` 跟着官方升级。
 - 链接：https://github.com/obsidianmd/obsidian-skills
 - 收录：2026-11-28
-- 更新：2026-12-04
+- 更新：2026-12-05
 
-### affaan-m/ECC — 315,560 ★
+### affaan-m/ECC — 316,252 ★
 agent harness 性能优化系统：skills、instincts、memory、安全约束与研究优先的开发流程，一套装到 Claude Code / Codex / OpenCode / Cursor。
 
 - 亮点：年初建仓、11 月已 31 万星，是 skills 类里星数最高的一档；以 `ecc@ecc` 插件形态安装，MIT 永久开源，Pro 是面向私有仓库的托管 GitHub App（19 美元/席位/月起）；11-23 仍有提交。
 - 注意：README 反复强调只从官方渠道（GitHub 仓库、npm 包 ecc-universal / ecc-agentshield、GitHub App、ecc.tools）安装，第三方镜像可能被投毒；模块多，先按 guided setup 跑一遍再决定留哪些。
 - 链接：https://github.com/affaan-m/ECC
 - 收录：2026-11-28
-- 更新：2026-12-04
+- 更新：2026-12-05
 
-### anthropics/claude-plugins-official — 49,060 ★
+### anthropics/claude-plugins-official — 49,148 ★
 Anthropic 官方的 Claude 插件市场与自维护插件仓库，第三方插件的提交入口已统一到 claude.ai/directory/manage。
 
 - 亮点：官方一手渠道，`/plugin install {plugin-name}@claude-plugins-official` 直接装；仓库分 `/plugins`（Anthropic 团队自研）与 `/external_plugins`（早期收录的第三方，以及 Discord、iMessage、Telegram 等通道插件）；`/plugins/example-plugin` 是官方给的插件写法参考实现，每个插件目录在 PR 时都会过检查。
 - 注意：官方明确声明不审核插件内含的 MCP server 与文件行为，装前仍要看插件主页；`marketplace.json` 正在收缩为只列 Anthropic 自家插件，第三方走网页目录。
 - 链接：https://github.com/anthropics/claude-plugins-official
 - 收录：2026-11-28
-- 更新：2026-12-04
+- 更新：2026-12-05
 
-### google-labs-code/stitch-skills — 15,894 ★
+### google-labs-code/stitch-skills — 16,367 ★
 Google Stitch 的 Agent Skills 与插件集，按 Agent Skills 开放标准组织，把「设计稿 → 可运行前端」这一段落进编码 agent。
 
 - 亮点：拆成 stitch-design / stitch-build / stitch-utilities 三个插件，按需要装；Codex、Antigravity、Gemini CLI、Claude Code、Cursor、OpenCode 均支持，Codex 可用 `codex plugin marketplace add ... --sparse` 只拉插件目录，clone 快；11-28 仍在提交。
 - 注意：依赖 Stitch 服务与 Google 账号；OpenCode 走手动安装，不是 marketplace 一条命令。
 - 链接：https://github.com/google-labs-code/stitch-skills
 - 收录：2026-11-28
-- 更新：2026-12-04
+- 更新：2026-12-05
 
 ### github/awesome-copilot — 41,809 ★
 GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skills、hooks、workflows、plugins，内容由社区贡献。
@@ -118,7 +118,7 @@ Anthropic 官方开源的 Knowledge Work 插件集：11 个按岗位打包的插
 - 收录：2026-11-30
 - 更新：2026-12-04
 
-### cloudflare/security-audit-skill — 81,874 ★
+### cloudflare/security-audit-skill — 82,278 ★
 Cloudflare 官方开源的安全审计 skill：把编码 agent 变成安全审计员，六阶段跑完侦察 → 覆盖式排查 → 候选验证 → 结构化输出 → 独立复核 → 中立报告。
 
 - 亮点：就是 Cloudflare 内部漏洞挖掘 harness 的起点版本（官方博客 Build your own vulnerability harness 有完整说明）；每个候选漏洞都交给全新的 verifier 去「证伪」，findings 按 report-schema.json 落成 confirmed / needs_validation / rejected，比让模型整体扫一遍的误报率低得多。
@@ -126,7 +126,7 @@ Cloudflare 官方开源的安全审计 skill：把编码 agent 变成安全审�
 
 - 链接：https://github.com/cloudflare/security-audit-skill
 - 收录：2026-11-30
-- 更新：2026-12-04
+- 更新：2026-12-05
 
 ### addyosmani/agent-skills — 122,497 ★
 Addy Osmani 公开的工程技能集：25 个技能 + 9 个斜杠命令，把「定义 → 计划 → 构建 → 验证 → 评审 → 发布」做成一条可执行流水线。
@@ -192,13 +192,13 @@ Trail of Bits 官方的安全技能集：把审计工作流拆成可加载的 sk
 - 收录：2026-12-03
 - 更新：2026-12-04
 
-### vercel-labs/skills — 42,143 ★
+### vercel-labs/skills — 42,334 ★
 Vercel 官方的开放 Agent Skills 工具链（`npx skills`）：一条命令把技能装进 Claude Code / Codex / Cursor 等宿主，也能把自己写的技能发布出去。
 
 - 亮点：官方维护、MIT；`npx skills add` 与 `update` 覆盖安装和升级，同一份技能目录跨宿主通用，团队不用为每个 IDE 各维护一套；12-03 仍有提交。
 - 链接：https://github.com/vercel-labs/skills
 - 收录：2026-12-04
-- 更新：2026-12-04
+- 更新：2026-12-05
 
 ### janestreet/agent_skills — 15,389 ★
 Jane Street 官方开源的 agent 技能仓库，首发一个 `socratic-tutor`：先做诊断，再给 0–5 级技能图谱，一次只问一个问题，配间隔复习。
@@ -207,6 +207,14 @@ Jane Street 官方开源的 agent 技能仓库，首发一个 `socratic-tutor`�
 - 链接：https://github.com/janestreet/agent_skills
 - 收录：2026-12-04
 - 更新：2026-12-04
+
+### google-deepmind/robotics-antigravity-plugin — 499 ★
+Google DeepMind 官方机器人插件：agent 写控制器，先在 MuJoCo 仿真里跑通，再把同一份代码放到真实机械臂上执行。
+
+- 亮点：官方一手仓库；没有硬件也能只在仿真里做闭环控制与硬件 bring-up，README 自带可套用的示例 prompt（饼干分拣、双臂咖啡店场景）。
+- 注意：面向 Antigravity / Agent Skills 运行时，需要 MuJoCo 与机械臂 SDK；近期活跃度一般（最近提交 2026-11-25）。
+- 链接：https://github.com/google-deepmind/robotics-antigravity-plugin
+- 收录：2026-12-05
 
 ## 单点能力 skill
 
@@ -219,21 +227,21 @@ Jane Street 官方开源的 agent 技能仓库，首发一个 `socratic-tutor`�
 - 收录：2026-11-26
 - 更新：2026-12-04
 
-### kajisho5/ffmpeg-skill — 14,143 ★
+### kajisho5/ffmpeg-skill — 14,228 ★
 给编码 agent 用的本地视频编辑器，42 个 FFmpeg 工具封装成机器可读契约，附 MCP server。
 
 - 亮点：切割、字幕、转码可用一句话调用，输出可验证。
 - 链接：https://github.com/kajisho5/ffmpeg-skill
 - 收录：2026-11-26
-- 更新：2026-12-04
+- 更新：2026-12-05
 
-### Agents365-ai/drawio-skill — 11,095 ★
+### Agents365-ai/drawio-skill — 11,119 ★
 自然语言、代码、Terraform / K8s / SQL / OpenAPI 转可编辑 drawio 架构图。
 
 - 亮点：支持增量同步、漂移对比，可导出 HTML / PPTX / Mermaid，架构图能进 CI。
 - 链接：https://github.com/Agents365-ai/drawio-skill
 - 收录：2026-11-26
-- 更新：2026-12-04
+- 更新：2026-12-05
 
 ### op7418/guizang-social-card-skill — 8,372 ★
 小红书图文与公众号封面成套产出。
@@ -310,13 +318,29 @@ Claude Code 里的 `/graphify` 技能：把代码、PDF、Markdown、截图、�
 - 收录：2026-12-03
 - 更新：2026-12-04
 
-### scenario-labs/skills — 4,578 ★
+### scenario-labs/skills — 4,776 ★
 Scenario 官方的技能集：让 agent 通过 Scenario MCP 直接产出可商用的图像、视频、音频与 3D 资产，另带 Blender、ZBrush、Maya、Unreal、Unity、Godot、Roblox Studio 的专家工具。
 
 - 亮点：技能先替你选模型、先报价再生成，避免「跑完才发现贵」；MIT，12-02 仍有提交。
 - 链接：https://github.com/scenario-labs/skills
 - 收录：2026-12-04
-- 更新：2026-12-04
+- 更新：2026-12-05
+
+### xikhar/papercraft — 2,755 ★
+把任何主题做成「立体纸艺弹出书」风格的 agent skill：印刷卡纸、折页铰链、纸层阴影、移轴微距镜头，可产出网页、游戏、短视频与静帧。
+
+- 亮点：不是提示词模板而是带可运行代码的方法包（three.js + capture.py），支持 16:9 / 9:16 / 4:5 / 4K 多规格；`npx skills add xikhar/papercraft` 一行装。
+- 注意：风格强绑定，适合做视觉差异化，不适合通用网页改版。
+- 链接：https://github.com/xikhar/papercraft
+- 收录：2026-12-05
+
+### erkamyaman/unslop-anything — 2,757 ★
+专门治「一眼 AI」的 agent skill：37 条检测规则 + 一个命令，把紫色渐变、假数据、堆 emoji 的界面改回原生观感。
+
+- 亮点：结论来自 500 万条应用评论的实证研究（仓库内 research/），零依赖，`npx unslop-anything` 即用，兼容 6 种 agent。
+- 注意：偏 UI / 文案层面的「去 AI 味」，不替代设计评审；与已收录的 heydamir/unslop 属同类不同实现，可按团队口味二选一。
+- 链接：https://github.com/erkamyaman/unslop-anything
+- 收录：2026-12-05
 
 ## 候选待观察
 
