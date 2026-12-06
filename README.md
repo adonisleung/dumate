@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-06 18:50（Asia/Shanghai）
+最近更新：2026-12-07 06:55（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 43 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 43 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 27 库 + 18 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 41 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 46 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 46 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 28 库 + 19 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 44 |
 
 ## 条目格式
 
@@ -26,6 +26,7 @@
 
 ## 更新日志
 
+- 2026-12-07 06:55：新增 11 条（skills 3 / mcp 3 / image-prompts 2 / community 3），刷新 91 条 Star（skills 42 / mcp 32 / image-prompts 16 / community 1）；skills 三条全部官方来源：vercel-labs/agent-skills（35,542 星，Vercel 官方技能合集，vercel-optimize / react-best-practices / web-design-guidelines）、TencentCloud/TencentDB-Agent-Memory（31,368 星，腾讯云官方团队级记忆中枢，Skill 资产从对话中提炼）、NVIDIA/skills（4,368 星，NVIDIA 官方技能与插件目录，技能每日镜像）；mcp 为 timescale/pg-aiguide（1,892 星，Timescale 官方，同一内容可作 Skill / 公共 MCP / Claude 插件）、GLips/Figma-Context-MCP（16,393 星，Figma 布局数据直喂编码 agent）、CursorTouch/Windows-MCP（12,542 星，Windows 桌面 Computer Use）；image-prompts 收 1 库 smixs/visual-skills（839 星，按导演思路写视频 prompt、按美术指导写图片 prompt，禁用 cinematic / epic 类占位词）与 1 模板（情绪-物体-终帧 + 三段镜头卡，Seedance 2.5 原文可直用）；community 3 条为腾讯云《Agent Harness 工具共享全解》（12-02，含 238 个技能包 99% 有 Skill Smell 的实证）、腾讯云《多 Agent 协作与记忆治理能力透视》（12-01）与微信云开发官方 Skill 三件套（skillhub.cn/tencent-adm，虚拟支付 10 分钟接入，文档最后编辑 09-04 已注明）。本轮未用「官方大发布」例外，合计 11 条，未触达 12 条上限。明日优先候选（本轮按官方优先排序未收录）：Leonxlnx/taste-skill（126,387 星）、JuliusBrussee/caveman（125,248）、tt-a1i/archify（104,509）、OpenMontageInc/OpenMontage（85,919）、anthropics/claude-plugins-community（4,987，与已收录 claude-plugins-official 同域）、shubhamsaboo/awesome-llm-apps（147,081）；mcp 侧 xerj-org/xerj（25,118）、Evil0ctal/Douyin_TikTok_Download_API（21,773）、mobile-next/mobile-mcp（11,151）。
 - 2026-12-06 19:02：新增 2 条（image-prompts 1 / community 1），刷新 111 条 Star（skills 43 / mcp 41 / image-prompts 26 / community 1）；skills、mcp 两类当日 3 条新增配额已由 06:57 轮用满，按 v7 规则本轮不再新增，四类合计新增 2 条，远低于 12 条上限。image-prompts 新增 bayue-syj/shuixian-prompts（631 星，中文 AI 绘画提示词库「水仙的AI提示词」，6,343 条 / 15 大类 · 79 细类，每条配效果图，支持拼音首字母与媒介 / 风格 / 色调分面检索，12-03 仍有提交）；community 新增腾讯云《腾讯开源 TeamAI 把规则、Skills 和经验收进 Git》（对应 Tencent/teamai-cli，6,018 星，12-06 仍有提交，官方一手：把 Skills / Rules / Hooks / MCP 收进 Git 做团队级同步与回滚）。image-prompts 另 1 个名额未用：当轮其余 prompt 候选星数多在 100–378 且多为同质衍生库或纯工具，按「宁少写不硬凑」保留。本轮未用「官方大发布」例外。awslabs/mcp 的 Star 本轮抓取成功（9,996），已按新值更新并移除「Star 未更新」标注；涨幅最大的为 mattpocock/skills（+417）、morluto/rea（+390）、janestreet/agent_skills（+278）。
 - 2026-12-06 06:57：新增 9 条（skills 3 / mcp 3 / image-prompts 1 / community 2），刷新 84 条 Star（skills 39 / mcp 32 / image-prompts 13 / community 0，community 两条 GitHub 条目星数本轮无变化）；skills 三条全部是官方来源：NVIDIA/SkillSpector（28,877 星，装 skill 前的安全扫描器，官方援引的研究子集里 3.1 万个 skill 有 26.1% 含漏洞）、google/elephant-goldfish-model（25,266 星，Google 开源的「带上下文起草 + 换脑子评审」插件）、anthropics/claude-for-legal（10,180 星，官方法务插件套件，同一份源码可装插件也可走 Managed Agents API）；mcp 为 google/mcp-security（Google 官方 SecOps / SOAR / GTI / SCC MCP server，含托管 Remote MCP，552 星）、sansan0/TrendRadar（64,099 星，中文舆情热榜 + 自带 MCP v4.2.0）、ahujasid/mcp-for-blender（37,421 星，Blender 3D 建模，原 blender-mcp）；image-prompts 只收 1 条 sjh9714/krea2-wildcards（514 条 Krea 2 Turbo 提示词逐条配成图，35 星），当轮其余候选星数在 0–35 且无可校验原文，按「宁少写不硬凑」保留 2 个名额；community 为网易号《15 个点点 Prompt》（12-03，用小红书站内数据找虚拟产品机会）与人邮教育《从提示词到 Skill：高校教师最值得装的十个教学技能包》。awslabs/mcp 本轮 Star 抓取失败，保留旧值并标注「Star 未更新（2026-12-06）」。本轮未用「官方大发布」例外，合计 9 条，未触达 12 条上限。明日优先候选（本轮按「官方优先」排序未收录）：thedotmack/claude-mem（121,870 星）、tt-a1i/archify（103,668）、ayghri/i-have-adhd（64,649）、coreyhaines31/marketingskills（64,566）、sickn33/agentic-awesome-skills（50,879）、Egonex-AI/Understand-Anything（95,547）；mcp 侧 mksglu/context-mode（34,869）、xerj-org/xerj（24,258）、Evil0ctal/Douyin_TikTok_Download_API（21,756）。
 
