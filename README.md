@@ -4,7 +4,7 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-06 06:57（Asia/Shanghai）
+最近更新：2026-12-06 18:50（Asia/Shanghai）
 
 ## 目录
 
@@ -12,8 +12,8 @@
 | --- | --- | --- |
 | [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 43 |
 | [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 43 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 26 库 + 18 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 40 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 27 库 + 18 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 41 |
 
 ## 条目格式
 
@@ -26,6 +26,7 @@
 
 ## 更新日志
 
+- 2026-12-06 19:02：新增 2 条（image-prompts 1 / community 1），刷新 111 条 Star（skills 43 / mcp 41 / image-prompts 26 / community 1）；skills、mcp 两类当日 3 条新增配额已由 06:57 轮用满，按 v7 规则本轮不再新增，四类合计新增 2 条，远低于 12 条上限。image-prompts 新增 bayue-syj/shuixian-prompts（631 星，中文 AI 绘画提示词库「水仙的AI提示词」，6,343 条 / 15 大类 · 79 细类，每条配效果图，支持拼音首字母与媒介 / 风格 / 色调分面检索，12-03 仍有提交）；community 新增腾讯云《腾讯开源 TeamAI 把规则、Skills 和经验收进 Git》（对应 Tencent/teamai-cli，6,018 星，12-06 仍有提交，官方一手：把 Skills / Rules / Hooks / MCP 收进 Git 做团队级同步与回滚）。image-prompts 另 1 个名额未用：当轮其余 prompt 候选星数多在 100–378 且多为同质衍生库或纯工具，按「宁少写不硬凑」保留。本轮未用「官方大发布」例外。awslabs/mcp 的 Star 本轮抓取成功（9,996），已按新值更新并移除「Star 未更新」标注；涨幅最大的为 mattpocock/skills（+417）、morluto/rea（+390）、janestreet/agent_skills（+278）。
 - 2026-12-06 06:57：新增 9 条（skills 3 / mcp 3 / image-prompts 1 / community 2），刷新 84 条 Star（skills 39 / mcp 32 / image-prompts 13 / community 0，community 两条 GitHub 条目星数本轮无变化）；skills 三条全部是官方来源：NVIDIA/SkillSpector（28,877 星，装 skill 前的安全扫描器，官方援引的研究子集里 3.1 万个 skill 有 26.1% 含漏洞）、google/elephant-goldfish-model（25,266 星，Google 开源的「带上下文起草 + 换脑子评审」插件）、anthropics/claude-for-legal（10,180 星，官方法务插件套件，同一份源码可装插件也可走 Managed Agents API）；mcp 为 google/mcp-security（Google 官方 SecOps / SOAR / GTI / SCC MCP server，含托管 Remote MCP，552 星）、sansan0/TrendRadar（64,099 星，中文舆情热榜 + 自带 MCP v4.2.0）、ahujasid/mcp-for-blender（37,421 星，Blender 3D 建模，原 blender-mcp）；image-prompts 只收 1 条 sjh9714/krea2-wildcards（514 条 Krea 2 Turbo 提示词逐条配成图，35 星），当轮其余候选星数在 0–35 且无可校验原文，按「宁少写不硬凑」保留 2 个名额；community 为网易号《15 个点点 Prompt》（12-03，用小红书站内数据找虚拟产品机会）与人邮教育《从提示词到 Skill：高校教师最值得装的十个教学技能包》。awslabs/mcp 本轮 Star 抓取失败，保留旧值并标注「Star 未更新（2026-12-06）」。本轮未用「官方大发布」例外，合计 9 条，未触达 12 条上限。明日优先候选（本轮按「官方优先」排序未收录）：thedotmack/claude-mem（121,870 星）、tt-a1i/archify（103,668）、ayghri/i-have-adhd（64,649）、coreyhaines31/marketingskills（64,566）、sickn33/agentic-awesome-skills（50,879）、Egonex-AI/Understand-Anything（95,547）；mcp 侧 mksglu/context-mode（34,869）、xerj-org/xerj（24,258）、Evil0ctal/Douyin_TikTok_Download_API（21,756）。
 
 - 2026-12-05 18:38：新增 1 条（image-prompts 1），刷新 89 条 Star（skills 39 / mcp 34 / image-prompts 15 / community 1）；skills、mcp、community 三类当日各 3 条新增配额已由 06:30 轮用满，按 v7 规则本轮不再新增，四类合计新增 1 条，远低于 12 条上限。新增为 dongyubin/Awesome-AI-Images-Prompts（309 星，中文跨模型生图提示词合集，覆盖 GPT Image 2 / 2.5、Nano Banana Pro、即梦、Seedream 4.0、混元 3.0 等，按「教授白板图 / 票据风封面 / 手写学习笔记」等出图场景组织，当日有提交；README 前段夹带大量推广链接，已在条目「注意」里注明只看正文两节）。本轮未用「官方大发布」例外：当日检索到的 Skills over MCP 仍为 11-24 官方公告（已收录），Anthropic Newsroom 12-05 无 skill / MCP 一手发布。Star 刷新中涨幅较大的为 mattpocock/skills（+1,418）、morluto/rea（+1,387）、elementalsouls/Claude-BugHunter（+975）、janestreet/agent_skills（+898）。明日优先候选（本轮因配额未收录）：garrytan/gstack（142,554 星）、Leonxlnx/taste-skill（125,761）、pbakaus/impeccable（122,248）、sickn33/agentic-awesome-skills（50,853）、NVIDIA/SkillSpector（28,817，技能安全扫描）、tt-a1i/archify（103,466）；mcp 侧 mksglu/context-mode（34,850）、xerj-org/xerj（23,316）、microsoft/mcp-for-beginners（17,802）。
