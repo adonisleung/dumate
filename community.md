@@ -229,6 +229,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://mp.weixin.qq.com/s?__biz=MzA3Mzk1Mjg1NA==&mid=2247554769&idx=5&sn=834aa2f99fbaf11692a8d03cec910c59
 - 收录：2026-12-06
 
+### 腾讯云《腾讯开源 TeamAI 把规则、Skills 和经验收进 Git》
+腾讯开源 TeamAI（teamai-cli）：把 Skills、Rules、Docs、Hooks、MCP 与团队经验放进 Git 管理，一份资源同步到 Claude Code / Codex / Cursor / CodeBuddy。
+
+- 亮点：正面解决「每个人一套 AI 配置」的老问题——`teamai init .` 把团队资产提交到项目的 `.teamai/`，成员 clone 即带走基础配置，会话启动再拉取已合并的更新；Hooks 在 `hooks.yaml` 声明后按各工具原生格式注入，MCP 一处声明多端写入原生配置；分发路线是 push → review & merge → pull，合并后由 SessionStart hook 触发 `teamai pull`，规则变成可 review、可回滚的团队版本。
+- 注意：它管的是模型「上岗前的工作手册」，不负责多 Agent 编排；会写各工具的原生配置，接入前先过一遍 Hooks / MCP 的安全评审。仓库 6,018 星，12-06 仍有提交。
+- 来源：https://cloud.tencent.com/developer/article/2802973 ；仓库：https://github.com/Tencent/teamai-cli
+- 收录：2026-12-06
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -256,14 +264,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,477 ★
+### xiaohongshu-mcp（xpzouying） — 17,497 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-05
+- 更新：2026-12-06
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
