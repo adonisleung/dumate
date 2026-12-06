@@ -237,6 +237,25 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://cloud.tencent.com/developer/article/2802973 ；仓库：https://github.com/Tencent/teamai-cli
 - 收录：2026-12-06
 
+### 腾讯云《Agent Harness 工具共享全解：Skills、MCP 与 API 接入指南》（2026-12-02）
+把「Agent = 大模型 + Harness」拆清楚：Harness 管调度、权限、上下文、Hooks 与验证回路，Skills 是程序性知识，MCP 是外部连接协议，并用四层共享架构表对比跨客户端复用度与工程成本。
+- 亮点：引用 UC Irvine 团队对 238 个真实技能包的实证——超过 99% 的 SKILL.md 至少有一处编写缺陷（Skill Smell），是少见的量化证据；给「先采用最简方案、仅在必要时增加复杂度」的选型顺序。
+- 链接：https://cloud.tencent.com/developer/article/2798321
+- 收录：2026-12-07
+
+### 腾讯云《2026 多 Agent 协作与记忆治理能力透视：从共享经验到按角色装配》（2026-12-01）
+多 Agent 失败中约 36.9% 归因于 Agent 之间的对齐失当；记忆拓扑分共享 / 隔离 / 分级三种，分级（scoped）记忆按 user / agent / session / app 打标签检索，写入侧用置信度阈值、时序衰减与来源追踪抑制污染。
+- 亮点：把腾讯云 TencentDB Agent Memory 的 Memory Hub 拆成「产生资产—团队流动—新成员读档」的闭环，四类资产 Chat Memory / Skill / Wiki / CodeGraph 分别对应偏好、可复用技能、结构化文档与调用关系；点明「一个 Agent 的幻觉进入共享记忆，会被所有读它的人放大」。
+- 链接：https://cloud.tencent.com/developer/article/2799091
+- 收录：2026-12-07
+
+### 微信云开发官方 Skill 三件套：小程序虚拟支付 10 分钟接入（SkillHub，文档最后编辑 2026-09-04）
+微信官方文档给出的完整 Skill 落地范例：Nightly 版开发者工具内置 Skill / MCP 能力，三个官方技能（miniprogram-virtualpay-person 虚拟支付、miniprogram-development 小程序开发、wechatide-skill 开发者工具 CLI）由 Agent 自己装、自己部署云函数、自己订阅 7 类支付回调。
+- 亮点：SkillHub 官方命名空间 `tencent-adm` 的技能页可直达（skillhub.cn/skills/tencent-adm/...），并有「复制 Skill 安装提示词」一键装；配合「微信开发者工具 MCP」把云函数部署、消息推送订阅暴露给 Agent——是「Skill 写规则 + MCP 动手」的现成样板。
+- 注意：文档最后编辑时间为 2026-09-04，非本周发布；该链路要求开发者工具 Nightly ≥ 2.02.2608312。
+- 链接：https://developers.weixin.qq.com/minigame/dev/wxcloud/guide/wechatpay/ai-virtualpayl-person.html
+- 收录：2026-12-07
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -264,14 +283,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,497 ★
+### xiaohongshu-mcp（xpzouying） — 17,502 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-06
+- 更新：2026-12-07
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
