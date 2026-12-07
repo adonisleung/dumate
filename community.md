@@ -283,7 +283,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://m.baoshan.sh-tyd.com/xxynews/202611/239_article67393.shtml
 - 收录：2026-11-26
 
-### xiaohongshu-mcp（xpzouying） — 17,502 ★
+### xiaohongshu-mcp（xpzouying） — 17,511 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
