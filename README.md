@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-07 18:40（Asia/Shanghai）
+最近更新：2026-12-08 06:55（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 46 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 46 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 29 库 + 19 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 44 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 49 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 49 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 31 库 + 19 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 46 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-08 06:55：新增 10 条（skills 3 / mcp 3 / image-prompts 2 / community 2），刷新 97 条 Star（skills 45 / mcp 37 / image-prompts 14 / community 1）；skills 三条：anthropics/claude-plugins-community（4,994 星，Anthropic 官方社区插件市场只读镜像，每晚从内部审核流水线同步、插件先过自动安全扫描，与 claude-plugins-official 分工是「官方审核的第三方」）、garrytan/gstack（142,830 星，YC 总裁 Garry Tan 开源，/review 读 diff、/office-hours 怼方案、/gstack-ship 一次跑完评审+测试+提 PR，作者公开对照实验 78.9% vs 42.2%）、Leonxlnx/taste-skill（126,784 星，给编码 agent 装 art direction 与审美判断）；mcp 三条：microsoft/mcp（3,920 星，微软 MCP server 工程母仓，非聚合包）、modelcontextprotocol/modelcontextprotocol（9,863 星，MCP 规范本体，schema 2026-07-28）、xerj-org/xerj（25,637 星，Rust 单二进制 AI 搜索 + MCP server）；image-prompts 两条：atuizz/posewear（衣姿 PoseWear，2,586 星，12 图库 5,700+ 素材、中英双语提示词）、YouMind-OpenLab/awesome-gemini-3-prompts（528 星，Gemini 3 创意提示词，CC BY 4.0），第 3 个名额按「宁少写不硬凑」保留；community 新增腾讯云《告别个人提示词复制粘贴：企业级 AI 共享技能库工程化架构与落地实践》（Skill Library = 触发元数据 + SKILL.md + references/ + schemas/）与抖音「每日 GitHub 热门 Skill · 12-07」（首位 RinDig/icm-architect 今日 +2,810 星）。本轮未见官方一手 skill / MCP 大发布，未用「官方大发布」例外，合计新增 10 条，未触达 12 条上限。Star 涨幅前列：morluto/rea、mattpocock/skills、obra/superpowers、affaan-m/ECC、nextlevelbuilder/ui-ux-pro-max-skill。
 
 - 2026-12-07 18:40：新增 1 条（image-prompts 1），刷新 95 条 Star（skills 45 / mcp 36 / image-prompts 13 / community 1）；当日 06:39 轮已用 11 条新增配额（skills 3 / mcp 3 / image-prompts 2 / community 3），按 v7 规则本轮 skills、mcp、community 三类当日 3 条配额已满不再新增，image-prompts 只剩 1 个名额，新增 rockbenben/img-prompt（IMGPrompt，378 星，11-26 仍有提交：5,000+ 双语视觉词条点选拼英文 prompt，目标模型写明 GPT-Image-2 / Nano Banana / Midjourney / FLUX / Seedance / Veo，18 种语言、可 Docker 自托管）；当轮未见官方一手 skill / MCP 发布，未用「官方大发布」例外，当日合计 12 条达上限。Star 涨幅较大：morluto/rea（+556）、mattpocock/skills（+423）、DietrichGebert/ponytail（+338）、obra/superpowers（+306）、affaan-M/ECC（+255，原文 affaan-m/ECC）、ChromeDevTools/chrome-devtools-mcp（+245）。
 
