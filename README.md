@@ -4,7 +4,7 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-08 06:55（Asia/Shanghai）
+最近更新：2026-12-08 18:55（Asia/Shanghai）
 
 ## 目录
 
@@ -12,8 +12,8 @@
 | --- | --- | --- |
 | [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 49 |
 | [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 49 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 31 库 + 19 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 46 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 31 库 + 20 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 47 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-08 18:55：新增 2 条（image-prompts 1 / community 1），刷新 104 条 Star（skills 48 / mcp 40 / image-prompts 15 / community 1）；当日 06:55 轮已用 10 条新增配额（skills 3 / mcp 3 / image-prompts 2 / community 2），本轮只剩 image-prompts、community 各 1 个名额，合计 12 条达当日上限，未用「官方大发布」例外——本轮检索未见新的一手官方 skill / MCP 发布。新增为模板 20（经典文本手稿复刻，取自 ZeroLu/awesome-gpt-image 的 Chinese Calligraphy Manuscript Recreation 节，原文 `Generate an image of the authentic manuscript of [classic text title]` 另附情绪变体，适用 GPT Image 2 / 2.5，填空式）与网易号《6个AI机器人组队，第4天全成了失忆实习生》（2026-12-07 15:02，四个编码 CLI 经 MCP + 生命周期钩子共享外置记忆，2,163 条经验折合 390,244 token 的全量历史被压到每次 203–236 token，中位数 228）。Star 涨幅前列：morluto/rea（+587）、mattpocock/skills（+485）、affaan-m/ECC（+469）、nextlevelbuilder/ui-ux-pro-max-skill（+423）、DietrichGebert/ponytail（+326）。
 
 - 2026-12-08 06:55：新增 10 条（skills 3 / mcp 3 / image-prompts 2 / community 2），刷新 97 条 Star（skills 45 / mcp 37 / image-prompts 14 / community 1）；skills 三条：anthropics/claude-plugins-community（4,994 星，Anthropic 官方社区插件市场只读镜像，每晚从内部审核流水线同步、插件先过自动安全扫描，与 claude-plugins-official 分工是「官方审核的第三方」）、garrytan/gstack（142,830 星，YC 总裁 Garry Tan 开源，/review 读 diff、/office-hours 怼方案、/gstack-ship 一次跑完评审+测试+提 PR，作者公开对照实验 78.9% vs 42.2%）、Leonxlnx/taste-skill（126,784 星，给编码 agent 装 art direction 与审美判断）；mcp 三条：microsoft/mcp（3,920 星，微软 MCP server 工程母仓，非聚合包）、modelcontextprotocol/modelcontextprotocol（9,863 星，MCP 规范本体，schema 2026-07-28）、xerj-org/xerj（25,637 星，Rust 单二进制 AI 搜索 + MCP server）；image-prompts 两条：atuizz/posewear（衣姿 PoseWear，2,586 星，12 图库 5,700+ 素材、中英双语提示词）、YouMind-OpenLab/awesome-gemini-3-prompts（528 星，Gemini 3 创意提示词，CC BY 4.0），第 3 个名额按「宁少写不硬凑」保留；community 新增腾讯云《告别个人提示词复制粘贴：企业级 AI 共享技能库工程化架构与落地实践》（Skill Library = 触发元数据 + SKILL.md + references/ + schemas/）与抖音「每日 GitHub 热门 Skill · 12-07」（首位 RinDig/icm-architect 今日 +2,810 星）。本轮未见官方一手 skill / MCP 大发布，未用「官方大发布」例外，合计新增 10 条，未触达 12 条上限。Star 涨幅前列：morluto/rea、mattpocock/skills、obra/superpowers、affaan-m/ECC、nextlevelbuilder/ui-ux-pro-max-skill。
 
