@@ -313,6 +313,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://www.163.com/dy/article/LDI9C2Q805561FZF.html（网易号「Ping值焦虑」）
 - 收录：2026-12-08
 
+### AWS Shared Kiro Crew：团队共享记忆、skills 与计划（re:Invent 2026，2026-12-09 报道）
+亚马逊云科技在 re:Invent 2026 发布 Shared Kiro Crew：整个团队共用一个持久 agent 工作区，共享记忆、skills 与计划，一个人对 agent 的纠正会变成全员可用的 skill。
+
+- 亮点：把「Skill 只沉淀在个人机器上」变成团队资产；官方口径给了隔离边界——每个 Crew 独立身份与预算，可跨项目管控成本、追溯谁发起了哪次变更。
+- 注意：Kiro Crew 本体开源，Shared 版是产品能力；资料为美通社稿的国内转载，非官方仓库原文。
+- 链接：https://www.163.com/dy/article/LDN4CPQT051494RM.html
+- 收录：2026-12-09
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -344,14 +352,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 收录：2026-11-26
 - 更新：2026-12-08
 
-### xiaohongshu-mcp（xpzouying） — 17,583 ★
+### xiaohongshu-mcp（xpzouying） — 17,626 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-08
+- 更新：2026-12-09
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
@@ -405,3 +413,11 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://www.163.com/dy/article/LD7PG12U0516DBNA.html
 - 收录：2026-12-06
 - 更新：2026-12-08
+
+### CSDN《Cursor Agent Skills 实战：为公众号、抖音、小红书数据调用编写操作规程》（2026-12-08 12:56）
+以开源 xmedi-skills + xmedi-mcp 为例，实测「MCP 给工具、Skill 给操作规程」的分工：三个 SKILL.md 分别管搜索、账号作品、一级评论，把翻页、互斥参数、失败即停写成硬规则。
+
+- 亮点：如实记录两次 agent 绕过规程的行为（只给昵称就自己去搜主页、短链解析失败后改猜 ID），并给出结论——硬边界要写进代码，光靠 SKILL.md 拦不住替代路径。
+- 注意：文中配置片段夹带第三方网关推广链接，只看方法论部分。
+- 链接：https://blog.csdn.net/xmedi_data/article/details/172048548
+- 收录：2026-12-09
