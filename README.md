@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-09 18:52（Asia/Shanghai）
+最近更新：2026-12-10 06:58（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 52 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 51 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 31 库 + 22 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 49 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 55 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 54 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 32 库 + 24 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 51 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-10 06:58：新增 11 条（skills 3 / mcp 3 / image-prompts 3 / community 2），刷新 Star 133 条（skills 52 / mcp 49 / image-prompts 31 / community 1），未用「官方大发布」例外。skills 为 pbakaus/impeccable（124,570 星，把「好看」拆成 polish / bolder 这类可下达动词，`npx impeccable install` 免账号装进二十多个宿主）、tt-a1i/archify（106,854 星，一句话生成可交互 HTML 图，10 种图类型 + PR/MR 走查；与 cathrynlavery/diagram-design 81,088 星能力重叠，按星更高者收录）、coreyhaines31/marketingskills（65,419 星，给编码 agent 补 CRO / 文案 / SEO / 增长实验）；mcp 为 modelcontextprotocol/typescript-sdk（13,895 星，官方 TS SDK，补齐 python-sdk 之外的 Node 基线）、budtmo/docker-android（16,282 星，Docker 里跑 Android 模拟器 + MCP server，移动端 UI 自动化有可复现环境）、casdoor/casdoor（15,062 星，agent 身份与访问管理 + LLM MCP 网关）；image-prompts 新增库 BeatAPI/awesome-nano-banana-3-prompts（12-08 随 Nano Banana 3 上线攒起，157 案例 / 126 条已公开 prompt，来源可溯）与模板 23（三色孔版印刷唱片店小志）、模板 24（种子到杯子四段信息图，4:5 竖版），两条模板英文原文可直用；community 为掘金《用好 Antigravity》（12-09，含 Skills / MCP / Hooks 配置模板、`agy plugin import claude` 一键迁移、规则预算 24 KB 单文件与 20,000 token 硬上限）与腾讯云《GitHub 日榜趋势速报 | 2026-12-09》。本轮未发现新的官方一手 skill / MCP 发布，故未放宽。Star 涨幅前列：morluto/rea（+454）、obra/superpowers（+241）、nextlevelbuilder/ui-ux-pro-max-skill（+244）、pbakaus/impeccable（+2 日增幅未计）、xikhar/pixelcore（+125）。
 
 - 2026-12-09 18:52：新增 9 条（skills 3 / mcp 2 / image-prompts 2 / community 2），刷新 110 条 Star（skills 47 / mcp 42 / image-prompts 20 / community 1）；当日 06:30 轮未产生提交，本轮 12 条配额全部可用，实际用 9 条。skills 为 xikhar/pixelcore（2,125 星，12-05 建库，像素游戏与帧动画 skill）、mocasus/unprompted（720 星，设计方向协议 + 6 工具 MCP，67 项证据检查与 Tailwind v4 / shadcn 导出）、sidharthrajaram/walle（582 星，清掉 agent 跑完留下的快照、临时产物与 worktree 残留，全本地）；mcp 为 EL4CTEO/rust-blender-mcp（1,076 星，Rust 版 Blender MCP，作者自测工具调用快 20–30 倍）与 meka-im/google-trends-for-agent（427 星，pytrends 停更后的 MIT 替代，CLI + MCP 双入口）；image-prompts 新增模板 21（宋代朋友圈，英文原文可直用，@Panda20230902）与模板 22（T-800 淘宝详情页五段式，@rionaifantasy），均取自 ZeroLu/awesome-gpt-image 的 UI/UX & Social Media 节；community 为 AWS Shared Kiro Crew（re:Invent 2026 官方发布，团队共享记忆 / skills / 计划，每个 Crew 独立身份与预算，12-09 美通社稿国内转载）与 CSDN《Cursor Agent Skills 实战》（12-08 12:56，xmedi-skills 实测，记录两次 agent 绕过 SKILL.md 规程的具体行为）。本轮未见新的官方一手 skill / MCP 大发布，未用「官方大发布」例外。addyosmani/agent-skills 与 koala73/worldmonitor 本轮 Star 抓取失败，保留旧值并标注「Star 未更新（2026-12-09）」。Star 涨幅前列：morluto/rea（+1,133）、obra/superpowers（+507）、garrytan/gstack（+114）。
 
