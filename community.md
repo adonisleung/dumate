@@ -321,6 +321,22 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 链接：https://www.163.com/dy/article/LDN4CPQT051494RM.html
 - 收录：2026-12-09
 
+### 掘金《用好 Antigravity，事半功倍！Gemini 4 跑分对比、命令大全、沙箱 / Hooks 定制与避坑实战手册》（2026-12-09）
+作者「蝎子莱莱爱打怪」，把 Google Antigravity（App 2.0 / agy CLI v1.5.27 / IDE v2.9.0）写成可查的字典：四形态选型、CLI 参数、斜杠命令、沙箱与 Hooks / Skills / MCP / Plugins 配置模板、12 个踩坑、15 条工程习惯。
+
+- 亮点：两处对写 Skill 的人直接有用——一是给出规则上下文硬指标（单文件超 24 KB 会被按行截断，全部常驻规则共享 20,000 token 额度，超额降级为路径指针），二是 `agy plugin import claude` 可把 Claude Code 的 `.claude/skills/`、commands、agents 打包成可逆插件迁移过去；另有 `/plan /grill-me` 叠用、`/learn` 把纠正沉淀成 Rule 或 Skill 的用法。
+- 注意：个人实测文，模型名单与套餐额度会随账号灰度变化，价格与榜单数字引用前自行核对；文内对竞品的对比带主观色彩。
+- 来源：https://article.juejin.cn/post/7717202523476606976
+- 收录：2026-12-10
+
+### 腾讯云《GitHub 日榜趋势速报 | 2026-12-09》（2026-12-09 07:35，YourTools）
+腾讯云开发者社区每日固定栏目，按 24 小时 Star 增速列出当日 20 个领先开源项目。
+
+- 亮点：12-09 期 larp、orca、FreeHand 等在列；当「候选池」用比自己翻 trending 省事，尤其适合筛当天新冒头的 agent / 工具类仓库，再回 GitHub 核对 star 与提交活跃度。
+- 注意：栏目页为标签聚合（tag 10667），同一 tag 下混有多期与其他开源文章，按标题里的日期取当期；增速榜只反映热度，不代表质量，入库前仍要核对近 30 天提交。
+- 来源：https://cloud.tencent.com/developer/tag/10667
+- 收录：2026-12-10
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -352,14 +368,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 收录：2026-11-26
 - 更新：2026-12-08
 
-### xiaohongshu-mcp（xpzouying） — 17,626 ★
+### xiaohongshu-mcp（xpzouying） — 17,631 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-09
+- 更新：2026-12-10
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
