@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-10 19:00（Asia/Shanghai）
+最近更新：2026-12-11 06:39（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 55 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 54 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 32 库 + 24 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 52 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 58 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 57 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 35 库 + 27 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 55 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-11 06:39：新增 12 条（skills 3 / mcp 3 / image-prompts 3 / community 3），刷新 139 条 Star（skills 54 / mcp 52 / image-prompts 32 / community 1）。skills 三条全为官方来源：Tencent/BrowserSkill（11,036 星，让 agent 接管你已登录的 Chrome / Edge，独立 Agent Window 可随时接管）、forcedotcom/sf-skills（1,330 星，Salesforce 官方 agent skills 合集）、craftsharingprotocol/craftsharingprotocol（28 星，ServiceNow 12-09 发布的 Craft Sharing Protocol，v0.19，29 家首发合作方）——ServiceNow CSP 属官方首次开源的重要协议能力，但本轮合计仅 12 条、未突破上限，故未使用「官方大发布」例外。mcp 为 openai/mcpfs（3,684 星，OpenAI 官方 MCP 文件系统工具）、Tencent/WeKnora（39,277 星，腾讯官方知识平台，内置 workspace 级 MCP Server）、Evil0ctal/Douyin_TikTok_Download_API（21,852 星，REST + MCP + CLI 同源）。image-prompts 三条模板取自 DEV.to《10 High-Precision Nano Banana 3 Prompts》（2026-12-10，含完整英文原文与运行参数）：模板 25 深色 SaaS 分析看板（16:9 / 2K / Thinking High，返回 2720×1530）、模板 26 Die-Cut 贴纸（1:1 透明 PNG，2048×2048，alpha 0–255）、模板 27 可编辑 SVG 会议海报（svg_layering，返回 900×1200 含 3 个 text / 7 个 g）。community 为妙手 ERP MCP 上线（12-10，48 个业务分组 / 205 个工具）、微博 #WorkBuddy被曝删光一天工作#（12-10，高危操作缺兜底）、网易《AI 越用越难换？》（12-10 报道，英伟达/微软/OpenAI/Notion 12-07 发起 Interoperable Context 倡议）。Star 涨幅前列：tencent/BrowserSkill、morluto/rea、mattpocock/skills、ChromeDevTools/chrome-devtools-mcp。EveryInc/compound-engineering-plugin 本轮 Star 抓取失败，保留旧值并标注「Star 未更新（2026-12-11）」。
 
 - 2026-12-10 19:00：新增 1 条（community 1），刷新 104 条 Star（skills 54 / mcp 49 / community 1）；当日 06:58 轮已用 11 条新增配额（skills 3 / mcp 3 / image-prompts 3 / community 2），按「每类每日 ≤3」规则本轮 skills、mcp、image-prompts 三类不再新增，仅 community 剩 1 个名额，合计 12 条达当日上限，未用「官方大发布」例外——本轮检索未见新的一手官方 skill / MCP 发布。新增为腾讯云《微软开源神器 Skill Recorder》（12-10 09:08，测试开发技术）：对应 microsoft/skill-recorder（6,008 星，MIT，07-29 建库、11-25 仍有提交），录屏后用 GitHub Copilot SDK 还原成「意图 + 有序步骤」并生成可复用的 Skill / Automation，产物面向 Scout / Copilot Cowork / Copilot Studio，不是通用 SKILL.md 分发包。image-prompts 的 18 条 Star 本轮未写入（单文件 5.8 万字符超出本轮写入预算，保留 06:58 采集值），待下轮补齐。Star 涨幅前列：morluto/rea（+567）、mattpocock/skills（+402）、tt-a1i/archify（+331）、affaan-m/ECC（+326）、DietrichGebert/ponytail（+318）、cloudflare/security-audit-skill（+300）、nextlevelbuilder/ui-ux-pro-max-skill（+277）、ChromeDevTools/chrome-devtools-mcp（+277）。
 
