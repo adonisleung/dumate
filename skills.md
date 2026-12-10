@@ -86,7 +86,7 @@ GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skil
 
 - 亮点：官网 awesome-copilot.github.com 支持全文检索与筛选，另有机器可读的 `llms.txt`，agent 可直接取清单；skills 以自包含文件夹交付（说明 + 随附资源），与 Agent Skills 结构一致，能当跨生态的写法参照；11-27 仍有提交。
 - 注意：社区投稿，条目质量参差，选中的 skill 仍要读一遍再装。
-- 链接：https://github/awesome-copilot
+- 链接：https://github.com/github/awesome-copilot
 - 收录：2026-11-28
 - 更新：2026-12-10
 
@@ -313,5 +313,165 @@ YC 总裁 Garry Tan 开源的一套「让 agent 写的代码敢上线」技能�
 - 亮点：`npx rea-agents setup` 自动注册 MCP 连接与调查 skill；可复用已有的 Hopper / Ghidra / IDA，分析全程在本地，结论附证据与局限。
 - 注意：面向逆向与安全研究，先确认被测对象的授权范围。
 - 链接：https://github.com/morluto/rea
+- 收录：2026-11-26
+- 更新：2026-12-10
+
+### kajisho5/ffmpeg-skill — 15,631 ★
+给编码 agent 用的本地视频编辑器，42 个 FFmpeg 工具封装成机器可读契约，附 MCP server。
+
+- 亮点：切割、字幕、转码可用一句话调用，输出可验证。
+- 链接：https://github.com/kajisho5/ffmpeg-skill
+- 收录：2026-11-26
+- 更新：2026-12-10
+
+### Agents365-ai/drawio-skill — 11,229 ★
+自然语言、代码、Terraform / K8s / SQL / OpenAPI 转可编辑 drawio 架构图。
+
+- 亮点：支持增量同步、漂移对比，可导出 HTML / PPTX / Mermaid，架构图能进 CI。
+- 链接：https://github.com/Agents365-ai/drawio-skill
+- 收录：2026-11-26
+- 更新：2026-12-10
+
+### op7418/guizang-social-card-skill — 8,471 ★
+小红书图文与公众号封面成套产出。
+
+- 亮点：28 种版式、10 套主题，单文件 HTML 直接渲染 PNG，做图不靠试提示词。
+- 链接：https://github.com/op7418/guizang-social-card-skill
+- 收录：2026-11-26
+- 更新：2026-12-10
+
+### heydamir/unslop — 28,468 ★
+把「一眼 AI 感」的界面重做成有设计感的成品：喂进 Claude 一段 vibecoded UI，它按设计规范改写。
+
+- 亮点：10 月底建仓，一个月涨到 2.2 万星，说明「去 AI 味 UI」是刚需；README 给的是诊断清单和改造步骤，适合当设计审稿的第二双眼睛。
+- 链接：https://github.com/heydamir/unslop
+- 收录：2026-11-27
+- 更新：2026-12-10
+
+### patch-gg/pixelfx — 12,136 ★
+244 种像素艺术特效，每种都是一小段可读代码，另附一个 Claude Code skill 让 agent 直接调用。
+
+- 亮点：不是滤镜参数堆砌，效果以代码为单位，可复用也可改；做像素风、复古游戏美术时省掉手搓 shader。
+- 链接：https://github.com/patch-gg/pixelfx
+- 收录：2026-11-27
+- 更新：2026-12-10
+
+### mromidev/claude-animated-shorts — 6,694 ★
+免费 Claude skill：用 three.js 在 3D 世界里驱动 2D 角色，产出短视频动画。
+
+- 注意：末次提交 2026-11-01，属于「能跑但迭代放缓」，用前先翻 issues 看已知问题。
+- 链接：https://github.com/mromidev/claude-animated-shorts
+- 收录：2026-11-27
+- 更新：2026-12-10
+
+### DietrichGebert/ponytail — 208,171 ★
+让 agent 像「屋里最懒的资深工程师」那样思考：先看仓库里已经有什么，能不写的代码就不写。
+
+- 亮点：Ponytail 5 在 Claude Code 实测（39 个任务、含真实 FastAPI + React 仓库，Opus 5.5，各跑 5 次）代码量 -53%、耗时 -41%、成本 -26%、token -45%，而 98% 的风险逻辑仍带测试（不用它时 68%）；`/ponytail-review` 按改动审查、`/ponytail-audit` 全库审查，都只报「变差」的项并给出怎么修、不修会怎样；Claude Code 2.1.290+ 可在 prompt 上方挂一条用量/成本/复用率/测试状态条。
+- 注意：它的「懒」有明确边界——校验、错误处理、安全、无障碍不在删减范围内；适合代码膨胀、过度设计的项目，不适合从零起步的脚手架。
+- 链接：https://github.com/DietrichGebert/ponytail
+- 收录：2026-11-28
+- 更新：2026-12-10
+
+### Graphify-Labs/graphify — 159,293 ★
+Claude Code 里的 `/graphify` 技能：把代码、PDF、Markdown、截图、白板照片甚至外文图片读成一张知识图谱，产出可交互图、Obsidian 库、wiki 与 GRAPH_REPORT。
+
+- 亮点：真正多模态（靠 Claude 视觉抽概念与关系），查询比直接读原始文件省 token（作者称 71.5×），图持久化、隔几周再问不用重读；SHA256 缓存让重跑只处理改动文件。
+- 注意：需要 Claude Code + Python 3.10+，PyPI 包名是 `graphifyy`（双 y），CLI 仍叫 `graphify`；作者自称「诚实区分找到的与猜的」，关键结论仍要自己核。
+- 链接：https://github.com/Graphify-Labs/graphify
+- 收录：2026-11-29
+- 更新：2026-12-10
+
+### DeadInternetStudios/100x-engineer-skill — 5,951 ★
+前 Cursor 工程师维护的编码 agent skill：把需求切成小块、逐块做形式化验证，再检查各块能否协同。
+
+- 亮点：直击「agent 说做完了、打开只算勉强能跑」的最后一公里；MIT 许可，带 CI 与 OpenSSF Scorecard，README 提供 20 种语言版本；2026-11-23 建库、12-01 仍在提交。
+- 链接：https://github.com/DeadInternetStudios/100x-engineer-skill
+- 收录：2026-12-02
+- 更新：2026-12-10
+
+### sybil-solutions/inference-optimisation-skill — 3,342 ★
+本地 LLM 服务提速用的 agent skill，覆盖单并发/多并发 decode、投机解码、prefill、KV cache、启动与首 token 时延。
+
+- 亮点：不是罗列启动参数，而是给出「先算理论上限 → 一次只改一项 → 交错对照测量 → 长上下文回归把关」的爬山流程；README 附 Intel Arc、RTX 3090、4×H200 的实测前后数据，另有 PROMPT.md 供不支持 skill 的模型照做。
+- 链接：https://github.com/sybil-solutions/inference-optimisation-skill
+- 收录：2026-12-02
+- 更新：2026-12-10
+
+### mvanhorn/last30days-skill — 83,019 ★
+一句话让 agent 去 Reddit、X、YouTube、Hacker News、Polymarket 和网页上把某个话题近 30 天的讨论捞回来，再合成一份带出处的摘要。
+
+- 亮点：11 月最后一周单周 +4,898 星，是 skills 类里涨得最猛的一档；多源并行检索 + 原文回链，比单站搜索少漏关键讨论；Claude Code / Codex 等宿主均可 `npx skills add` 安装。
+- 注意：依赖各站点可访问性与平台限流，结果质量随源波动；摘要里的数字与结论仍要自己点开原文核。
+- 链接：https://github.com/mvanhorn/last30days-skill
+- 收录：2026-12-03
+- 更新：2026-12-10
+
+### scenario-labs/skills — 4,985 ★
+Scenario 官方的技能集：让 agent 通过 Scenario MCP 直接产出可商用的图像、视频、音频与 3D 资产，另带 Blender、ZBrush、Maya、Unreal、Unity、Godot、Roblox Studio 的专家工具。
+
+- 亮点：技能先替你选模型、先报价再生成，避免「跑完才发现贵」；MIT，12-02 仍有提交。
+- 链接：https://github.com/scenario-labs/skills
+- 收录：2026-12-04
+- 更新：2026-12-10
+
+### xikhar/papercraft — 4,176 ★
+把任何主题做成「立体纸艺弹出书」风格的 agent skill：印刷卡纸、折页铰链、纸层阴影、移轴微距镜头，可产出网页、游戏、短视频与静帧。
+
+- 亮点：不是提示词模板而是带可运行代码的方法包（three.js + capture.py），支持 16:9 / 9:16 / 4:5 / 4K 多规格；`npx skills add xikhar/papercraft` 一行装。
+- 注意：风格强绑定，适合做视觉差异化，不适合通用网页改版。
+- 链接：https://github.com/xikhar/papercraft
+- 收录：2026-12-05
+- 更新：2026-12-10
+
+### erkamyaman/unslop-anything — 3,492 ★
+专门治「一眼 AI」的 agent skill：37 条检测规则 + 一个命令，把紫色渐变、假数据、堆 emoji 的界面改回原生观感。
+
+- 亮点：结论来自 500 万条应用评论的实证研究（仓库内 research/），零依赖，`npx unslop-anything` 即用，兼容 6 种 agent。
+- 注意：偏 UI / 文案层面的「去 AI 味」，不替代设计评审；与已收录的 heydamir/unslop 属同类不同实现，可按团队口味二选一。
+- 链接：https://github.com/erkamyaman/unslop-anything
+- 收录：2026-12-05
+- 更新：2026-12-10
+
+### Leonxlnx/taste-skill — 127,789 ★
+给编码 agent 装「审美」的技能：art direction、参考图取舍、界面质感判断，让 agent 不只是把功能堆出来。
+
+- 亮点：配套桌面版 TasteCode（免费开源）；MIT；适合前端 / 视觉产出类任务，先让它给方向再动手，可减少「能跑但难看」的返工。
+- 链接：https://github.com/Leonxlnx/taste-skill
+- 收录：2026-12-08
+- 更新：2026-12-10
+
+### xikhar/pixelcore — 2,332 ★
+把像素风游戏与动画做成一个 skill：描述场景即可产出像素画面、精灵图与帧动画素材。
+
+- 亮点：12-05 建库，5 天冲到 2,125 星；与同作者已收录的 papercraft 同属「视觉风格 skill」，但落到可玩的像素游戏与动画。
+- 链接：https://github.com/xikhar/pixelcore
+- 收录：2026-12-09
+- 更新：2026-12-10
+
+### mocasus/unprompted — 722 ★
+给编码 agent 的「设计方向协议」：7 套过 WCAG 校验的页面原型、Tailwind v4 / shadcn 导出器、67 项证据检查与自动修复，附 6 个工具的 MCP server。
+
+- 亮点：主打 anti-slop——先定设计方向再写代码，产出要过可检查的证据门槛，而不是靠形容词调风格。
+- 注意：与已收录的 taste-skill、ui-ux-pro-max-skill 目标重叠，差异在「可执行检查 + MCP 工具化」。
+- 链接：https://github.com/mocasus/unprompted
+- 收录：2026-12-09
+- 更新：2026-12-10
+
+### sidharthrajaram/walle — 587 ★
+给 Claude Code / Codex 收尾的清理工具：把 agent 跑完留下的快照、临时产物与 worktree 残留扫出来清掉，附 skill 与 macOS 菜单栏入口。
+
+- 亮点：全本地执行；正面回应「agent 把磁盘塞满」这类没人愿意手清的问题。
+- 链接：https://github.com/sidharthrajaram/walle
+- 收录：2026-12-09
+- 更新：2026-12-10
+
+## 候选待观察
+
+### athola/claude-night-market — 358 ★
+23 个 Claude Code 插件集合：TDD 强制钩子、git / PR 工作流、spec-driven 开发。
+
+- 状态：更新活跃但体量小，暂列候选。
+- 链接：https://github.com/athola/claude-night-market
 - 收录：2026-11-26
 - 更新：2026-12-10
