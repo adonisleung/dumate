@@ -80,7 +80,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 更新：2026-12-08
 
 ### 「晚枫模特换装」Skill 上架 SkillHub（2026-11-23）
-一张模特全身照 + 每套衣服一张四宫格图，产出同脸同机位的换装走秀竖屏短片，可直接发抖音 / 视频号 / 快手。
+一张模特全身照 + 每套衣服一张四宮格图，产出同脸同机位的换装走秀竖屏短片，可直接发抖音 / 视频号 / 快手。
 
 - 亮点：流程是完整的——素材缺了可代生成、程序化生成 120BPM 卡点音乐、输出 1080×1920 9:16、抽帧逐张质检拦脸崩 / 串色 / 机位漂移；同时给出 SkillHub 发布页与 GitHub 源码，可对照 SKILL.md 学「一条视频流水线怎么封装成 Skill」。
 - 注意：GitHub 仓库仅 5 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
@@ -337,6 +337,14 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://cloud.tencent.com/developer/tag/10667
 - 收录：2026-12-10
 
+### 腾讯云《微软开源神器 Skill Recorder：一款能将屏幕操作录制成 AI Skill 的桌面应用》（2026-12-10 09:08，测试开发技术）
+微软官方开源的桌面应用 microsoft/skill-recorder（6,008 星，MIT，07-29 建库、11-25 仍有提交）：录一段屏幕操作，用 GitHub Copilot SDK 把它还原成「意图 + 有序步骤」，再生成可复用的 Skill 或 Automation。
+
+- 亮点：把「教 agent 干重复活」的顺序倒过来——先做一遍给人看，录屏即采集流程，再自动整理成 Skill，省掉手写 SKILL.md 时最容易漏的隐性步骤；Electron 桌面端本地录制，MIT 开源。
+- 注意：产物面向微软自家 Autopilot 体系（Scout / Copilot Cowork / Copilot Studio），不是通用 SKILL.md 分发包；文章只做功能盘点，未给录制精度、多窗口与权限弹窗场景的实测数据。
+- 来源：https://cloud.tencent.com/developer/article/2807012
+- 收录：2026-12-10
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -368,7 +376,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 收录：2026-11-26
 - 更新：2026-12-08
 
-### xiaohongshu-mcp（xpzouying） — 17,631 ★
+### xiaohongshu-mcp（xpzouying） — 17,643 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
