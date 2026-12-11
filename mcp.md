@@ -6,7 +6,7 @@
 ## 官方 server
 
 ### microsoft/playwright-mcp — 40,920 ★
-微软官方浏览器自动化 MCP，让 agent 真实操作网页而不是“想象网页”。
+微软官方浏览器自动化 MCP，让 agent 真实操作网页而不是"想象网页"。
 
 - 适用：抓取、表单填写、页面回归验证。
 - 链接：https://github.com/microsoft/playwright-mcp
@@ -24,7 +24,7 @@ AWS 官方 MCP servers 集合，覆盖文档、成本、基础设施等。
 ### ChromeDevTools/chrome-devtools-mcp — 63,397 ★
 Chrome DevTools 团队的官方 MCP：把 Performance 面板、网络请求、控制台、堆快照暴露给编码 agent。
 
-- 亮点：性能剖析和页面回归从“看截图猜”变成可读的 trace 与请求记录；调试真实浏览器而不是模拟环境。
+- 亮点：性能剖析和页面回归从"看截图猜"变成可读的 trace 与请求记录；调试真实浏览器而不是模拟环境。
 - 链接：https://github.com/ChromeDevTools/chrome-devtools-mcp
 - 收录：2026-11-26
 - 更新：2026-12-12
