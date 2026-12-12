@@ -48,7 +48,7 @@
 把每周重复的活写成 SKILL.md，而不是每次重贴提示词：小红书博主布布糕「零基础手搓面试 skill」一条 3.9 万赞、3.5 万人收藏，评论区全在抄作业。
 
 - 亮点：给出三条「值得做成 Skill」的判断（每周至少来一遍、步骤能写死、好坏标准说得清），和手搓三步（让 AI 先写规则文档、你只审最在意的那几条标准、丢真实任务试跑并原话反馈）；点出三个坑：怕编数据（规则里写死「拿不准就留空、关键数据必须附来源」）、入口各家不同（别拿 A 工具教程套 B 工具）、第一版别贪大。
-- 观察：文末装机路线与 skills.sh 榜单一致——find-skills 约 420 万次安装、agent-browser 约 130 万次；第三方 Skill 能带脚本，装前先扫一眼。
+- 观察：文末装机路线与 skills.sh 榜单一致——find-skills 约 420 万次安装、agent-browser 约 130 万；第三方 Skill 能带脚本，装前先扫一眼。
 - 来源：https://post.smzdm.com/p/a264vxgd/
 - 收录：2026-11-28
 - 更新：2026-12-08
@@ -86,7 +86,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：GitHub 仓库仅 5 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
 - 来源：https://cloud.tencent.com/developer/article/2791712 ；源码：https://github.com/CoderWanFeng/wanfeng-skills
 - 收录：2026-11-28
-- 更新：2026-12-08
+- 更新：2026-12-12
 
 ### 网易《我用 WorkBuddy 做了个「小白解释器」Skill》（2026-11-29）
 在 WorkBuddy 里从 0 到 1 做出第一个 Skill 的完整流程：先调好一次性提示（一句专业定义 + 一句人话 + 一个小例子），再用 Skill Creator 固化成 SKILL.md，最后换新会话、选新技能试跑。
@@ -265,7 +265,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：它管的是模型「上岗前的工作手册」，不负责多 Agent 编排；会写各工具的原生配置，接入前先过一遍 Hooks / MCP 的安全评审。仓库 6,018 星，12-06 仍有提交。
 - 来源：https://cloud.tencent.com/developer/article/2802973 ；仓库：https://github.com/Tencent/teamai-cli
 - 收录：2026-12-06
-- 更新：2026-12-08
+- 更新：2026-12-12
 
 ### 腾讯云《Agent Harness 工具共享全解：Skills、MCP 与 API 接入指南》（2026-12-02）
 把「Agent = 大模型 + Harness」拆清楚：Harness 管调度、权限、上下文、Hooks 与验证回路，Skills 是程序性知识，MCP 是外部连接协议，并用四层共享架构表对比跨客户端复用度与工程成本。
@@ -393,6 +393,27 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：http://finance.sina.com.cn/roll/2026-12-11/doc-inkctzrk5967556.shtml
 - 收录：2026-12-12
 
+### 腾讯云《2026 年 12 月 WorkBuddy 最值得落地的 10 个 Skills》
+按办公文档、开发工作流、信息检索三条线挑出 10 个 Skill：文档四件套、humanizer-zh 去 AI 味、smart-charts、summarize、excalidraw-diagram-generator、skill-creator、frontend-design、find-skills、agent-browser、定时任务。
+
+- 观察：清单几乎全是「把 AI 从给文字变成给文件」的交付型技能，不是神技。
+- 来源：https://cloud.tencent.com/developer/article/2808218
+- 收录：2026-12-12
+
+### 腾讯云《每天对账运行时权限：声明清单与实权漂移要出日报》
+把 Skill / MCP 的「声明工具清单」与「网关实际放行工具」每天做差集，extra 非空即告警，连续 N 天不清则自动降权。
+
+- 观察：热更新引入新工具、临时提权过期、多环境配置合并是三大漂移源，单次评测抓不到。
+- 来源：https://cloud.tencent.com/developer/article/2807473
+- 收录：2026-12-12
+
+### CSDN《Agent Skills 的「npm 时刻」：技能生态的复用、版本治理与供应链安全》
+用 11 月下旬至 12 月初的日榜数据（superpowers 单日 +879、mattpocock/skills 单日 +694、Claude-BugHunter 单日 +1,587）论证技能包正成为 Agent 的新分发层。
+
+- 观察：争论焦点已从「能不能装」转向复用、版本治理与供应链安全，路径与 npm 早期一致。
+- 来源：https://blog.csdn.net/m0_74899094/article/details/172037506
+- 收录：2026-12-12
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -424,7 +445,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 收录：2026-11-26
 - 更新：2026-12-08
 
-### xiaohongshu-mcp（xpzouying） — 17,672 ★
+### xiaohongshu-mcp（xpzouying） — 17,679 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
@@ -490,6 +511,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 以开源 xmedi-skills + xmedi-mcp 为例，实测「MCP 给工具、Skill 给操作规程」的分工：三个 SKILL.md 分别管搜索、账号作品、一级评论，把翻页、互斥参数、失败即停写成硬规则。
 
 - 亮点：如实记录两次 agent 绕过规程的行为（只给昵称就自己去搜主页、短链解析失败后改猜 ID），并给出结论——硬边界要写进代码，光靠 SKILL.md 拦不住替代路径。
+
 - 注意：文中配置片段夹带第三方网关推广链接，只看方法论部分。
 - 链接：https://blog.csdn.net/xmedi_data/article/details/172048548
 - 收录：2026-12-09
