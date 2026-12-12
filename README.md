@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-12 06:30（Asia/Shanghai）
+最近更新：2026-12-12 18:30（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 61 |
-| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 60 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 35 库 + 30 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 58 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 64 |
+| [mcp.md](mcp.md) | 官方与垂直领域 MCP server、调试评测工具 | 63 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 32 库 + 30 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 61 |
 
 ## 条目格式
 
@@ -26,6 +26,7 @@
 
 ## 更新日志
 
+- 2026-12-12 18:30：新增 9 条（skills 3 / mcp 3 / community 3），刷新 Star 123 条（skills 61 / mcp 59 / community 3）；image-prompts.md 本轮未写入（单文件 6.7 万字符超出本轮整文件写入预算），其两条官方候选 openai/openai-cookbook（77,798 星）与 google-gemini/cookbook（18,197 星）留待下轮补录。skills 三条：thedotmack/claude-mem（122,645 星，跨会话持久记忆，当日仍有提交）、ayghri/i-have-adhd（66,152 星，强制先给结论再给细节的输出技能）、K-Dense-AI/scientific-agent-skills（60,322 星，机构账号维护的科研技能库）。mcp 三条：BeehiveInnovations/pal-mcp-server（11,907 星，第二模型复核）、qybaihe/bla（8,713 星，JS/TS 安全防护 MCP）、DIYgod/pinky（3,383 星，MCP 操作手机）。community 三条均为 12-11/12-12 公开材料：腾讯云《12 月 WorkBuddy 最值得落地的 10 个 Skills》、腾讯云《每天对账运行时权限：声明清单与实权漂移要出日报》、CSDN《Agent Skills 的「npm 时刻」》。本轮未见官方一手大发布，未用「官方大发布」例外。heydamir/unslop 与 cloudflare/mcp 的过期「Star 未更新」标注已清理。
 - 2026-12-12 06:30：新增 12 条（skills 3 / mcp 3 / image-prompts 3 / community 3），刷新 145 条 Star（skills 57 / mcp 55 / image-prompts 32 / community 1），未用「官方大发布」例外——本轮检索未见新的一手官方 skill / MCP 大发布，三条 skill 均为官方常设仓库的常规更新。skills 三条：openai/plugins（8,650 星，OpenAI 官方 Codex 插件示例，`plugins/<name>/` 必带 `.codex-plugin/plugin.json`，可选 `skills/`、`.mcp.json`、hooks 与市场索引）、awslabs/aidlc-workflows（6,520 星，AWS 官方 AI-DLC v2.12.0、MIT-0，harness 无关的交付流程内核，原生支持 Claude Code / Kiro / Codex CLI / Cursor / opencode / Copilot）、google-labs-code/design.md（29,926 星，Google Labs 的 DESIGN.md 规范：YAML tokens + 散文理由）。mcp 三条同为官方：openai/mcp-extensions（1,218 星，ChatGPT 侧 MCP 扩展规范）、openai/tunnel-client（690 星，Secure MCP Tunnel 客户端，内网 MCP server 不必上公网）、google/three-live（584 星，沙箱化 Three.js + MCP 工具）。image-prompts 三条模板取自 ZeroLu/awesome-gpt-image（12-11 仍有提交）：模板 28 2003 数码相机家庭合影、模板 29 手写笔记本实拍、模板 30 米粒微缩文字，三条均附完整英文原文与原始 X 出处。community 三条均为 12-11 公开报道：苏宁易购 × 腾讯云 WorkBuddy（2500 席位、Skill 全生命周期与企业 Skill Hub）、扫描全能王 AI Agent（Skill / MCP / CLI 三路接入）、科大讯飞 × 星盾智能（Skill / MCP / 记忆纳入安全扫描）。heydamir/unslop 与 cloudflare/mcp 本轮 Star 抓取失败，保留旧值并标注「Star 未更新（2026-12-12）」。
 - 2026-12-11 06:39：新增 12 条（skills 3 / mcp 3 / image-prompts 3 / community 3），刷新 139 条 Star（skills 54 / mcp 52 / image-prompts 32 / community 1）。skills 三条全为官方来源：Tencent/BrowserSkill（11,036 星，让 agent 接管你已登录的 Chrome / Edge，独立 Agent Window 可随时接管）、forcedotcom/sf-skills（1,330 星，Salesforce 官方 agent skills 合集）、craftsharingprotocol/craftsharingprotocol（28 星，ServiceNow 12-09 发布的 Craft Sharing Protocol，v0.19，29 家首发合作方）——ServiceNow CSP 属官方首次开源的重要协议能力，但本轮合计仅 12 条、未突破上限，故未使用「官方大发布」例外。mcp 为 openai/mcpfs（3,684 星，OpenAI 官方 MCP 文件系统工具）、Tencent/WeKnora（39,277 星，腾讯官方知识平台，内置 workspace 级 MCP Server）、Evil0ctal/Douyin_TikTok_Download_API（21,852 星，REST + MCP + CLI 同源）。image-prompts 三条模板取自 DEV.to《10 High-Precision Nano Banana 3 Prompts》（2026-12-10，含完整英文原文与运行参数）：模板 25 深色 SaaS 分析看板（16:9 / 2K / Thinking High，返回 2720×1530）、模板 26 Die-Cut 贴纸（1:1 透明 PNG，2048×2048，alpha 0–255）、模板 27 可编辑 SVG 会议海报（svg_layering，返回 900×1200 含 3 个 text / 7 个 g）。community 为妙手 ERP MCP 上线（12-10，48 个业务分组 / 205 个工具）、微博 #WorkBuddy被曝删光一天工作#（12-10，高危操作缺兜底）、网易《AI 越用越难换？》（12-10 报道，英伟达/微软/OpenAI/Notion 12-07 发起 Interoperable Context 倡议）。Star 涨幅前列：tencent/BrowserSkill、morluto/rea、mattpocock/skills、ChromeDevTools/chrome-devtools-mcp。EveryInc/compound-engineering-plugin 本轮 Star 抓取失败，保留旧值并标注「Star 未更新（2026-12-11）」。
 
