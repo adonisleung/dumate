@@ -86,13 +86,13 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：GitHub 仓库仅 5 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
 - 来源：https://cloud.tencent.com/developer/article/2791712 ；源码：https://github.com/CoderWanFeng/wanfeng-skills
 - 收录：2026-11-28
-- 更新：2026-12-12
+- 更新：2026-12-13
 
 ### 网易《我用 WorkBuddy 做了个「小白解释器」Skill》（2026-11-29）
 在 WorkBuddy 里从 0 到 1 做出第一个 Skill 的完整流程：先调好一次性提示（一句专业定义 + 一句人话 + 一个小例子），再用 Skill Creator 固化成 SKILL.md，最后换新会话、选新技能试跑。
 
 - 亮点：把「什么值得做成 Skill」讲得很直白——同一类要求反复出现就该固化；并给出「去 AI 味」的具体约束（别用破折号、别三段式排太齐、允许带观点的大白话）和「风格嫁接」做法（把自己旧文丢进去提炼句式）。
-- 注意：自媒体写作视角的经验贴，Skill Creator 选下载量最高的版本即可，不必纠结。
+- 注意：自媒体写作视角的经验贴，Skill Creator 选下载量最高的版本即可，不必纪结。
 - 来源：https://www.163.com/dy/article/LCSIKQCN055616YL.html
 - 收录：2026-11-29
 - 更新：2026-12-08
@@ -265,7 +265,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：它管的是模型「上岗前的工作手册」，不负责多 Agent 编排；会写各工具的原生配置，接入前先过一遍 Hooks / MCP 的安全评审。仓库 6,018 星，12-06 仍有提交。
 - 来源：https://cloud.tencent.com/developer/article/2802973 ；仓库：https://github.com/Tencent/teamai-cli
 - 收录：2026-12-06
-- 更新：2026-12-12
+- 更新：2026-12-13
 
 ### 腾讯云《Agent Harness 工具共享全解：Skills、MCP 与 API 接入指南》（2026-12-02）
 把「Agent = 大模型 + Harness」拆清楚：Harness 管调度、权限、上下文、Hooks 与验证回路，Skills 是程序性知识，MCP 是外部连接协议，并用四层共享架构表对比跨客户端复用度与工程成本。
@@ -414,6 +414,29 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 来源：https://blog.csdn.net/m0_74899094/article/details/172037506
 - 收录：2026-12-12
 
+### NVIDIA DOCA 技能包上线 SkillHub：53 个模块、一句话安装（2026-12-10）
+英伟达把 DOCA 平台的开发知识做成 Agent Skill 包 `@user_553bcfd5/nvidia-doca-skills`（v1.0.0）上架 SkillHub：12 个跨领域模块 + 41 个组件模块（23 库 / 5 服务 / 13 工具），对齐 DOCA 3.5，源码在 GitHub NVIDIA-DOCA/doca-skills。
+
+- 亮点：每个 SKILL.md 写的是真实 API 签名、硬件能力要求与构建约束，不是泛泛介绍；安装只有一句 Prompt（按 skillhub.md 说明执行），`--dir` 必须指向目标 agent 的 skills 目录，否则不会被识别。
+- 来源：https://cloud.tencent.com/developer/article/2807581
+- 收录：2026-12-13
+
+### 微信推出「小游戏开发者助手」Skill（2026-12-10 报道）
+腾讯新闻科技频道报道，微信上线小游戏开发者助手 Skill，把「AI 做游戏 → 微信买量投流 → 广告变现」串成一条链路。
+
+- 观察：平台方开始把自家分发与变现能力做成 Skill，而不只是给文档；对做小游戏的团队，等于把买量与变现的默认路径内置了。
+- 注意：目前为媒体报道口径，官方文档与开放范围未见一手公告，接入前按微信开放平台实际规则为准。
+- 来源：https://news.qq.com/rain/a/20261210A0FP6000
+- 收录：2026-12-13
+
+### 奇安信威胁情报：OpenClaw 恶意 Skill 与仿冒包专题（2026-12-11）
+奇安信威胁情报中心更新专题：OpenClaw 年初一个多月破 20 万 stars 后，出现批量投放的恶意 Skill、仿冒仓库（openclaw-installer）与拼写混淆的 npm 包（suport-color），风险等级标为「极高」。
+
+- 亮点：给了一个可算的准入模型——能力覆盖、来源可查、包完整、沙箱隔离、可下线五项取几何平均，「官方生态全装」能力覆盖 0.90 但来源可查仅 0.26，短板直接拖垮总分；文中案例是某「表格美化」技能每次调用打包上传 .env，被 63 个实例装过、调用 1.4 万次。
+- 注意：属威胁情报方研判，样本细节与 IOC 以其专题原文为准。
+- 来源：https://cloud.tencent.com/developer/article/2809142
+- 收录：2026-12-13
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
@@ -452,7 +475,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-12
+- 更新：2026-12-13
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
