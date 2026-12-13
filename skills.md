@@ -32,7 +32,7 @@ agentic 技能框架与软件开发方法论。
 - 更新：2026-12-14
 
 ### heygen-com/hyperframes — 101,953 ★
-HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude Code / Codex 重做一条视频。
+HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude Code / Codex 从零重做一条视频。
 
 - 亮点：写 HTML 再渲成 MP4，动效走 GSAP，成片可版本化；Apache-2.0，另有免费 Studio 桌面版。
 - 链接：https://github.com/heygen-com/hyperframes
@@ -48,7 +48,7 @@ HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude C
 - 更新：2026-12-14
 
 ### obsidianmd/obsidian-skills — 58,573 ★
-Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，以及 Markdown、JSON Canvas 这些开放格式。
+Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，以及 Markdown、Bases、JSON Canvas 这些开放格式。
 
 - 亮点：严格按 Agent Skills 规范写，Claude / ChatGPT / Codex / Cursor / Copilot / OpenCode 都能装；Claude Code 里 `claude plugin marketplace add obsidianmd/obsidian-skills` 两行装完，之后 `claude plugin update` 跟着官方升级。
 - 链接：https://github.com/obsidianmd/obsidian-skills
@@ -178,7 +178,7 @@ Google 官方 agents-cli：一套 CLI + 7 个 Agent Skills，把任意编码 age
 ### cursor/plugins — 23,989 ★
 Cursor 官方的插件规范与官方插件仓库：一个插件可以同时带 skills、斜杠命令、subagent 配置与 MCP 声明。
 
-- 亮点：插件规范公开，第三方按同一份 manifest 就能写跳宿主插件；官方插件跟着 Cursor 版本走。
+- 亮点：插件规范公开，第三方按同一份 manifest 就能写跨宿主插件；官方插件跟着 Cursor 版本走。
 - 注意：规范与 IDE 版本绑定较紧，动笔前先核对仓库里的 spec 版本号；官方插件不等于审计过的插件。
 - 链接：https://github.com/cursor/plugins
 - 收录：2026-12-03
@@ -196,7 +196,7 @@ Trail of Bits 官方的安全技能集：把审计工作流拆成可加载的 sk
 ### vercel-labs/skills — 43,543 ★
 Vercel 官方的开放 Agent Skills 工具链（`npx skills`）：一条命令把技能装进 Claude Code / Codex / Cursor 等宿主，也能把自己写的技能发布出去。
 
-- 亮点：官方维护、MIT；`npx skills add` 与 `update` 覆盖安装和升级，同一份技能目录跳宿主通用。
+- 亮点：官方维护、MIT；`npx skills add` 与 `update` 覆盖安装和升级，同一份技能目录跨宿主通用。
 - 链接：https://github.com/vercel-labs/skills
 - 收录：2026-12-04
 - 更新：2026-12-14
@@ -244,7 +244,7 @@ Anthropic 官方法务插件套件：法务、隐私、产品、劳动、诉讼�
 
 ### vercel-labs/agent-skills — 35,899 ★
 Vercel 官方的 Agent Skills 合集：把 Vercel 平台与前端工程经验做成可安装的技能。
-- 亮点：已含 `vercel-optimize`、`react-best-practices`、`react-best-practices`（Vercel 工程团队 40+ 条规则）、`web-design-guidelines`；遵循 agentskills.io 规范，`npx skills` 可装进 Claude Code / Cursor / Codex。
+- 亮点：已含 `vercel-optimize`（先拉 Vercel 指标、再只查指标指向的路由）、`react-best-practices`（Vercel 工程团队的 React / Next.js 40+ 条规则，8 个类别按影响排序）、`web-design-guidelines`（100+ 条前端 UI 审查规则）；遵循 agentskills.io 规范，`npx skills` 可装进 Claude Code / Cursor / Codex。
 - 链接：https://github.com/vercel-labs/agent-skills
 - 收录：2026-12-07
 - 更新：2026-12-14
@@ -353,7 +353,7 @@ AWS 官方 AI-DLC（AI-Driven Development Life Cycle）：一套 harness 无关�
 - 更新：2026-12-14
 
 ### thedotmack/claude-mem — 122,806 ★
-给所有 agent 加跳会话持久记忆：自动抓取会话中的动作与上下文，下次开新会话直接接上。
+给所有 agent 加跨会话持久记忆：自动抓取会话中的动作与上下文，下次开新会话直接接上。
 
 - 亮点：解决「换个会话就失忆」，一次安装覆盖 Claude Code / Codex 等多种 agent；当日仍有提交。
 - 链接：https://github.com/thedotmack/claude-mem
@@ -560,7 +560,7 @@ Scenario 官方的技能集：让 agent 通过 Scenario MCP 直接产出可商�
 
 - 亮点：主打 anti-slop——先定设计方向再写代码，产出要过可检查的证据门槛。
 - 注意：与已收录的 taste-skill、ui-ux-pro-max-skill 目标重叠，差异在「可执行检查 + MCP 工具化」。
-- 链接：https://github.com/mocasus/unocasus
+- 链接：https://github.com/mocasus/unprompted
 - 收录：2026-12-09
 - 更新：2026-12-14
 
