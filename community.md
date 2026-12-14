@@ -5,6 +5,27 @@
 
 ## Skill 榜单与平台
 
+### 腾讯 CodeBuddy 更名 WorkBuddy Code（5.0 于 2026-12-15 上线）
+2026-12-14 腾讯公关总监张军官宣：AI 代码助手 CodeBuddy 正式更名为 WorkBuddy Code，5.0 版本次日晚 19 点「腾讯 AI 发布间」直播演示，主打长任务执行稳定性、人机协作与自动化验证，并推出新的 AI 研发工作台。
+
+- 观察：CodeBuddy 被并入 WorkBuddy 品牌，等于把"写代码的 agent"收编进"全场景办公 agent"；WorkBuddy 兼容 OpenClaw 技能体系、内置 20+ Skills 与 MCP，Skill 的入口进一步向一个客户端集中。
+- 来源：https://www.techweb.com.cn/ucweb/news/id/2981321
+- 收录：2026-12-15
+
+### 腾讯云《把每天重复的活写成一个"技能"：用 WorkBuddy 自定义 Skill 把流程固化下来》（2026-12-14 21:00）
+以"把文字排成讲义"为例，四步做出第一个 Skill：挑一周要做三次以上的活 → 建目录（只放 SKILL.md）→ 写元数据与编号步骤 → 拿真实任务验证并改 description 触发词。
+
+- 亮点：把"渐进加载"讲清楚了（元数据常驻、正文按需读、脚本用到才翻）；坑位写得实——description 太笼统永不触发、太窄漏掉真实说法、正文写成散文会跳步。
+- 来源：https://developer.cloud.tencent.com/article/2810684
+- 收录：2026-12-15
+
+### 抖音「每周热门 SKILLS 排行（12 月 14 日）」
+本周榜：ai-video-generation 28.9K、ai-image-generation 28.8K、twitter-automation 28.8K、ai-avatar-video 28.8K、design-mobile-apps 18K、agent-browser 14.4K、find-skills 13.5K（Vercel 官方）、hyperframes 12K、media-use 11.8K、hyperframes-cli 11.7K。
+
+- 观察：视频生产类连占榜首，HeyGen hyperframes 三件套集体新上榜（HTML 写稿 → 渲染出片）；这是安装量榜，不等于质量榜。
+- 来源：https://www.douyin.com/note/7719126386325196072
+- 收录：2026-12-15
+
 ### skills.sh 安装榜
 榜首 find-skills 累计约 451 万次安装，其后为 grill-me（反复追问把需求问清）、tdd、handoff（写交接文件给下一个会话）、triage（分流问题）。
 
