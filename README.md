@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-14 06:30（Asia/Shanghai）
+最近更新：2026-12-14 18:30（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 70 |
-| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 69 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 73 |
+| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 72 |
 | [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 33 库 + 31 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 67 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 70 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-14 18:30：新增 8 条（skills 3 / mcp 3 / community 3；image-prompts 本轮无符合优先级的更新），刷新 skills 4 条、mcp 1 条 Star（本轮不重刷全量——06:30 已全量刷新过，同日二次刷新无意义，只更新本轮实测到的数值）；image-prompts.md 未写入。skills：nexu-io/opengame（6,875 星，把做游戏打包成 agent skill，Unity/Unreal 双链路 + 100+ 可 remix 小游戏，可发 TapTap/微信/抖音/itch.io）、clipy-recorder/clipy（3,342 星，录屏即生成 transcript + 关键时刻截图喂给 coding agent，同时挂 claude-code-plugin 与 mcp-server）、Misakago/banana-live2d-studio（3,179 星，Live2D 虚拟形象工作室，进候选待观察）。mcp：wrong-nebula/sculta（24,977 星，1.2 MB 纯 Rust B-rep 建模引擎 + MCP server，headless Blender 替代）、EL4CTEO/fast-anything（7,523 星，把「这条命令慢」做成 profile + 省时账单的 MCP server/CLI）、sol1560/Captae（2,440 星，本地媒体库 + MCP server）。community：腾讯云《规程要写进结构，不是提示词》（12-13）、腾讯云《JFlow Studio v1.1.0 + MCP 接入》、新浪《WorkBuddy 把一场比赛办成二十个作品》（12-14）。本轮未使用「官方大发布」例外。
 
 - 2026-12-14 06:30：新增 11 条（skills 3 / mcp 3 / image-prompts 2 / community 3），刷新 skills 66 条、mcp 64 条、image-prompts 19 条 Star，四个文件均刷新「更新」日期；未用「官方大发布」例外，合计 11 条未触达 12 条上限。skills 三条：sickn33/agentic-awesome-skills（51,431 星，3,778+ 个 SKILL.md 的本地可检索目录 + 装配预览，12-13 仍在同步）、wshobson/agents（43,553 星，一份仓库打包 Claude Code / Codex CLI / Cursor / OpenCode 的插件 / subagent / skill / 命令，12-12 仍有提交）、alchaincyf/nuwa-skill（40,379 星，中文「蒸馏一个人」skill，把心智模型 / 决策启发式 / 表达 DNA 拆成可复用技能）。mcp 三条：ruvnet/ruflo（84,261 星，多智能体编排 harness，带 mcp / mcp-server 主题，12-13 有提交）、1Panel-dev/MaxKB（23,303 星，国产企业级智能体平台，工作流引擎直接支持 MCP 工具调用）、microsoft/mcp-for-beginners（17,859 星，微软官方 MCP 入门课程，六语言最小实现 + 安全章节）。image-prompts 两条：EvoLinkAI/Awesome-Nano-Banana-3-usecases-library（298 星，Nano Banana 3 用例库，每条带独立详情页与原文 prompt）、模板 11（坐标 + 日期生成历史现场，原文 `Create a realistic photograph at 48.8584° N, 2.2945° E, May 6, 1889, 14:00 hours.`，适用 gemini-nano-banana-3）。community 三条均为 12-13 公开材料：腾讯云 WorkBuddy「扁平绘本微缩城市视频」技能（先搜实景再生成 + 帧锁定运镜）、腾讯云 WorkBuddy「网文签约变现顾问·稿叔」专家（专家型 skill 只做决策不做生成）、“Skill 指北”323 个开源 Agent Skills 精选库（2026-12-13 快照，11 类 / 173 个带演示）。VoltAgent/awesome-agent-skills 本轮 Star 抓取失败，保留旧值并标注「Star 未更新（2026-12-14）」。
 
