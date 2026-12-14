@@ -444,7 +444,7 @@ Rust 单二进制实现的 AI 搜索引擎 + MCP server，给 agent 和 bot 直�
 - 收录：2026-12-08
 - 更新：2026-12-14
 
-### EL4CTEO/rust-blender-mcp — 1,415 ★
+### EL4CTEO/rust-blender-mcp — 1,436 ★
 Blender 的 Rust 版 MCP server：建模、材质、渲染操作封装成工具，作者自测工具调用比 Python 实现快 20–30 倍。
 
 - 亮点：单 crate 分发、装好即用；与已收录 ahujasid/mcp-for-blender 是同一需求的两条实现路线。
@@ -538,6 +538,30 @@ Blue Defense（BLA）开源 MCP server + CLI，在 agent 执行链路里给 JS/T
 - 链接：https://github.com/microsoft/azure-devops-mcp
 - 收录：2026-12-13
 - 更新：2026-12-14
+
+### wrong-nebula/sculta — 24,977 ★
+1.2 MB 的纯 Rust 3D 建模引擎，为 AI agent 而写：B-rep 建模 + CLI + MCP server，定位是 headless Blender 的独立替代。
+
+- 亮点：不用起 Blender 进程、不用 Python 桥，agent 直接做 CAD 级几何操作；12-02 建仓，两周到 2.5 万星，12-14 仍在提交。
+- 注意：B-rep / STEP / 3MF 是工程建模口径，影视级材质与渲染仍得回 Blender。
+- 链接：https://github.com/wrong-nebula/sculta
+- 收录：2026-12-14
+
+### EL4CTEO/fast-anything — 7,523 ★
+给「这条命令好慢」做性能追踪的 MCP server / CLI / 插件：在私有副本里试改动，用 diff 与内存代价证明省了多少时间。
+
+- 亮点：不靠猜——先 profile 再改，最后给「省了多少 + 代价多少」的账单；同一作者的 rust-blender-mcp 也走「用 Rust 重写热点」的路子。
+- 注意：只治那 5% 的热点，架构级问题它不管。
+- 链接：https://github.com/EL4CTEO/fast-anything
+- 收录：2026-12-14
+
+### sol1560/Captae — 2,440 ★
+本地媒体下载器 + 媒体库，带浏览器扩展，并对外提供 AI 助手用的 MCP server。
+
+- 亮点：Rust + Tauri，Windows / macOS / Linux 同源；下载入库后 agent 能按库检索，适合「素材先落地再加工」的流水线。
+- 注意：抓取能力依赖站点与 yt-dlp 规则，合规边界自己把握。
+- 链接：https://github.com/sol1560/Captae
+- 收录：2026-12-14
 
 ## 调试、评测与索引
 
