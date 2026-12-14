@@ -488,7 +488,7 @@ Claude Code 里的 `/graphify` 技能：把代码、PDF、Markdown、截图、�
 - 收录：2026-11-29
 - 更新：2026-12-14
 
-### DeadInternetStudios/100x-engineer-skill — 6,797 ★
+### DeadInternetStudios/100x-engineer-skill — 6,909 ★
 前 Cursor 工程师维护的编码 agent skill：把需求切成小块、逐块做形式化验证，再检查各块能否协同。
 
 - 亮点：直击「agent 说做完了、打开只算勉强能跑」的最后一公里；MIT 许可，带 CI 与 OpenSSF Scorecard。
@@ -496,7 +496,7 @@ Claude Code 里的 `/graphify` 技能：把代码、PDF、Markdown、截图、�
 - 收录：2026-12-02
 - 更新：2026-12-14
 
-### sybil-solutions/inference-optimisation-skill — 3,380 ★
+### sybil-solutions/inference-optimisation-skill — 3,386 ★
 本地 LLM 服务提速用的 agent skill，覆盖单并发/多并发 decode、投机解码、prefill、KV cache、启动与首 token 时延。
 
 - 亮点：不是罗列启动参数，而是给出「先算理论上限 → 一次只改一项 → 交错对照测量 → 长上下文回归把关」的爬山流程。
@@ -521,7 +521,7 @@ Scenario 官方的技能集：让 agent 通过 Scenario MCP 直接产出可商�
 - 收录：2026-12-04
 - 更新：2026-12-14
 
-### xikhar/papercraft — 4,568 ★
+### xikhar/papercraft — 4,615 ★
 把任何主题做成「立体纸艺弹出书」风格的 agent skill：印刷卡纸、折页铰链、纸层阴影、移轴微距镜头。
 
 - 亮点：不是提示词模板而是带可运行代码的方法包（three.js + capture.py），支持 16:9 / 9:16 / 4:5 / 4K 多规格。
@@ -555,7 +555,7 @@ Scenario 官方的技能集：让 agent 通过 Scenario MCP 直接产出可商�
 - 收录：2026-12-09
 - 更新：2026-12-14
 
-### mocasus/unprompted — 731 ★
+### mocasus/unprompted — 732 ★
 给编码 agent 的「设计方向协议」：7 套过 WCAG 校验的页面原型、Tailwind v4 / shadcn 导出器、67 项证据检查与自动修复。
 
 - 亮点：主打 anti-slop——先定设计方向再写代码，产出要过可检查的证据门槛。
@@ -590,6 +590,22 @@ Emil Kowalski（Sonner、Vaul 作者）公开的设计工程技能集：动效�
 - 收录：2026-12-13
 - 更新：2026-12-14
 
+### nexu-io/opengame — 6,875 ★
+把「做游戏」打包成 agent skill：Unity / Unreal 两条链路对接 Claude Code、Codex、DeepSeek 等 20+ 宿主，附 100+ 可 remix 的爆款小游戏。
+
+- 亮点：出片即上架——3D 与小游戏可发布到 TapTap、微信、抖音、Telegram、itch.io，playable ads 覆盖 9 个广告网络（AppLovin、Meta、TikTok 等）；12-14 仍在提交。
+- 注意：偏向商业化投放链路（playable ads、买量素材），个人做 demo 时这部分用不上。
+- 链接：https://github.com/nexu-io/opengame
+- 收录：2026-12-14
+
+### clipy-recorder/clipy — 3,342 ★
+AI 原生录屏器：录屏同时把口述转成 transcript，连同关键时刻与截图一起交给 Claude Code / Codex / Cursor。
+
+- 亮点：标签同时挂 `claude-code-plugin` 与 `mcp-server`，agent 拿到的是「文字 + 定位到秒的截图」而不是一个视频文件；Rust + Tauri，本地优先。
+- 注意：fork 数（约 4.6k）高于 star，热度存疑，先自用一周再决定是否进日常流。
+- 链接：https://github.com/clipy-recorder/clipy
+- 收录：2026-12-14
+
 ## 候选待观察
 
 ### athola/claude-night-market — 359 ★
@@ -608,3 +624,11 @@ Emil Kowalski（Sonner、Vaul 作者）公开的设计工程技能集：动效�
 - 链接：https://github.com/alchaincyf/nuwa-skill
 - 收录：2026-12-14
 - 更新：2026-12-14
+
+### Misakago/banana-live2d-studio — 3,179 ★
+WebGL2 的 Live2D 虚拟形象工作室：本地人脸追踪、物理、角色包、创作工具，标签带 `agent-skills` 与 `nano-banana-3`。
+
+- 亮点：12-14 仍在更新；把「角色一致性」做成一整套前端 + skill 的组合，适合当虚拟形象的二次开发底座。
+- 注意：主体是前端工作室而非纯 skill，skill 侧文档还薄，先进候选待观察。
+- 链接：https://github.com/Misakago/banana-live2d-studio
+- 收录：2026-12-14
