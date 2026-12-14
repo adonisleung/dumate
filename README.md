@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-14 18:30（Asia/Shanghai）
+最近更新：2026-12-15 06:39（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 73 |
-| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 72 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 33 库 + 31 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 70 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 76 |
+| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 73 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 34 库 + 12 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 73 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-15 06:39：新增 11 条（skills 3 / mcp 3 / image-prompts 2 / community 3），刷新 skills 67 条、mcp 57 条、image-prompts 19 条 Star（GitHub API 未授权额度不足，Star 走 ungh.cc 镜像批量取数，取不到的保留旧值；community 条目多为文章/平台，无 GitHub Star 可刷）；四个分类文件均刷新「更新」日期与页首 Star 采集日；本轮未使用「官方大发布」例外，合计 11 条未触达 12 条上限。skills 三条：microsoft/skills（3,338 星，微软官方 Azure SDK / Foundry 175 个技能 + AGENTS.md 模板 + MCP 配置，自带 eval 流水线）、blader/humanizer（80,671 星，去 AI 味单点 skill）、Imbad0202/academic-research-skills（60,779 星，论文全链路 skill，CC BY-NC）。mcp 三条：modelcontextprotocol/mcpb（2,198 星，官方 .mcpb 桌面扩展一键安装格式，注意最近提交停在 2026-05）、Flux159/mcp-server-kubernetes（1,621 星，kubectl 封装给 agent）、microsoft/mcp-interviewer（158 星，接入前给 MCP server 做体检）。image-prompts 两条：f/prompts.chat（180,013 星，原 Awesome ChatGPT Prompts 平台化）、模板 12（@ZaraIrahh 的 2000 年代镜像自拍结构化 JSON，适用 Nano Banana / Pro）。community 三条：腾讯 CodeBuddy 更名 WorkBuddy Code（5.0 于 12-15 上线）、腾讯云《把每天重复的活写成一个"技能"》（12-14 21:00）、抖音「每周热门 SKILLS 排行（12-14）」。
 
 - 2026-12-14 18:30：新增 8 条（skills 3 / mcp 3 / community 3；image-prompts 本轮无符合优先级的更新），刷新 skills 4 条、mcp 1 条 Star（本轮不重刷全量——06:30 已全量刷新过，同日二次刷新无意义，只更新本轮实测到的数值）；image-prompts.md 未写入。skills：nexu-io/opengame（6,875 星，把做游戏打包成 agent skill，Unity/Unreal 双链路 + 100+ 可 remix 小游戏，可发 TapTap/微信/抖音/itch.io）、clipy-recorder/clipy（3,342 星，录屏即生成 transcript + 关键时刻截图喂给 coding agent，同时挂 claude-code-plugin 与 mcp-server）、Misakago/banana-live2d-studio（3,179 星，Live2D 虚拟形象工作室，进候选待观察）。mcp：wrong-nebula/sculta（24,977 星，1.2 MB 纯 Rust B-rep 建模引擎 + MCP server，headless Blender 替代）、EL4CTEO/fast-anything（7,523 星，把「这条命令慢」做成 profile + 省时账单的 MCP server/CLI）、sol1560/Captae（2,440 星，本地媒体库 + MCP server）。community：腾讯云《规程要写进结构，不是提示词》（12-13）、腾讯云《JFlow Studio v1.1.0 + MCP 接入》、新浪《WorkBuddy 把一场比赛办成二十个作品》（12-14）。本轮未使用「官方大发布」例外。
 
