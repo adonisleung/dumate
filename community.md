@@ -5,6 +5,23 @@
 
 ## Skill 榜单与平台
 
+### 腾讯 WorkBuddy：近 50 家头部 AI 创作工具上线「Buddy应用」（2026-12-15 官方宣布）
+Flova、开拍、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等近 50 家创作工具以 Buddy 应用形式接入，覆盖漫剧、短视频、有声播客、音乐等近 20 个内容品类。
+
+- 数据：LibTV 累计调用超 700 万次、Flova 超 280 万次、美图设计室累计超百万次、OiiOii 单日生成漫剧内容超 3000 条。
+- 观察：竞争点从"谁家模型强"转向"谁的技能与工作流被装进同一个工作台"，Skill 与 Connector 成了分发入口。
+- 来源：https://www.pingwest.com/a/320742
+- 收录：2026-12-16
+- 更新：2026-12-16
+
+### 网易号《同一任务，技能 92 个 token，MCP 服务器最高 3305 个》（2026-12-15）
+同一套 8 个工具、同一任务，在 2026-12-12 的 Claude Code 上对比：SKILL.md 方案在任何调用前只占 92 token，MCP 服务器则在 318–3305 token 之间。
+
+- 观察：能力等价时 Skill 的上下文税远低于常驻 MCP；普通 REST API 可先用"一个文件夹 + 脚本 + 密钥"封成 skill，确有跨会话复用需求再上 MCP。
+- 来源：https://www.163.com/dy/article/LE5EP4AD05561FZD.html
+- 收录：2026-12-16
+- 更新：2026-12-16
+
 ### 腾讯 CodeBuddy 更名 WorkBuddy Code（5.0 于 2026-12-15 上线）
 2026-12-14 腾讯公关总监张军官宣：AI 代码助手 CodeBuddy 正式更名为 WorkBuddy Code，5.0 版本次日晚 19 点「腾讯 AI 发布间」直播演示，主打长任务执行稳定性、人机协作与自动化验证，并推出新的 AI 研发工作台。
 
@@ -107,7 +124,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：GitHub 仓库仅 5 星，属个人开发者作品；商用前自行确认素材授权与生成质量。
 - 来源：https://cloud.tencent.com/developer/article/2791712 ；源码：https://github.com/CoderWanFeng/wanfeng-skills
 - 收录：2026-11-28
-- 更新：2026-12-14
+- 更新：2026-12-16
 
 ### 网易《我用 WorkBuddy 做了个「小白解释器」Skill》（2026-11-29）
 在 WorkBuddy 里从 0 到 1 做出第一个 Skill 的完整流程：先调好一次性提示（一句专业定义 + 一句人话 + 一个小例子），再用 Skill Creator 固化成 SKILL.md，最后换新会话、选新技能试跑。
@@ -286,7 +303,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：它管的是模型「上岗前的工作手册」，不负责多 Agent 编排；仓库 6,018 星。
 - 来源：https://cloud.tencent.com/developer/article/2802973 ；仓库：https://github.com/Tencent/teamai-cli
 - 收录：2026-12-06
-- 更新：2026-12-14
+- 更新：2026-12-16
 
 ### 腾讯云《Agent Harness 工具共享全解：Skills、MCP 与 API 接入指南》（2026-12-02）
 把「Agent = 大模型 + Harness」拆清楚：Harness 管调度、权限、上下文、Hooks 与验证回路，Skills 是程序性知识，MCP 是外部连接协议。
@@ -528,7 +545,7 @@ SkillHub 上架 Skills 已超 20 万个，但作者两周下来只留下 4 个�
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-14
+- 更新：2026-12-16
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
