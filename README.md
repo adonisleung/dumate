@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-15 06:39（Asia/Shanghai）
+最近更新：2026-12-15 18:39（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 76 |
-| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 73 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 34 库 + 12 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 73 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 79 |
+| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 76 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 36 库 + 13 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 75 |
 
 ## 条目格式
 
@@ -26,6 +26,7 @@
 
 ## 更新日志
 
+- 2026-12-15 18:39：新增 11 条（skills 3 / mcp 3 / image-prompts 3 / community 2），刷新 skills 68 条、mcp 56 条、image-prompts 21 条 Star（GitHub 网页抓取先跑一轮，被限流的 53 条改走 ungh.cc 镜像、仍缺的 15 条回退 GitHub API 单查，全部取到，无「Star 未更新」标注）；community 条目为平台消息，无 GitHub Star 可刷。本轮未使用「官方大发布」例外，合计 11 条未触达 12 条上限。skills 三条：hesreallyhim/awesome-claude-code（60,061 星，只收当批新入选的精选清单，老条目移到 README_ALTERNATIVES）、davila7/claude-code-templates（35,019 星，组件注册表 + CLI，agents / skills / hooks / MCP 按模板装）、AgriciDaniel/claude-seo（35,885 星，30 子技能 + 20 agent 的 SEO 审计插件，自带 4,700+ 测试）。mcp 三条：awslabs/cli-agent-orchestrator（1,964 星，AWS 官方多 CLI 编排器，supervisor 分派 Claude Code / Kiro / Codex）、microsoft/mcp-gateway（942 星，微软官方 MCP 网关，注意只收 MCP 2026-07-28 以上、不做协议降级）、mksglu/context-mode（40,763 星，把工具输出挡在上下文外，ELv2 许可、跨会话记忆属付费 Gateway）。image-prompts 三条：CoderLim/awesome-ai-image-prompts（30 星，1,729 条完整原文 prompt，14 + 19 类目）、shihaanhussain/odysseus（99 星，5,109 种风格带正负向 prompt 与镜头方案）、模板 13（多角色叙事编辑海报，GPT Image 2.5 / 2.6，9:16，@MrLarus 原文）。community 两条：腾讯 WorkBuddy 接入近 50 家 AI 创作工具、上线「Buddy 应用」（12-15 官方口径）、阿里云 Meoo × 小红书科技薯「小红书小工具」一句话生成 + 点选直发（12-15）。另：cathrynlavery/diagram-design 与已收录的 tt-a1i/archify 能力重叠且 archify Star 更高，本轮未重复收录。
 - 2026-12-15 06:39：新增 11 条（skills 3 / mcp 3 / image-prompts 2 / community 3），刷新 skills 67 条、mcp 57 条、image-prompts 19 条 Star（GitHub API 未授权额度不足，Star 走 ungh.cc 镜像批量取数，取不到的保留旧值；community 条目多为文章/平台，无 GitHub Star 可刷）；四个分类文件均刷新「更新」日期与页首 Star 采集日；本轮未使用「官方大发布」例外，合计 11 条未触达 12 条上限。skills 三条：microsoft/skills（3,338 星，微软官方 Azure SDK / Foundry 175 个技能 + AGENTS.md 模板 + MCP 配置，自带 eval 流水线）、blader/humanizer（80,671 星，去 AI 味单点 skill）、Imbad0202/academic-research-skills（60,779 星，论文全链路 skill，CC BY-NC）。mcp 三条：modelcontextprotocol/mcpb（2,198 星，官方 .mcpb 桌面扩展一键安装格式，注意最近提交停在 2026-05）、Flux159/mcp-server-kubernetes（1,621 星，kubectl 封装给 agent）、microsoft/mcp-interviewer（158 星，接入前给 MCP server 做体检）。image-prompts 两条：f/prompts.chat（180,013 星，原 Awesome ChatGPT Prompts 平台化）、模板 12（@ZaraIrahh 的 2000 年代镜像自拍结构化 JSON，适用 Nano Banana / Pro）。community 三条：腾讯 CodeBuddy 更名 WorkBuddy Code（5.0 于 12-15 上线）、腾讯云《把每天重复的活写成一个"技能"》（12-14 21:00）、抖音「每周热门 SKILLS 排行（12-14）」。
 
 - 2026-12-14 18:30：新增 8 条（skills 3 / mcp 3 / community 3；image-prompts 本轮无符合优先级的更新），刷新 skills 4 条、mcp 1 条 Star（本轮不重刷全量——06:30 已全量刷新过，同日二次刷新无意义，只更新本轮实测到的数值）；image-prompts.md 未写入。skills：nexu-io/opengame（6,875 星，把做游戏打包成 agent skill，Unity/Unreal 双链路 + 100+ 可 remix 小游戏，可发 TapTap/微信/抖音/itch.io）、clipy-recorder/clipy（3,342 星，录屏即生成 transcript + 关键时刻截图喂给 coding agent，同时挂 claude-code-plugin 与 mcp-server）、Misakago/banana-live2d-studio（3,179 星，Live2D 虚拟形象工作室，进候选待观察）。mcp：wrong-nebula/sculta（24,977 星，1.2 MB 纯 Rust B-rep 建模引擎 + MCP server，headless Blender 替代）、EL4CTEO/fast-anything（7,523 星，把「这条命令慢」做成 profile + 省时账单的 MCP server/CLI）、sol1560/Captae（2,440 星，本地媒体库 + MCP server）。community：腾讯云《规程要写进结构，不是提示词》（12-13）、腾讯云《JFlow Studio v1.1.0 + MCP 接入》、新浪《WorkBuddy 把一场比赛办成二十个作品》（12-14）。本轮未使用「官方大发布」例外。
