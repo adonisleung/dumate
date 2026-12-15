@@ -402,7 +402,7 @@ Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标�
 ### shanselman/sandbox-mcp — 511 ★
 给 agent 一台全新、用完即毁的 Windows 11 真机（不是容器伪装的 Windows）：开机、部署、点按控件、抓崩溃、留证据、销毁。
 
-- 亮点：`sbx` CLI 可独立使用，MCP adapter 为可选层；适合复现"在我机器上是好的"类问题与冒烟测试。
+- 亮点：`sbx` CLI 可独立使用，MCP adapter 为可选层；适合复现「在我机器上是好的」类问题与冒烟测试。
 - 注意：会启动真实虚拟机并涉及管理员级操作，首次安装按其 agent-setup 文档逐步确认。
 - 链接：https://github.com/shanselman/sandbox-mcp
 - 收录：2026-12-02
