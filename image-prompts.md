@@ -5,7 +5,7 @@
 
 ## 提示词库
 
-### f/prompts.chat — 180,013 ★
+### f/prompts.chat — 180,071 ★
 原 Awesome ChatGPT Prompts，现为社区共享、检索、收藏 prompt 的平台，含图像生成专区。
 
 - 亮点：体量与更新速度都在第一梯队，找"别人已经跑通"的写法比从零编快。
@@ -14,21 +14,21 @@
 - 收录：2026-12-15
 - 更新：2026-12-15
 
-### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 14,045 ★
+### YouMind-OpenLab/awesome-nano-banana-pro-prompts — 14,050 ★
 目前最大的 Nano Banana Pro 提示词库，1 万+ 条、16 种语言、带预览图，当日有提交。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
 - 收录：2026-11-26
 - 更新：2026-12-15
 
-### YouMind-OpenLab/awesome-gpt-image-2 — 10,395 ★
+### YouMind-OpenLab/awesome-gpt-image-2 — 10,391 ★
 2000+ 条 GPT Image 2 提示词，每日更新，带预览与多语言版本。
 
 - 链接：https://github.com/YouMind-OpenLab/awesome-gpt-image-2
 - 收录：2026-11-26
 - 更新：2026-12-15
 
-### ZeroLu/awesome-nanobanana-pro — 10,472 ★
+### ZeroLu/awesome-nanobanana-pro — 10,479 ★
 Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 构图与创意实验」等章节组织，每条附上原文 prompt 与出处。
 
 - 亮点：模板都是可直接套的完整句式，不是效果图堆砌；同一作者另有 Seedance 视频提示词库，图文一条线。
@@ -52,7 +52,7 @@ Nano Banana Pro 精选提示词与成图案例集，按「写实与美学 / 构�
 - 收录：2026-11-26
 - 更新：2026-12-15
 
-### Jermic/awesome-aiart-pics-prompts — 644 ★
+### Jermic/awesome-aiart-pics-prompts — 645 ★
 3000+ Gemini Nano Banana Pro 提示词与生成案例，中英双语，覆盖摄影、设计、艺术、营销。
 
 - 注意：末次提交 2026-08，更新放缓。
@@ -67,7 +67,7 @@ GPT-4V 与 DALL·E 3 多模态提示词合集，偏能力演示与用法参考�
 - 收录：2026-11-26
 - 更新：2026-12-15
 
-### gpt-img-2/ai-image-prompt-cookbook — 115 ★
+### gpt-img-2/ai-image-prompt-cookbook — 116 ★
 纯中文提示词库，专攻女装、童装、电商主图、产品摄影、小红书封面、广告海报。
 
 - 注意：末次提交 2026-07，内容偏电商模板。
@@ -98,7 +98,7 @@ Prompt as Code：GPT Image 2 / 2.5 的逆向工程案例库，546 个案例、20
 - 收录：2026-11-27
 - 更新：2026-12-15
 
-### ZeroLu/awesome-gpt-image — 2,313 ★
+### ZeroLu/awesome-gpt-image — 2,314 ★
 GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，按摄影写实、游戏、UI 与社媒、排版海报等分类，每条都附原文 prompt 与作者链接。
 
 - 亮点：多数案例同时给出 Nano Banana 2 与 GPT-Image 的对照成图，选模型、定参数时有据可依；README 顶部带 Last updated 时间戳，更新节奏一眼可见；本文件新增的模板 8 就出自这里。
@@ -106,7 +106,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-12-15
 
-### YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill — 1,942 ★
+### YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill — 1,945 ★
 把 1 万+ 条 Nano Banana Pro 提示词做成 agent 技能：按用途检索、内容改写、附样例图。
 
 - 亮点：不用先想关键词，描述想要的画面它就从句库里挑候选；支持 Claude Code 与 OpenClaw，装完即能在对话里找 prompt、改写再出图；与同作者的提示词库仓库配套，库更新它跟着更新。
@@ -114,7 +114,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-12-15
 
-### YouMind-OpenLab/ai-image-prompts-skill — 1,430 ★
+### YouMind-OpenLab/ai-image-prompts-skill — 1,433 ★
 跨模型的提示词检索 skill：1 万+ 条精选 prompt，按 11 个用途分类（社媒图 6,382 条、产品营销 3,709 条、头像 1,064 条…），一句话描述就返回最多 3 条候选。
 
 - 亮点：prompt 与模型解耦，同一句可套 Nano Banana Pro / 2、Seedream 5.0、GPT Image 1.5、Midjourney、FLUX；另有「内容配图」模式，贴文章正文让它按主题挑风格再改写；Claude Code 用 `npx skills i YouMind-OpenLab/ai-image-prompts-skill` 装，OpenClaw 走 clawhub，每日同步两次。
@@ -123,7 +123,7 @@ GPT Image 2 / 2.5 的案例库，素材主要来自 X 上的头部创作者，�
 - 收录：2026-11-28
 - 更新：2026-12-15
 
-### wuyoscar/GPT-Image2-Skill — 6,347 ★
+### wuyoscar/GPT-Image2-Skill — 6,350 ★
 GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个 CLI：171 条编号案例分 31 类，每条配参考图，中英文档齐全。
 
 - 亮点：`gpt-image` 管生成与编辑、`get-prompt-from-image` 从成图反推 prompt，CLI 默认 2.6 Flare；还把「图 → GIF」「图 → 网页」这两步也写成可跑的命令，静态图能继续往下走。
@@ -132,7 +132,7 @@ GPT Image 2 / 2.5 / 2.6 的提示词画廊，外加两个 agent skills 和一个
 - 收录：2026-11-29
 - 更新：2026-12-15
 
-### shanliuling/dsh-image-gen — 2,114 ★
+### shanliuling/dsh-image-gen — 2,108 ★
 DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能读画布草图和圈选，还会先去 500+ 灵感库里检索合适的风格模板。
 
 - 亮点：一条消息最多出 10 张且单张失败不影响其余；支持角色一致性（保持同一主体只换场景）、圈哪改哪的局部重绘、同 prompt 多模型对比、GIF 动图；已有 ChatGPT / Grok / Gemini 订阅可直接登录，不必另买 API Key；覆盖 Gemini、OpenAI 兼容、Seedream、DashScope、GLM-Image 与本地 ComfyUI。
@@ -151,7 +151,7 @@ DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能
 - 收录：2026-11-30
 - 更新：2026-12-15
 
-### youart-open-source/awesome-gpt-image-2-5-prompts — 576 ★
+### youart-open-source/awesome-gpt-image-2-5-prompts — 577 ★
 150 条 GPT Image 2.5 提示词库，每条照录原作者原文并标注作者与原帖链接，覆盖 9 类用途。
 
 - 亮点：110 位作者署名、可回溯到 X 原帖，不是二手改写；25 条用 JSON 结构化写法（便于只改一个键而不重写整句）；按海报 / 图上文字 / 信息图 / UI mockup / 产品摄影 / 广告 / 角色概念 / 人像 / 插画分类。
@@ -160,7 +160,7 @@ DeepSeek Harness 的原生生图插件：Agent 自己规划并批量出图，能
 - 收录：2026-12-01
 - 更新：2026-12-15
 
-### LunarXuan/image-prompt-reverse — 1,514 ★
+### LunarXuan/image-prompt-reverse — 1,522 ★
 高还原度「图片反推提示词」Skill（Codex / Claude Code 及兼容 Agent Skills 的环境）：把参考图拆成内容骨架与画风指纹，输出可直接生图的正向词，覆盖整图复现 / 画风迁移 / 构图复用 / 成图定点修词四种模式。
 
 - 亮点：开篇先锁定最影响相似度的 3–5 个视觉锚点，再分层描述，避免"看图说话"式的泛泛概括；默认输出 450–700 中文字符的连续自然语言正向词 + 英文等义版，目标工具支持独立负向词时再补 10–15 条英文负面词；附 17 组参考图/成图对照；末次提交 2026-11-27。
@@ -190,7 +190,7 @@ Labels, each used once, no other text: 【CAR-T cell, Tumor antigen, Infiltratio
 Style: journal graphical-abstract illustration. Soft semi-realistic medical illustration with gentle volume and subtle hand-painted texture, on a clean white background. Muted, harmonious palette with one accent color. Clear left-to-right narrative, generous white space. Sans-serif English labels only, each label appears exactly once, spelled exactly as given. No cartoon style, no glossy CGI, no dark background, no stock-photo look.
 ```
 
-### jamez-bondos/awesome-gpt4o-images — 8,191 ★
+### jamez-bondos/awesome-gpt4o-images — 8,189 ★
 GPT-4o / gpt-image-1 时代的成图 + 提示词合集，中文社区里传播最广的那批「4o 图」大多能在这里找到原帖与原文 prompt。
 
 - 亮点：每条案例都指回对应的 X 原帖或来源页，不是二手改写；按吉卜力、手办、贴纸、电商主图等风格分章，跨模型对照时可直接当参考；12-02 仍有更新。
@@ -199,7 +199,7 @@ GPT-4o / gpt-image-1 时代的成图 + 提示词合集，中文社区里传播�
 - 收录：2026-12-03
 - 更新：2026-12-15
 
-### NanmiCoder/open-image-prompts — 508 ★
+### NanmiCoder/open-image-prompts — 510 ★
 本地优先的开放提示词档案馆：每条 prompt 都配可追溯的成图引用，另附可安装的 Agent Skills，让 agent 在对话里直接检索并套用。
 
 - 亮点：反「只给图不给原文」的做法，prompt 与成图一一对应、来源可查；local-first 设计，图与索引都在本地，不必上传素材；12-02 仍有提交。
@@ -208,7 +208,7 @@ GPT-4o / gpt-image-1 时代的成图 + 提示词合集，中文社区里传播�
 - 收录：2026-12-03
 - 更新：2026-12-15
 
-### yawiii/ComfyUI-Prompt-Assistant — 2,597 ★
+### yawiii/ComfyUI-Prompt-Assistant — 2,609 ★
 ComfyUI 的中文提示词助手插件：调用云端 API 或本地 Ollama 做提示词翻译、润色扩写、图像反推与视频反推，预设可一键插入、历史记录可复用。
 
 - 亮点：V2.0.7（2026-12-03）恢复更新，图像反推支持最多 9 图合并反推并补齐 12 种语言节点翻译；支持智谱、硅基流动、Gemini、百度与本地 Ollama 多通道。
@@ -226,7 +226,7 @@ ComfyUI 的中文提示词助手插件：调用云端 API 或本地 Ollama 做�
 - 收录：2026-12-05
 - 更新：2026-12-15
 
-### dongyubin/Awesome-AI-Images-Prompts — 299 ★
+### dongyubin/Awesome-AI-Images-Prompts — 314 ★
 中文 AI 生图提示词合集，覆盖 GPT Image 2 / 2.5、Nano Banana Pro、即梦、Seedream 4.0、混元 3.0、Qwen-Image 等十余个模型，当日有提交。
 
 - 亮点：按出图场景组织而不是按模型堆条目——教授白板图、票据风封面、手写学习笔记封面、矢量插画封面、强叙事自媒体封面、黑白灰先锋海报，中文 prompt 改几个字就能直接用；另附成图案例区。
@@ -243,7 +243,7 @@ ComfyUI 的中文提示词助手插件：调用云端 API 或本地 Ollama 做�
 - 收录：2026-12-06
 - 更新：2026-12-15
 
-### bayue-syj/shuixian-prompts — 656 ★
+### bayue-syj/shuixian-prompts — 658 ★
 中文 AI 绘画提示词库「水仙的AI提示词」：6,343 条提示词，15 大类 / 79 细类，每条配生成效果图，站点纯静态、数据以 JSON 开源。
 
 - 亮点：覆盖 Midjourney、Stable Diffusion、Flux、ChatGPT、Gemini，以及即梦、可灵、豆包、海螺、文心一格等国产模型；检索支持关键词模糊匹配、拼音首字母（输入 `sbpk` 直接出「赛博朋克」）、媒介 / 风格 / 色调标签分面与 `Ctrl + K` 命令面板；12-03 仍有提交。
@@ -259,7 +259,7 @@ ComfyUI 的中文提示词助手插件：调用云端 API 或本地 Ollama 做�
 - 收录：2026-12-07
 - 更新：2026-12-15
 
-### rockbenben/img-prompt（IMGPrompt） — 378 ★
+### rockbenben/img-prompt（IMGPrompt） — 379 ★
 中文点标签、英文出 prompt 的生图提示词编辑器：5,000+ 条视觉词条按主体与类别铺开，点选即在右侧拼成模型要的英文原句。
 - 亮点：词条带预览图与 18 种界面语言，几乎每个词都有成图对照，解决「知道要什么效果、不知道英文叫什么」；目标模型写明 GPT-Image-2、Nano Banana、Midjourney、FLUX、Seedance、Veo、Kling；支持导入自有 JSON 词库（≤2 MB）、负向词与光照 / 画质预设；纯静态无后端，`docker run -d -p 5666:5666 ghcr.io/rockbenben/img-prompt:latest` 即可自托管；11-26 仍有提交。
 - 注意：只有「翻译框」会把输入发到公共免费端点；词条预览图走 CDN，离线只剩文字标签。
@@ -283,7 +283,7 @@ Gemini 3 创意提示词合集，按用途分类并配成图，CC BY 4.0。
 - 收录：2026-12-08
 - 更新：2026-12-15
 
-### BeatAPI/awesome-nano-banana-3-prompts — 17 ★
+### BeatAPI/awesome-nano-banana-3-prompts — 20 ★
 Nano Banana 3 提示词画廊：157 条带成图的案例、126 条已公开的完整 prompt，按版式海报 / 人像 / 产品 / 图层遮罩 / 透明 PNG / 科学插画 / SVG 文字等分节，每条标注原作者与原始发布链接。
 
 - 亮点：12-08 起随 Nano Banana 3 上线同步攒起来，是当前少见的「NB3 专属 + 来源可溯」结构化库；每条 prompt 单独一个 .md 文件，可直接 RAW 取。
@@ -292,13 +292,31 @@ Nano Banana 3 提示词画廊：157 条带成图的案例、126 条已公开的�
 - 收录：2026-12-10
 - 更新：2026-12-15
 
-### EvoLinkAI/Awesome-Nano-Banana-3-usecases-library — 244 ★
+### EvoLinkAI/Awesome-Nano-Banana-3-usecases-library — 357 ★
 Nano Banana 3 用例库，按 Live2D、Web 设计、游戏开发、3D 贴图、专业设计、漫画、360° 全景等分类，每条给预览图 + 可复制 prompt。
 
 - 亮点：每个用例带独立详情页（`nano-banana-3/usecases/nb3-*.md`），能直接拿到原文 prompt 与作者出处；12-13 仍在更新，多语言 README（含简中）同源。
 - 注意：仓库由商用 API 服务 EvoLink 维护，prompt 版权归原作者；详情页里的地址跳转到其 playground。
 - 链接：https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-usecases-library
 - 收录：2026-12-14
+- 更新：2026-12-15
+
+### CoderLim/awesome-ai-image-prompts — 30 ★
+1,729 条与模型无关的生图 / 改图 prompt 合集，分 14 个生成类目与 19 个参考图类目（换装、换背景、构图、重绘等），每条保留完整原文与原作者出处。
+
+- 亮点：条目直接给可复制的完整 prompt 代码块，不是缩略描述；姊妹库 awesome-nano-banana-3-prompts 同结构；12-14 仍有提交。
+- 注意：星数很低（30），优点是结构干净而不是效果验证过——示例来自原作者，未逐条复现；仓库由商用 API 服务引流，详情页会跳到其 playground。
+- 链接：https://github.com/CoderLim/awesome-ai-image-prompts
+- 收录：2026-12-15
+- 更新：2026-12-15
+
+### shihaanhussain/odysseus — 99 ★
+5,109 种动画 / 影像 / 画面风格库：每种风格配一条详细正向 prompt、一条负向 prompt 和一段镜头方案，另有在线画廊与 Claude skill。
+
+- 亮点：一份数据同时服务生图与生视频，负向 prompt 齐全，适合「先定风格再出图」；`data/styles.json` 可直接程序化调用，不用手抄。
+- 注意：内容 CC BY 4.0、代码 MIT，商用要署名；风格偏电影 / 游戏 / 梗图，产品图与电商场景覆盖少。
+- 链接：https://github.com/shihaanhussain/odysseus
+- 收录：2026-12-15
 - 更新：2026-12-15
 
 ## 可复用模板
@@ -538,3 +556,17 @@ Create a 2000s Mirror Selfie of yourself using Gemini Nano Banana.
 - 库：https://github.com/ZeroLu/awesome-nanobanana-pro
 - 收录：2026-12-15
 - 更新：2026-12-15
+
+### 模板 13：多角色叙事编辑海报（GPT Image 2.5 / 2.6，9:16 竖版）
+
+```text
+Create a 9:16 high-end multi-character editorial poster about [THEME]. Include 4–7 clearly different characters with distinct ages, roles, personalities, poses, and relationships. Build a believable story around why they belong in the same poster. Use [VISUAL STRUCTURE: oversized typography / layered bands / geometric cuts / circular composition / freeform collage / irregular portrait grid] as the main graphic system. Mix large, medium, and small figures using full-body, half-body, close-up, side-profile, and partial crops. Avoid equal-sized people and evenly spaced layouts. Integrate people directly with typography and graphic shapes through overlap, masking, negative space, cropping, and foreground/background relationships. Use [COLOR PALETTE] with bold editorial typography. Main title: "[TITLE]". All visible text in English. Keep the composition rich, bold, story-driven, and highly designed, with strong thumbnail impact and meaningful information density. Style: contemporary cultural poster, film ensemble poster, independent magazine, Korean editorial design, European graphic design, realistic editorial photography. Avoid generic group photos, repeated faces, same-age characters, rigid cards, simple text-image blocks, regular grids, meaningless filler text, corporate poster styling, 3D type, watermarks, numbering, and sparkle symbols.
+```
+
+- 适用模型：GPT Image 2.5 / 2.6（原案例出自 GPT Image 2.5 案例库，2.6 同提示词可复跑对比）；9:16 竖版，适合小红书 / 抖音封面。
+- 成图效果：一张「电影群像 + 杂志版式」的海报——4–7 个年龄、身份、姿态都不同的人物，靠大中小三种尺度混排，人物与标题、色块互相穿插遮挡，缩略图下也有冲击力。
+- 可替换变量：`[THEME]` 主题、`[VISUAL STRUCTURE]` 版式系统（六选一）、`[COLOR PALETTE]` 色板、`[TITLE]` 主标题；标题强制英文，中文标题建议换成拼音或另加一行中文副标。
+- 注意：prompt 里连写了两段 Avoid（反向约束），删掉会明显退回「等大人像排排站」的模板感；要求 4–7 个角色时，人物越多越容易脸崩，先跑 4 人。
+- 提示词原文作者：@MrLarus，来源：https://x.com/MrLarus/status/2107862794469302424
+- 库：https://github.com/CoderLim/awesome-ai-image-prompts
+- 收录：2026-12-15
