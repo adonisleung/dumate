@@ -1,7 +1,7 @@
 # MCP 服务器与工具
 
 > 官方 MCP server、高星实用 server，以及 MCP 调试 / 评测 / 索引工具。
-> 维护：每天 06:30 / 18:30 增量追加；Star 为采集当日数值（2026-12-16）。
+> 维护：每天 06:30 / 18:30 增量追加；Star 为采集当日数值（2026-12-17）。
 
 ## 官方 server
 
@@ -13,14 +13,14 @@ MCP 官方 Skills 扩展（`io.modelcontextprotocol/skills`）的规范仓：SEP
 - 链接：https://github.com/modelcontextprotocol/ext-skills
 - 收录：2026-12-16
 
-### awslabs/iam-policy-autopilot — 510 ★
+### awslabs/iam-policy-autopilot — 509 ★
 AWS 官方开源的 IAM 策略静态分析工具，CLI 与 MCP server 双形态，让编码 agent 直接产出可迭代的最小权限策略基线。
 
 - 亮点：官方维护，读代码推断所需 IAM action 再生成可改的基线策略；对"agent 图省事给 `*:*`"这类事故是硬约束。
 - 注意：只覆盖 AWS IAM 语义，跨云不适用；生成结果仍需人工收敛到实际调用面。
 - 链接：https://github.com/awslabs/iam-policy-autopilot
 - 收录：2026-12-16
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### modelcontextprotocol/mcpb — 2,203 ★
 MCP 官方的 Desktop Extensions 格式与 CLI（`.mcpb` 包）：把本地 MCP server 打成一键双击安装的桌面扩展。
@@ -39,13 +39,13 @@ MCP 官方的 Desktop Extensions 格式与 CLI（`.mcpb` 包）：把本地 MCP 
 - 收录：2026-11-26
 - 更新：2026-12-16
 
-### awslabs/mcp — 10,031 ★
+### awslabs/mcp — 10,035 ★
 AWS 官方 MCP servers 集合，覆盖文档、成本、基础设施等。
 
 - 状态：持续更新（当日有提交）。
 - 链接：https://github.com/awslabs/mcp
 - 收录：2026-11-26
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### ChromeDevTools/chrome-devtools-mcp — 63,736 ★
 Chrome DevTools 团队的官方 MCP：把 Performance 面板、网络请求、控制台、堆快照暴露给编码 agent。
@@ -55,21 +55,21 @@ Chrome DevTools 团队的官方 MCP：把 Performance 面板、网络请求、�
 - 收录：2026-11-26
 - 更新：2026-12-16
 
-### github/github-mcp-server — 35,301 ★
+### github/github-mcp-server — 35,322 ★
 GitHub 官方 MCP server：仓库、Issue、PR、代码搜索全流程。
 
 - 亮点：官方维护，工具按 toolsets 分组，可开只读模式收紧权限；本仓库的每日写入即用它完成。
 - 链接：https://github.com/github/github-mcp-server
 - 收录：2026-11-26
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### modelcontextprotocol/python-sdk — 25,164 ★
+### modelcontextprotocol/python-sdk — 25,176 ★
 MCP 官方 Python SDK，写 server / client 的参考实现。
 
 - 亮点：`FastMCP` 装饰器直接定义工具，跟规范最快；自己写 server 先看这里再找第三方。
 - 链接：https://github.com/modelcontextprotocol/python-sdk
 - 收录：2026-11-26
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### modelcontextprotocol/servers — 92,925 ★
 MCP 官方参考 servers 仓库：filesystem、git、fetch、memory、time 等基础 server 的规范实现。
@@ -79,14 +79,14 @@ MCP 官方参考 servers 仓库：filesystem、git、fetch、memory、time 等�
 - 收录：2026-11-27
 - 更新：2026-12-16
 
-### googleapis/mcp-toolbox — 17,257 ★
+### googleapis/mcp-toolbox — 17,272 ★
 Google 官方开源的数据库 MCP server（原 genai-toolbox，已正式改名）：把 agent 直接连到企业数据库。
 
 - 亮点：两种用法——开箱即用的通用工具（`list_tables`、`execute_sql`）可直接接 Gemini CLI、Antigravity、Claude Code、Codex；也能当自建工具框架，内置连接池、IAM 鉴权与 OpenTelemetry 观测。
 - 注意：通用工具对库的权限偏大，接生产库前先收窄成自定义工具。
 - 链接：https://github.com/googleapis/mcp-toolbox
 - 收录：2026-11-28
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### 例外：Skills over MCP（官方大发布，2026-11-24）— 官方公告
 Anthropic 在 MCP 两周年（11-24）宣布 Skills over MCP 进入公测：MCP server 可以随工具一起发布 skills，Claude 按需加载；同期 Tasks 与 Elicitation 转正式可用。
@@ -172,13 +172,13 @@ Apache Gravitino 官方博客公布的 MCP Gateway 0.1.0（首个版本）：给
 - 收录：2026-12-03
 - 更新：2026-12-16
 
-### exa-labs/exa-mcp-server — 5,334 ★
+### exa-labs/exa-mcp-server — 5,339 ★
 Exa 官方 MCP server：把语义搜索与网页抓取交给 agent，拿到的是可选正文、可直接引用的结果。
 
 - 亮点：官方维护、跟 Exa API 同步升级；检索按语义而非关键词，MIT。
 - 链接：https://github.com/exa-labs/exa-mcp-server
 - 收录：2026-12-04
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### 1Panel-dev/mcp-1panel — 173 ★
 1Panel 官方的 MCP server：让 agent 直接管服务器面板，查仪表盘、系统信息、站点、证书、应用与数据库，也能建站、装 OpenResty / MySQL。
@@ -204,13 +204,13 @@ Timescale 官方的 PostgreSQL 知识服务：同一份内容可当 Agent Skill�
 - 收录：2026-12-07
 - 更新：2026-12-16
 
-### microsoft/mcp — 3,942 ★
+### microsoft/mcp — 3,941 ★
 微软官方 MCP Server 的工程母仓：核心库、测试框架、发布流水线与工具链集中在这里，各 server 的 README / 源码 / CHANGELOG 按表格分列。
 
 - 注意：它不是「一个 server 装所有能力」的聚合包，而是微软各 MCP server 的统一工程仓。
 - 链接：https://github.com/microsoft/mcp
 - 收录：2026-12-08
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### modelcontextprotocol/modelcontextprotocol — 9,926 ★
 MCP 规范本体：协议 spec、schema（当前 `schema/2026-07-28`）与官方文档站源码。
@@ -246,14 +246,14 @@ OpenAI 官方的 MCP 扩展规范：在 MCP 之上补 ChatGPT 侧的入口能力
 - 收录：2026-12-12
 - 更新：2026-12-16
 
-### openai/tunnel-client — 690 ★
+### openai/tunnel-client — 699 ★
 OpenAI 官方的 Secure MCP Tunnel 客户端：把跑在私有网络或 localhost 的 MCP server 安全接到云端，不必把服务暴露到公网。
 
 - 亮点：正中企业接 MCP 最常见的卡点——内网工具不上公网也要被 agent 调用；隧道入口握在自己手里。
 - 注意：只负责连通，鉴权、最小权限与审计仍要在 server 侧自己做。
 - 链接：https://github.com/openai/tunnel-client
 - 收录：2026-12-12
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### google/three-live — 612 ★
 Google 官方开源的沙箱化 Three.js 运行时，面向 AI、移动端与 CAD 场景，提供 MCP 工具与参数化建模套件。
@@ -264,23 +264,23 @@ Google 官方开源的沙箱化 Three.js 运行时，面向 AI、移动端与 CA
 - 收录：2026-12-12
 - 更新：2026-12-16
 
-### microsoft/DebugMCP — 596 ★
+### microsoft/DebugMCP — 598 ★
 微软官方的 VS Code 调试器 MCP：给 agent 真正的断点、单步与变量检视，而不是让它读日志猜。
 
 - 亮点：官方组织维护；断点 / 步进 / 表达式求值是 IDE 调试器的原生能力，排 bug 时能让 agent 停在出错那一行看状态。
 - 注意：需本地装 VS Code 扩展，面向 Copilot / Cursor 等宿主；调试会话会真的执行代码，别对着生产环境开。
 - 链接：https://github.com/microsoft/DebugMCP
 - 收录：2026-12-13
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### awslabs/cli-agent-orchestrator — 1,965 ★
+### awslabs/cli-agent-orchestrator — 1,970 ★
 AWS 官方多 CLI 编排器（CAO）：一个 supervisor 把任务拆给 Claude Code / Kiro CLI / Codex 等专业 agent，可并行也可串行，PyPI 直装。
 
 - 亮点：官方维护、12-15 仍有提交；给 coding CLI 补上了会话、任务队列与调度工具这一层，不用自己写 while 循环拉活。
 - 注意：默认 provider 是 Kiro CLI，用 Claude Code 需按文档显式指定 provider；agent 之间共享文件，并行改同一目录会打架。
 - 链接：https://github.com/awslabs/cli-agent-orchestrator
 - 收录：2026-12-15
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### microsoft/mcp-gateway — 942 ★
 微软官方 MCP 网关：MCP server 的反向代理 + 管理面，在 Kubernetes 里做无状态请求路由、鉴权与生命周期管理。
@@ -291,15 +291,32 @@ AWS 官方多 CLI 编排器（CAO）：一个 supervisor 把任务拆给 Claude 
 - 收录：2026-12-15
 - 更新：2026-12-16
 
+### modelcontextprotocol/access — 53 ★
+MCP 官方的访问管理仓库（Infrastructure as Code）：GitHub、Google Workspace、Discord、Cloudflare 的权限，身份与角色写在 TOML 里、其余访问规则写在 TypeScript 里，PR 评审后由 Pulumi 在合并到 `main` 时生效。
+
+- 亮点：把「谁能动这个项目」放进版本库，权限变更可 review、可回滚、有审计痕迹；想给自家 MCP 项目做权限治理，这是官方自己的一套现成范式。
+- 注意：它是官方内部治理仓，不是拿来即装的 server；要借鉴得具备 Pulumi 与对应平台的管理员权限。
+- 链接：https://github.com/modelcontextprotocol/access
+- 收录：2026-12-17
+
+### modelcontextprotocol/go-sdk — 5,482 ★
+MCP 官方 Go SDK：提供构造与调用 MCP server / client 的包，含工具注册、传输层实现与官方示例。
+
+- 亮点：与规范同步维护，12-14 仍有提交；Go 服务要加 MCP 入口不必自己手写 JSON-RPC 与 schema 校验。
+- 注意：README 注明部分文件由 weave 自动生成、不要手改；SDK 版本跟协议版本绑定，升级前先看变更说明再动线上 server。
+- 链接：https://github.com/modelcontextprotocol/go-sdk
+- 收录：2026-12-17
+
 ## 垂直领域
 
-### pascalorg/editor — 26,251 ★
+### pascalorg/editor — 26,239 ★
 开源 3D 建筑编辑器（AECO 行业，MIT）：浏览器里建模、本地用 CLI 跑，并通过 MCP 让 agent 读、改、校验、保存同一个场景；可把 3D 扫描当参考层做 scan-to-BIM。
 
 - 亮点：agent 动的是几何模型而不是出图，改完能落盘成可编辑的建筑构件；React Three Fiber + WebGPU，本地优先。
 - 注意：领域专用，建筑/室内以外的活收益有限；大场景吃显存，浏览器端要有 WebGPU。
 - 链接：https://github.com/pascalorg/editor
 - 收录：2026-12-16
+- 更新：2026-12-17
 
 ### modelscope/FunASR — 21,320 ★
 阿里 ModelScope 的工业级语音识别工具包：ASR、VAD、标点、说话人分离，含 OpenAI 兼容服务与 FunASR MCP server。
@@ -336,21 +353,21 @@ AWS 官方多 CLI 编排器（CAO）：一个 supervisor 把任务拆给 Claude 
 - 收录：2026-11-26
 - 更新：2026-12-16
 
-### tadata-org/fastapi_mcp — 12,036 ★
+### tadata-org/fastapi_mcp — 12,037 ★
 把 FastAPI 端点一键暴露为 MCP tools，自带鉴权。
 
 - 注意：末次提交 2025-11，已一年多未更新，选型需评估兼容性。
 - 链接：https://github.com/tadata-org/fastapi_mcp
 - 收录：2026-11-26
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### upstash/context7 — 66,439 ★
+### upstash/context7 — 66,510 ★
 给 AI agent 提供最新版本文档的 MCP：按库名取对应版本的文档片段，避免模型照训练记忆写过期 API。
 
 - 亮点：文档型 MCP 里星数最高的一档；接进 Claude Code / Cursor 后，「这个 API 早改了你不知道」的状况明显减少。
 - 链接：https://github.com/upstash/context7
 - 收录：2026-11-27
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### oraios/serena — 32,271 ★
 把 IDE 的语义检索能力做成 MCP toolkit：按符号查找引用、精确替换，而不是整文件读写。
@@ -369,14 +386,14 @@ AWS 官方多 CLI 编排器（CAO）：一个 supervisor 把任务拆给 Claude 
 - 收录：2026-11-28
 - 更新：2026-12-16
 
-### D4Vinci/Scrapling — 109,463 ★
+### D4Vinci/Scrapling — 109,615 ★
 Python 抓取框架 + MCP server + Agent Skill 三件套：静态页、JS 渲染、反爬、并发爬虫、导出收在一个库里。
 
 - 亮点：自适应元素追踪、后台 API 捕获、会话复用、代理轮换、断点续爬与 AutoThrottle。
 - 注意：抓取前确认目标站点条款与 robots 限制。
 - 链接：https://github.com/D4Vinci/Scrapling
 - 收录：2026-11-28
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### DeusData/codebase-memory-mcp — 50,070 ★
 本地代码智能 MCP：把代码、文档、配置、基础设施连成一张持久知识图谱，17 个 MCP 工具、164 种语言与格式。
@@ -387,14 +404,14 @@ Python 抓取框架 + MCP server + Agent Skill 三件套：静态页、JS 渲染
 - 收录：2026-11-28
 - 更新：2026-12-16
 
-### czlonkowski/n8n-mcp — 23,403 ★
+### czlonkowski/n8n-mcp — 23,411 ★
 让 Claude / ChatGPT / Cursor 直接操作 n8n 的 MCP server：读失败执行、就地改工作流、上线前校验与试跑、管凭据、建新流程。
 
 - 亮点：内置 3,815 个节点与 2,352 套模板的知识库；`n8n_update_partial_workflow` 只提交改动片段，不整份重发。
 - 注意：n8n 自带的实例级 MCP server 是另一套东西，别接错。
 - 链接：https://github.com/czlonkowski/n8n-mcp
 - 收录：2026-11-29
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### prometheus/prometheus-mcp（原 prometheus-mcp-server）— 158 ★
 Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标与告警规则、检索官方文档。
@@ -406,14 +423,14 @@ Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标�
 - 收录：2026-11-30
 - 更新：2026-12-16
 
-### headroomlabs-ai/headroom — 82,108 ★
+### headroomlabs-ai/headroom — 82,172 ★
 给 agent 压缩上下文的工具，三种用法：Python/TS 库、本地代理、MCP server，把工具输出、日志、JSON、RAG 片段压到更少 token 再喂给模型。
 
 - 亮点：官方给出的实测是编码 agent 约省 20% token、JSON 场景省 60–95%，关键行按字节保留；压缩全在本地完成不出网。
 - 注意：压缩必然有损，长任务需保留 retrieve 兜底；非官方项目。
 - 链接：https://github.com/headroomlabs-ai/headroom
 - 收录：2026-12-01
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### shanselman/sandbox-mcp — 511 ★
 给 agent 一台全新、用完即毁的 Windows 11 真机（不是容器伪装的 Windows）：开机、部署、点按控件、抓崩溃、留证据、销毁。
@@ -424,13 +441,13 @@ Prometheus 官方组织出的 MCP server：让 LLM 直接跑 PromQL、查指标�
 - 收录：2026-12-02
 - 更新：2026-12-16
 
-### hridaya423/phonedriver — 489 ★
+### hridaya423/phonedriver — 488 ★
 让 agent 操作真机或模拟器的 Android / iPhone：读屏、点按、回报变化，付款类动作前先向人确认。
 
 - 亮点：自述在九类手机任务上 token 总量比 mobile-mcp 少 6.9 倍；MCP（Claude Code / Codex / Cursor）与 CLI 两种用法。
 - 链接：https://github.com/hridaya423/phonedriver
 - 收录：2026-12-02
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### koala73/worldmonitor — 95,085 ★
 实时全球情报仪表盘，同时对外提供托管 MCP server（`https://worldmonitor.app/mcp`）与 REST API，把新闻、地缘冲突、航运卡点、市场行情、国家风险等公开数据直接喂给 agent。
@@ -467,23 +484,23 @@ Excel MCP server：让 Claude / Cursor / Codex 直接读写 .xlsx，做带图表
 - 收录：2026-12-05
 - 更新：2026-12-16
 
-### t8y2/dbx — 33,375 ★
-25 MB 的跳平台数据库客户端，支持 100+ 数据库，自带 AI 助手与 MCP Server。
+### t8y2/dbx — 33,563 ★
+25 MB 的跨平台数据库客户端，支持 100+ 数据库，自带 AI 助手与 MCP Server。
 
 - 亮点：MySQL / PostgreSQL / SQLite / Redis / MongoDB 一把梭，桌面、Docker、CLI 三形态。
 - 注意：国产项目；接生产库建议用只读账号。
 - 链接：https://github.com/t8y2/dbx
 - 收录：2026-12-05
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### activepieces/activepieces — 26,105 ★
+### activepieces/activepieces — 26,129 ★
 开源版 Zapier，同时提供约 400 个 MCP server，把自动化流程直接暴露给 AI agent 调用。
 
 - 亮点：一条流程既能当自动化跑，也能当 agent 的工具；可自托管，MIT。
 - 注意：体量大、偏团队集成场景，个人单机用户偏重。
 - 链接：https://github.com/activepieces/activepieces
 - 收录：2026-12-05
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### sansan0/TrendRadar — 64,409 ★
 中文舆情 / 热榜监控工具，自带 MCP server（v4.2.0），让 agent 直接查多平台热点、RSS 与 AI 简报。
@@ -493,20 +510,20 @@ Excel MCP server：让 Claude / Cursor / Codex 直接读写 .xlsx，做带图表
 - 收录：2026-12-06
 - 更新：2026-12-16
 
-### ahujasid/mcp-for-blender — 39,242 ★
+### ahujasid/mcp-for-blender — 39,479 ★
 Blender 的 MCP 接入（原 blender-mcp），让任意 LLM 用提示词做 3D 建模、场景搭建与编辑。
 
 - 注意：社区维护、非 Blender 官方；PyPI 包已改名 mcp-for-blender，只认本仓库发布的包。
 - 链接：https://github.com/ahujasid/mcp-for-blender
 - 收录：2026-12-06
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### GLips/Figma-Context-MCP — 16,441 ★
+### GLips/Figma-Context-MCP — 16,451 ★
 把 Figma 设计数据直接喂给 Cursor 等编码 agent 的 MCP server（Framelink MCP for Figma）。
 - 亮点：拿到 Figma 布局数据后一次成型还原设计，明显好于贴截图的做法；MIT。
 - 链接：https://github.com/GLips/Figma-Context-MCP
 - 收录：2026-12-07
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### CursorTouch/Windows-MCP — 12,954 ★
 让 agent 直接操作 Windows 桌面的 MCP server（Computer Use for Windows）。
@@ -549,14 +566,14 @@ Docker 里跑 Android 模拟器（noVNC 网页操作 + 录屏 + ADB），并内�
 - 收录：2026-12-10
 - 更新：2026-12-16
 
-### casdoor/casdoor — 15,098 ★
+### casdoor/casdoor — 15,110 ★
 面向 agent 的身份与访问管理（IAM）：开源 OAuth/OIDC/CAS 服务，外加 LLM MCP 网关与 agent 鉴权，把「agent 用谁的权限调哪个工具」收进一处。
 
 - 亮点：多 agent 共享同一批 MCP 工具时不必各自塞密钥，可按用户、按工具粒度授权并留调用审计。
 - 注意：是完整 IAM 平台而非轻量网关，小项目接入成本偏高。
 - 链接：https://github.com/casdoor/casdoor
 - 收录：2026-12-10
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### Tencent/WeKnora — 39,525 ★
 腾讯开源的 LLM 知识平台：把文档变成可查的 RAG、能自主推理的 agent 与自维护 Wiki，并内置 MCP Server，可把知识库发布给 Cursor、Claude 等工具。
@@ -576,13 +593,13 @@ Docker 里跑 Android 模拟器（noVNC 网页操作 + 录屏 + ADB），并内�
 - 收录：2026-12-11
 - 更新：2026-12-16
 
-### BeehiveInnovations/pal-mcp-server — 11,911 ★
+### BeehiveInnovations/pal-mcp-server — 11,913 ★
 把 Claude Code / Gemini CLI / Codex CLI 接上第二个模型（Gemini、OpenAI、OpenRouter、Grok、Ollama 等），做「另一个模型怎么看」的复核。
 
 - 适用：一个模型写、另一个模型挑错；也可把长上下文丢给别家模型处理。
 - 链接：https://github.com/BeehiveInnovations/pal-mcp-server
 - 收录：2026-12-12
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### qybaihe/bla — 8,887 ★
 Blue Defense（BLA）开源 MCP server + CLI，在 agent 执行链路里给 JS/TS 项目加一层防护。
@@ -592,22 +609,22 @@ Blue Defense（BLA）开源 MCP server + CLI，在 agent 执行链路里给 JS/T
 - 收录：2026-12-12
 - 更新：2026-12-16
 
-### DIYgod/pinky — 3,457 ★
+### DIYgod/pinky — 3,481 ★
 让任意 MCP agent（macOS / Windows / Linux 侧）操作你的 iPhone 或 Android 手机，关键步骤留给人确认。
 
 - 适用：手机上的重复点击、App 内取数式操作；作者 DIYgod 维护，当日有提交。
 - 链接：https://github.com/DIYgod/pinky
 - 收录：2026-12-12
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### Panniantong/Agent-Reach — 120,528 ★
+### Panniantong/Agent-Reach — 121,311 ★
 给 agent 装「看全网」的能力：一个 CLI 读写 Twitter / Reddit / YouTube / GitHub / Bilibili / 小红书，作者称零 API 费用。
 
 - 亮点：12 万星量级，把多平台抓取收进同一入口，省掉一个平台接一个 MCP 的维护成本。
 - 注意：走各站点公开页面，改版与风控会直接影响可用性。
 - 链接：https://github.com/Panniantong/Agent-Reach
 - 收录：2026-12-13
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### microsoft/azure-devops-mcp — 2,116 ★
 微软官方的 Azure DevOps MCP：让 agent 直接读写工作项、仓库、流水线与 PR，不必在浏览器和终端之间来回切。
@@ -627,33 +644,42 @@ Blue Defense（BLA）开源 MCP server + CLI，在 agent 执行链路里给 JS/T
 - 收录：2026-12-14
 - 更新：2026-12-16
 
-### EL4CTEO/fast-anything — 7,625 ★
+### EL4CTEO/fast-anything — 7,672 ★
 给「这条命令好慢」做性能追踪的 MCP server / CLI / 插件：在私有副本里试改动，用 diff 与内存代价证明省了多少时间。
 
 - 亮点：不靠猜——先 profile 再改，最后给「省了多少 + 代价多少」的账单；同一作者的 rust-blender-mcp 也走「用 Rust 重写热点」的路子。
 - 注意：只治那 5% 的热点，架构级问题它不管。
 - 链接：https://github.com/EL4CTEO/fast-anything
 - 收录：2026-12-14
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### sol1560/Captae — 2,458 ★
+### sol1560/Captae — 2,479 ★
 本地媒体下载器 + 媒体库，带浏览器扩展，并对外提供 AI 助手用的 MCP server。
 
 - 亮点：Rust + Tauri，Windows / macOS / Linux 同源；下载入库后 agent 能按库检索，适合「素材先落地再加工」的流水线。
 - 注意：抓取能力依赖站点与 yt-dlp 规则，合规边界自己把握。
 - 链接：https://github.com/sol1560/Captae
 - 收录：2026-12-14
-- 更新：2026-12-16
+- 更新：2026-12-17
+
+### ffroliva/gflow-cli — 2,338 ★
+Google Flow 的 MCP server + CLI：在 Claude Code、Claude Desktop、Cursor、Codex、VS Code 或终端里直接调 Veo 3.1 / Omni 视频与 Nano Banana 图像，做文生视频、图生视频。
+
+- 亮点：MIT、已上 PyPI，`gflow` 既能当 CLI 也能当 MCP server；计费走自己 Google 账号的 Flow 额度，不额外代付；文档含简体中文。
+- 注意：社区项目，明确声明与 Google 无关，Flow 页面结构一变就可能失效；额度与地区限制以你的 Flow 账号为准。
+- 链接：https://github.com/ffroliva/gflow-cli
+- 收录：2026-12-17
 
 ## 调试、评测与索引
 
-### modelcontextprotocol/conformance — 157 ★
+### modelcontextprotocol/conformance — 156 ★
 MCP 官方一致性测试框架：`npx @modelcontextprotocol/conformance` 对 client 与 server 逐项跑规范套件（initialize、auth、工具调用等场景），SDK 维护者另有集成指南。
 
 - 亮点：把「你的 server 到底合不合规」变成可复现的断言；12-15 仍在跟最新 spec 版本走。
 - 注意：断言跟着 spec 版本变，老协议实现会成片报红，先对齐 revision 再跑；许可为自定义条款（NOASSERTION），商用前看一眼。
 - 链接：https://github.com/modelcontextprotocol/conformance
 - 收录：2026-12-16
+- 更新：2026-12-17
 
 ### microsoft/mcp-interviewer — 159 ★
 在 agent 踩坑之前先"面试"一遍 MCP server：按清单探测工具定义、错误处理与边界行为并出报告。
@@ -663,39 +689,39 @@ MCP 官方一致性测试框架：`npx @modelcontextprotocol/conformance` 对 cl
 - 收录：2026-12-15
 - 更新：2026-12-16
 
-### MCPJam/inspector — 2,381 ★
+### MCPJam/inspector — 2,382 ★
 MCP 服务器、MCP app、ChatGPT app 的对话 / 调试 / 评测平台。
 
 - 亮点：安装前可核对工具定义与调用链，避免装上"不知道会做什么"的 server。
 - 链接：https://github.com/MCPJam/inspector
 - 收录：2026-11-26
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### tolkonepiu/best-of-mcp-servers — 321 ★
+### tolkonepiu/best-of-mcp-servers — 332 ★
 400 个 MCP servers 按质量分排名，分 34 类，每周更新。
 
 - 亮点：适合当选型索引，而不是逐个翻仓库。
 - 链接：https://github.com/tolkonepiu/best-of-mcp-servers
 - 收录：2026-11-26
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### modelcontextprotocol/inspector — 11,489 ★
+### modelcontextprotocol/inspector — 11,504 ★
 MCP 官方的 server 调试工具，一个 npm 包给出 Web / CLI / TUI / mcpdo 四种用法。
 
 - 亮点：`npx @modelcontextprotocol/inspector` 起 Web UI，`--cli` 可脚本化进 CI 与 agent 反馈回路；当前为 v2 线。
 - 注意：Inspector 会代管 OAuth token 与 stdio 的 `env:`，默认存系统钥匙串；无钥匙串的环境会明文写到 `~/.mcp-inspector/secrets.json`。
 - 链接：https://github.com/modelcontextprotocol/inspector
 - 收录：2026-11-28
-- 更新：2026-12-16
+- 更新：2026-12-17
 
-### punkpeye/awesome-mcp-servers — 99,184 ★
+### punkpeye/awesome-mcp-servers — 99,266 ★
 社区维护的 MCP servers 总索引，按领域分章收录，另有简体中文、繁中、日、韩、泰、葡等语言版本。
 
 - 亮点：找 server 的第一入口，条目按用途分区并直连官方仓库；MCP 类索引里星数最高的一档。
 - 注意：收录门槛是「有人提交」，不等于质量背书；真正接入前用 Inspector 核对工具定义与权限范围。
 - 链接：https://github.com/punkpeye/awesome-mcp-servers
 - 收录：2026-11-28
-- 更新：2026-12-16
+- 更新：2026-12-17
 
 ### microsoft/mcp-for-beginners — 17,875 ★
 微软官方 MCP 入门课程仓库，按语言（C# / Java / JS / Python / Rust / TypeScript）给出 server 与 client 的最小实现与安全章节。
@@ -705,11 +731,11 @@ MCP 官方的 server 调试工具，一个 npm 包给出 Web / CLI / TUI / mcpdo
 - 收录：2026-12-14
 - 更新：2026-12-16
 
-### mksglu/context-mode — 40,986 ★
+### mksglu/context-mode — 41,705 ★
 把工具输出挡在上下文窗口外的 MCP server / 插件：原始输出落本地沙箱与 SQLite FTS5，agent 只按需检索片段。
 
 - 亮点：README 自报 40K 星、120 万 npm 下载；2026-11-01 基准里 99.4% 的输出字节没进上下文（10 KB 以上输出取中位数），零遥测、数据留本机，支持 11 种 coding agent。
-- 注意：插件本体是 ELv2 许可而非 MIT；跨会话召回与记忆属于付费的 Gateway 服务，免费插件只解决「工具输出别灌进上下文」这一段。
+- 注意：插件本体是 ELv2 许可而非 MIT；跨会话召回与记忆属于付费的 Gateway 服务，免费插件只解决「工具输出别灌进上下文」。
 - 链接：https://github.com/mksglu/context-mode
 - 收录：2026-12-15
-- 更新：2026-12-16
+- 更新：2026-12-17
