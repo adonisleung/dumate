@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-17 06:38（Asia/Shanghai）
+最近更新：2026-12-17 18:41（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 85 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 88 |
 | [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 85 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 39 库 + 15 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 80 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 40 库 + 16 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 83 |
 
 ## 条目格式
 
@@ -26,6 +26,7 @@
 
 ## 更新日志
 
+- 2026-12-17 18:41：补齐今早未落地的三类写入——新增 8 条（skills 3 / image-prompts 2 / community 3），加上早上已写入的 mcp 3 条，今日合计 11 条，未触碰 12 条上限、未使用「官方大发布」例外。同时刷新 skills 49 条、image-prompts 18 条 Star（取值为 12-17 采集值；trailofbits/skills、anthropics/claude-plugins-community、VoltAgent/awesome-agent-skills 仍取不到，保留旧值并标注「Star 未更新」）。skills 三条：KnowifyLab/Understand-Anything（96,676 星，代码库 / 文档转可点可搜可追问的知识图谱，兼容 Claude Code、Devin、Codex、Cursor、Copilot、Gemini CLI）、VoltAgent/claude-code-skills（38,155 星，VoltAgent 手工挑选的 1,497+ 技能索引，自述非 AI 堆量）、alirezarezvani/claude-skills（31,357 星，410+ skills / 120+ subagent / 自定义命令的整套合集）。mcp 三条（早上已写入）：modelcontextprotocol/access（53 星，官方访问管理 IaC）、modelcontextprotocol/go-sdk（5,482 星，官方 Go SDK）、ffroliva/gflow-cli（2,338 星，Google Flow 的 MCP server + CLI，MIT、PyPI）。image-prompts 两条：wquguru/shisei（636 星，CC0 人体姿势参考库 280 姿势 × 5 机位，四语命名）、模板 16（同一人物「影棚 → 咖啡馆」两步换景，Nano Banana 3，两轮 prompt 原文来自 SeeAPI cases / @KhanWasdn）。community 三条均为 12-16 腾讯云官方文章：AI 办公智能体按生态选型、跨软件执行链路（连接器 / 桌面操作 / RPA 三路线）、长任务按探索-执行-验收分段换模型档位。另：image-prompts 本轮合并了一处历史重复（wquguru/shisei 原被并排写入两次），库统计由 41 修正为 40。
 - 2026-12-17 06:38：本轮只完成 mcp.md 写入（新增 3 条 / 刷新 33 条 Star）；skills（新增 3 / 刷新 49）、image-prompts（新增 2 / 刷新 18）、community（新增 3）三类的去重与编辑已在本地完成，但整文件写入未能在本轮预算内落地，故目录统计保持写入前数值，下一轮优先补齐。mcp 三条：modelcontextprotocol/access（53 星，官方访问管理 IaC，TOML 描述身份与角色 + TypeScript 描述其余规则 + Pulumi 在合并时生效）、modelcontextprotocol/go-sdk（5,482 星，官方 Go SDK，12-14 仍有提交）、ffroliva/gflow-cli（2,338 星，Google Flow 的 MCP server + CLI，Veo 3.1 / Omni / Nano Banana，MIT、PyPI）。另：code-yeongyu/oh-my-openagent（71,544 星）形态是 TUI 型 agent 编排应用而非 skill 本体，未按 skills 收录；本轮未使用「官方大发布」例外。
 - 2026-12-16 18:36：新增 12 条（skills 3 / mcp 3 / image-prompts 3 / community 3），刷新 skills 77 条、mcp 77 条、image-prompts 35 条 Star（走 ungh.cc 镜像批量取数，194 个仓库取到 189 个；VoltAgent/awesome-agent-skills、nextlevelbuilder/ui-ux-pro-max-skill、NVIDIA/SkillSpector、anthropics/claude-plugins-community、morluto/rea 未取到，保留旧值并标注「Star 未更新（2026-12-16）」）。本轮未使用「官方大发布」例外，合计 12 条为当日上限。skills 三条：microsoft/SkillOpt（20,000 星，微软官方 skill 优化器，把 epoch / 学习率 / 验证门控搬到文本空间训练技能，属 AgentOpt 系列，MIT + pip 安装）、virgiliojr94/book-to-skill（40,437 星，把书与文档编译成带 Search & Read 层的 Agent Skill，1,200+ 测试、v2.0）、OthmanAdi/planning-with-files（28,612 星，三个 Markdown 文件记下一步 / 理由 / 上次检查，/clear 后可续跑）。mcp 三条：modelcontextprotocol/ext-skills（890 星，官方 Skills 扩展规范仓，SEP-2640 已 Final、Beta 阶段）、pascalorg/editor（26,251 星，开源 3D 建筑编辑器，agent 经 MCP 读写校验保存同一场景）、modelcontextprotocol/conformance（157 星，官方 MCP 一致性测试框架，client / server 双向套件）。image-prompts 三条：EddieTYP/image-prompt-library（160 星，本地 SQLite 存图与 prompt 的检索库，AGPL）、QIUZHI27/Ecom-Prompt-Studio（1 星，中文电商视觉技能包 v3.1.1，主图 / 详情页 / SKU / 分镜）、模板 15（电商白底主图，中文原文可直用，出自 Ecom-Prompt-Studio README）。community 三条均为 12-16 腾讯云官方材料：ES 官方 MCP + 3 个运维 Skill 以连接器接入 WorkBuddy、美图设计室 Buddy 应用 100+ 设计入口（累计调用超百万）、Buddy 学院「解决方案」278 个场景标准答案。另：paperclipai/paperclip（122,078 星）与 nexu-io/open-design（112,307 星）虽星更高，但形态是 agent 工作台 / 商业设计产品而非 skill 本体，本轮未按 skills 收录。
 - 2026-12-16 06:39：新增 10 条（skills 3 / mcp 3 / image-prompts 2 / community 2），刷新 skills 77 条、mcp 75 条、image-prompts 39 条 Star（GitHub 搜索 API 按 48 个仓库一批批量取数，201 个仓库取到 199 个；VoltAgent/awesome-agent-skills、Misakago/banana-live2d-studio、bayue-syj/shuixian-prompts 未取到，保留旧值）；本轮未使用「官方大发布」例外，合计 10 条未触达 12 条上限。skills 三条：microsoft/apm（4,579 星，微软官方 Agent 依赖管理器，apm.yml + 锁文件 + 组织策略管 skills/plugins/MCP）、anthropics/k12-teacher-skills（697 星，Anthropic 与 Learning Commons 共建的 K-12 教师技能 + eval rubrics）、JuliusBrussee/caveman（126,915 星，省 token 的 skill + 本地代理，附 Terminal-Bench 4 自测）。mcp 三条：awslabs/iam-policy-autopilot（508 星，AWS 官方 IAM 策略静态分析，CLI + MCP server 生成最小权限基线）、modelscope/FunASR（21,320 星，阿里 ModelScope 工业级 ASR，含 FunASR MCP server）、yikart/AiToEarn（29,359 星，一人公司内容营销智能体，抖音/小红书/快手等多平台发布 + MCP）。image-prompts 两条：museaigen/awesome-muse-prompts（263 星，Muse Image/Video 提示词库，带预览图、作者原帖与结构化 JSON）与模板 14（雪地回眸慢速肖像，Muse Video 9:16，原文直用）。community 两条：腾讯 WorkBuddy 近 50 家 AI 创作工具上线「Buddy应用」（12-15 官方口径，LibTV 调用超 700 万次）、网易号《同一任务，技能 92 个 token，MCP 服务器最高 3305 个》（12-15 实测对比）。
@@ -38,7 +39,7 @@
 
 - 2026-12-13 06:30：新增 9 条（skills 3 / mcp 3 / community 3；image-prompts 本轮无合格新增），skills / mcp / community 三个文件共刷新 129 条 Star（skills 65 / mcp 63 / community 1）；image-prompts.md 本轮未写入（单文件 6.7 万字符超出单次写入预算），其 Star 仍为 12-12 采集值。skills 三条：anthropics/commerce-agents（3,589 星）、career-ops-hq/career-ops（88,104 星）、emilkowalski/skills（64,963 星）。mcp 三条：microsoft/DebugMCP（596 星）、Panniantong/Agent-Reach（119,858 星）、microsoft/azure-devops-mcp（2,114 星）。community 三条：NVIDIA DOCA 技能包上线 SkillHub、微信小游戏开发者助手 Skill、奇安信 OpenClaw 恶意 Skill 专题。
 
-- 2026-12-12 18:30：新增 9 条（skills 3 / mcp 3 / community 3），刷新 Star 123 条；image-prompts.md 本轮未写入（单文件超出整文件写入预算）。skills：thedotmack/claude-mem、ayghri/i-have-adhd、K-Dense-AI/scientific-agent-skills；mcp：BeehiveInnovations/pal-mcp-server、qybaihe/bla、DIYgod/pinky；community：腾讯云《12 月 WorkBuddy 最值得落地的 10 个 Skills》、腾讯云《每天对账运行时权限》、CSDN《Agent Skills 的「npm 时刻」》。
+- 2026-12-12 18:30：新增 9 条（skills 3 / mcp 3 / community 3），刷新 Star 123 条；image-prompts.md 本轮未写入。skills：thedotmack/claude-mem、ayghri/i-have-adhd、K-Dense-AI/scientific-agent-skills；mcp：BeehiveInnovations/pal-mcp-server、qybaihe/bla、DIYgod/pinky；community：腾讯云《12 月 WorkBuddy 最值得落地的 10 个 Skills》、腾讯云《每天对账运行时权限》、CSDN《Agent Skills 的「npm 时刻》」。
 - 2026-12-12 06:30：新增 12 条（skills 3 / mcp 3 / image-prompts 3 / community 3），刷新 145 条 Star。skills：openai/plugins、awslabs/aidlc-workflows、google-labs-code/design.md；mcp：openai/mcp-extensions、openai/tunnel-client、google/three-live；image-prompts 三条模板取自 ZeroLu/awesome-gpt-image；community：苏宁易购 × 腾讯云 WorkBuddy、扫描全能王 AI Agent、科大讯飞 × 星盾智能。
 - 2026-12-11 06:39：新增 12 条（skills 3 / mcp 3 / image-prompts 3 / community 3），刷新 139 条 Star。skills 三条全为官方：Tencent/BrowserSkill、forcedotcom/sf-skills、craftsharingprotocol/craftsharingprotocol；mcp：openai/mcpfs、Tencent/WeKnora、Evil0ctal/Douyin_TikTok_Download_API；community：妙手 ERP MCP 上线、微博 #WorkBuddy被曝删光一天工作#、网易《AI 越用越难换？》。
 
