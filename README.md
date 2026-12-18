@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-18 18:58（Asia/Shanghai）
+最近更新：2026-12-19 06:30（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 92 |
-| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 88 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 95 |
+| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 91 |
 | [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 41 库 + 17 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 83 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 86 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-19 06:30：新增 9 条落地（skills 3 / mcp 3 / community 3），刷新 skills 91 条、mcp 88 条 Star（GitHub 搜索 API 按 28 个仓库一批批量取数，225 个仓库取到 223 个；VoltAgent/awesome-agent-skills、Misakago/banana-live2d-studio 已不可检索，保留旧值并标注「Star 未更新（2026-12-19）」）。image-prompts 本轮新增 2 条（glidea/banana-prompt-quicker、jqy-yo/awesome-gpt-image-2-prompts）已在本地完成去重与编辑，但整文件写入未能在本轮预算内落地，故该文件与目录统计保持写入前数值，下一轮优先补齐。本轮未使用「官方大发布」例外，合计新增 9 条未触达 12 条上限。skills 三条：awslabs/agent-plugins（967 星，AWS 官方 Agent Plugins，给 Claude Code / Codex / Cursor / Copilot / Kiro 装上架构、部署、运维 AWS 的技能，注意官方已指明后继方案 Agent Toolkit for AWS）、lemomo-ai/lemo-opuscar（30,860 星，99 种影片风格各配一支全代码渲染短片，交给 Claude Code 出片，需把 effort 调到 high）、yusufkaraaslan/Skill_Seekers（15,527 星，把文档站、仓库、PDF 编译成 SKILL.md + 引用结构的技能生成器，PyPI 可装、带本地 Web UI）。mcp 三条：CoplayDev/unity-mcp（16,798 星，Unity 编辑器 MCP，管资产、场景、脚本与 PlayMode 测试，Aura 赞助维护的社区项目）、mobile-next/mobile-mcp（11,450 星，iOS / Android 模拟器与真机自动化，无障碍快照或坐标点击一套接口通吃）、mcp-use/mcp-use（11,079 星，TypeScript 的 MCP 框架，build / test / ship 一条链 + 内置 Inspector）。community 三条均为 12-18 公开材料：Poki（iPhone 开源智能体，中文语音直接操控小红书翻页点赞，AGPL-3.0，发布当天约 2.6k 星）、网易《中文创作者 10 大顶级 Skill》（WorkBuddy / 豆包可直接装的中文 skill 装机清单）、西安 WorkBuddy × HR 实战工作坊（把岗位流程按「角色 + 任务 + 目标 + 输出 + 规则」写成 Skill）。另：anthropics/rattle（6,906 星）是官方 Rattle 语言研究预览、paperclipai/paperclip（122,925 星）是 agent 管理应用，形态均非 skill 本体，未按 skills 收录。
 
 - 2026-12-18 18:58：新增 9 条（skills 4 / mcp 3 / image-prompts 2；community 本类无写入），刷新 skills 87 条、mcp 84 条、image-prompts 47 条 Star（ungh.cc 批量取数，217 个仓库首次取到 209 个，其余逐个补取后全部取到，无「Star 未更新」残留）；已写入的三个文件刷新「更新：2026-12-18」。本轮未使用「官方大发布」例外。skills 三条：doorlessai/explainer-video（3,402 星，用 Three.js / Canvas 代码复刻 100+ 爆款 3D 与动画频道风格，不调视频模型）、scrolltide/ai-studio-skill（1,551 星，滚动叙事 / 分层视差 / 自绘路径的落地页技能，桌面与手机滚动检查点验收）、maobao-ai/banana3-25d-parallax（1,347 星，单图拆层做 60fps 2.5D 视差短片，Nano Banana 3 原生 RGBA + SSIM 校验）；另 microsoft/FreeHand（13,215 星，微软官方 agent harness，形态非 skill 本体）收录进「候选待观察」。mcp 三条：lumtekvn/lumreels（919 星，文案转竖屏视频，MCP / CLI / REST 三入口）、xsser/agx（749 星，Gemini Web Agent 桥接 Antigravity 子代理 + Tailscale HTTPS MCP）、StanislavV01/pdfctx（729 星，文档检索 MCP，索引不调 LLM、约 50ms 检索）。image-prompts 两条：soyenriquerocha/claude-banana（119 星，七件套公式 + 9 模式 + 70 技法的提示词改写技能）、模板 17（七件套公式，英文原句由 README 示例值拼成，适用 Nano Banana Pro）。community 本轮已核实 2 条 12-17 公开材料（腾讯云《2026 年 Skills 年度总结》、火山引擎 2026 火山杯 Agent 创新大赛收官），因单轮写入预算未落地，留待下一轮优先补写。另：gary23w/f-ck_data_brokers（10,544 星）是隐私退订脚本、microsooft/FreeHand 是 harness，均不作为 MCP / skill 本体收录。
 - 2026-12-17 18:41：补齐今早未落地的三类写入——新增 8 条（skills 3 / image-prompts 2 / community 3），加上早上已写入的 mcp 3 条，今日合计 11 条，未触碰 12 条上限、未使用「官方大发布」例外。同时刷新 skills 49 条、image-prompts 18 条 Star（取值为 12-17 采集值；trailofbits/skills、anthropics/claude-plugins-community、VoltAgent/awesome-agent-skills 仍取不到，保留旧值并标注「Star 未更新」）。skills 三条：KnowifyLab/Understand-Anything（96,676 星，代码库 / 文档转可点可搜可追问的知识图谱，兼容 Claude Code、Devin、Codex、Cursor、Copilot、Gemini CLI）、VoltAgent/claude-code-skills（38,155 星，VoltAgent 手工挑选的 1,497+ 技能索引，自述非 AI 堆量）、alirezarezvani/claude-skills（31,357 星，410+ skills / 120+ subagent / 自定义命令的整套合集）。mcp 三条（早上已写入）：modelcontextprotocol/access（53 星，官方访问管理 IaC）、modelcontextprotocol/go-sdk（5,482 星，官方 Go SDK）、ffroliva/gflow-cli（2,338 星，Google Flow 的 MCP server + CLI，MIT、PyPI）。image-prompts 两条：wquguru/shisei（636 星，CC0 人体姿势参考库 280 姿势 × 5 机位，四语命名）、模板 16（同一人物「影棚 → 咖啡馆」两步换景，Nano Banana 3，两轮 prompt 原文来自 SeeAPI cases / @KhanWasdn）。community 三条均为 12-16 腾讯云官方文章：AI 办公智能体按生态选型、跨软件执行链路（连接器 / 桌面操作 / RPA 三路线）、长任务按探索-执行-验收分段换模型档位。另：image-prompts 本轮合并了一处历史重复（wquguru/shisei 原被并排写入两次），库统计由 41 修正为 40。
@@ -92,4 +94,3 @@
 - 2026-11-27 18:30：本轮无新增——当日 12 条新增配额已于 06:30 用满（含 1 条「例外：官方大发布」），仅刷新 28 条 Star。
 - 2026-11-27 06:30：新增 12 条（skills 3 / mcp 4 / prompts 3 / community 2），刷新 19 条 Star；mcp 其中 1 条为「例外：官方大发布」（Anthropic Skills over MCP 公测、Tasks/Elicitation 正式可用）。
 - 2026-11-26 18:30：新增 12 条（skills 3 / mcp 3 / prompts 3 / community 3），刷新 9 条 Star，共 21 次写入；新增来源以官方仓库为主。
-- 2026-11-26：仓库初始化，导入首批精选（skills 7 / mcp 6 / prompts 7+5 / community 6）；自动搜集任务定为每天 06:30 与 18:30。
