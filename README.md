@@ -4,7 +4,7 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-19 06:30（Asia/Shanghai）
+最近更新：2026-12-19 18:47（Asia/Shanghai）
 
 ## 目录
 
@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 95 |
 | [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 91 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 41 库 + 17 模板 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 43 库 + 17 模板 |
 | [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 86 |
 
 ## 条目格式
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-19 18:30：补齐今早未落地的 image-prompts 写入——新增 2 条（image-prompts 2），今日合计 11 条；skills / mcp / community 三类当日新增配额已由 06:30 轮各用满 3 条，本类无符合优先级的更新，未触达 12 条上限、未使用「官方大发布」例外。同时刷新 image-prompts 43 条 Star（GitHub 搜索 API 批量取数，45 个仓库链接全部取到，其中 23 条数值有变化），未取到值为 0 条、无「Star 未更新」标注。两条新增：glidea/banana-prompt-quicker（2,402 星，Chrome 扩展 + 323 条中文生图 prompt，在 Gemini 官网 / AI Studio / Gemini Enterprise 输入框右键即插，支持传参考图复刻风格，prompt 全量在 `prompts.json`）、jqy-yo/awesome-gpt-image-2-prompts（112 星，29,767 条带预览图的 GPT Image 2 / Nano Banana 模板，英日中三语，README 按近 60 天访问热度列 30 条完整原文）。
 
 - 2026-12-19 06:30：新增 9 条落地（skills 3 / mcp 3 / community 3），刷新 skills 91 条、mcp 88 条 Star（GitHub 搜索 API 按 28 个仓库一批批量取数，225 个仓库取到 223 个；VoltAgent/awesome-agent-skills、Misakago/banana-live2d-studio 已不可检索，保留旧值并标注「Star 未更新（2026-12-19）」）。image-prompts 本轮新增 2 条（glidea/banana-prompt-quicker、jqy-yo/awesome-gpt-image-2-prompts）已在本地完成去重与编辑，但整文件写入未能在本轮预算内落地，故该文件与目录统计保持写入前数值，下一轮优先补齐。本轮未使用「官方大发布」例外，合计新增 9 条未触达 12 条上限。skills 三条：awslabs/agent-plugins（967 星，AWS 官方 Agent Plugins，给 Claude Code / Codex / Cursor / Copilot / Kiro 装上架构、部署、运维 AWS 的技能，注意官方已指明后继方案 Agent Toolkit for AWS）、lemomo-ai/lemo-opuscar（30,860 星，99 种影片风格各配一支全代码渲染短片，交给 Claude Code 出片，需把 effort 调到 high）、yusufkaraaslan/Skill_Seekers（15,527 星，把文档站、仓库、PDF 编译成 SKILL.md + 引用结构的技能生成器，PyPI 可装、带本地 Web UI）。mcp 三条：CoplayDev/unity-mcp（16,798 星，Unity 编辑器 MCP，管资产、场景、脚本与 PlayMode 测试，Aura 赞助维护的社区项目）、mobile-next/mobile-mcp（11,450 星，iOS / Android 模拟器与真机自动化，无障碍快照或坐标点击一套接口通吃）、mcp-use/mcp-use（11,079 星，TypeScript 的 MCP 框架，build / test / ship 一条链 + 内置 Inspector）。community 三条均为 12-18 公开材料：Poki（iPhone 开源智能体，中文语音直接操控小红书翻页点赞，AGPL-3.0，发布当天约 2.6k 星）、网易《中文创作者 10 大顶级 Skill》（WorkBuddy / 豆包可直接装的中文 skill 装机清单）、西安 WorkBuddy × HR 实战工作坊（把岗位流程按「角色 + 任务 + 目标 + 输出 + 规则」写成 Skill）。另：anthropics/rattle（6,906 星）是官方 Rattle 语言研究预览、paperclipai/paperclip（122,925 星）是 agent 管理应用，形态均非 skill 本体，未按 skills 收录。
 
