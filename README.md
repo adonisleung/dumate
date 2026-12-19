@@ -4,14 +4,14 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-19 18:47（Asia/Shanghai）
+最近更新：2026-12-20 06:30（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 95 |
-| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 91 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 98 |
+| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 94 |
 | [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 43 库 + 17 模板 |
 | [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 86 |
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-20 06:30：本轮落地 skills 3 条、mcp 3 条（合计 6 条，未触达 12 条上限、未使用「官方大发布」例外），并刷新 skills 95 条、mcp 89 条 Star（ungh.cc 批量取数，225 个仓库全部取到，165 条数值有变化，无「Star 未更新」新增标注）。community 2 条（腾讯云《从一句想法到上线网页：WorkBuddy + EdgeOne Makers Skills》、网易《做了两个画原型的 skills 后》）与 image-prompts 41 条 Star 刷新已去重并试写，但整文件写入未能在本轮预算内落地，故这两份文件与目录统计保持写入前数值，下一轮优先补齐。skills 三条：ibelick/skills（3,494 星，设计师向 UI 技能集，extract-taste 拆色板 / 字体 / 版式画布、refine-taste 逐版逼近原图，另含产品短片与设备框技能）、sybil-solutions/skill-distill（1,540 星，把 Claude Code / Codex 会话蒸馏成开放权重模型可照做的 skill）、zhenbai123/GPT-code-video-skills（1,166 星，中文纯代码做视频技能包，662 条索引 + rea-video 逆向拆解源码）。mcp 三条：andrewngcanton-gif/MCP-SuperAssistant-G（974 星，把 Gemini 网页版订阅接成本地 coding agent）、gogoymh/auto-ontology-mcp（615 星，本体 / 语义层 + 个人知识库 MCP，免 LLM key）、ssesweb/local-mcp（394 星，零中心服务器本地 MCP 运行时）。另：Claude Code v2.1.353（12-18）把 MCP 提供的 Skills 转为正式可用，与已收录的 Skills over MCP 规范条目同源，未重复收录。
 
 - 2026-12-19 18:30：补齐今早未落地的 image-prompts 写入——新增 2 条（image-prompts 2），今日合计 11 条；skills / mcp / community 三类当日新增配额已由 06:30 轮各用满 3 条，本类无符合优先级的更新，未触达 12 条上限、未使用「官方大发布」例外。同时刷新 image-prompts 43 条 Star（GitHub 搜索 API 批量取数，45 个仓库链接全部取到，其中 23 条数值有变化），未取到值为 0 条、无「Star 未更新」标注。两条新增：glidea/banana-prompt-quicker（2,402 星，Chrome 扩展 + 323 条中文生图 prompt，在 Gemini 官网 / AI Studio / Gemini Enterprise 输入框右键即插，支持传参考图复刻风格，prompt 全量在 `prompts.json`）、jqy-yo/awesome-gpt-image-2-prompts（112 星，29,767 条带预览图的 GPT Image 2 / Nano Banana 模板，英日中三语，README 按近 60 天访问热度列 30 条完整原文）。
 
