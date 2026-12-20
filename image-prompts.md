@@ -398,7 +398,6 @@ CC0 人体姿势参考库：4 个系列共 280 个姿势 × 5 个机位，以干
 - 更新：2026-12-20
 
 ## 可复用模板
-
 ### 模板 17：七件套公式（Subject → Style → Environment → Lighting → Action → Camera → Texture）
 Claude Banana 主张每条生图提示词按七个固定位置填满，缺哪格补哪格，比堆形容词稳定。下面是 README 里 7-Piece Formula 表的示例值拼成的一整句（英文原句，主体可整体替换）。
 
