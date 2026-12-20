@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-20 06:30（Asia/Shanghai）
+最近更新：2026-12-20 18:45（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 98 |
-| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 94 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 43 库 + 17 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 86 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 101 |
+| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 97 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 43 库 + 18 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 89 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-20 18:45：新增 10 条（skills 3 / mcp 3 / community 3 / image-prompts 1），四类均未超额，合计 10 条未触达 12 条上限，未使用「官方大发布」例外；刷新 skills 98 条、mcp 92 条、image-prompts 41 条 Star（ungh.cc 批量取数，231 个仓库全部取到，其中 124 条数值有变化，无「Star 未更新」标注）。skills 三条：firecrawl/skills（205 星，Firecrawl 官方技能包，搜索 / 抓取 / 爬取 / 结构化抽取一条链，12-18 仍有提交）、multica-ai/andrej-karpathy-skills（242,061 星，把 Karpathy 公开谈过的编码习惯压成单个 CLAUDE.md，零依赖，注意社区整理且提交停在 2026-04）、Donchitos/Claude-Code-Game-Studios（43,773 星，49 角色 + 75 技能的游戏工作室编排，需手动拷目录、token 消耗高）。mcp 三条：modelcontextprotocol/swift-sdk（1,654 星，官方 Swift SDK 12-17 发布 1.0，Tier 1 支持、一致性测试双向 100%）、aws/neptune-memory（62 星，AWS 官方图记忆 MCP，决策与规则存 Neptune Analytics，官方称比读 markdown 省最高 80 倍上下文 token，按自家 AWS 资源计费）、getsentry/MobileBuildMCP（6,670 星，Sentry 官方 iOS / macOS 构建调试 MCP + CLI，附 MCP Skill 与 CLI Skill）。image-prompts 一条：模板 18（跨年代名人合影，三段式「总述 + 风格情绪 + 环境」英文原文，适用 Nano Banana Pro / GPT Image 2.x / Nano Banana 3）。community 三条均为公开材料：腾讯云《从一份 mcp-data.json 复算 153 个 MCP 的证据档与可用结论》（12-18，153 server × 17 宿主 = 2601 格可复算）、微博技术账号解读 Google 新规（12-17，2027-02-01 起第三方 Agent 访问 Gmail / Drive 须走官方 MCP，记忆留存不超 30 天）、掘金《AI 一日热点（2026-12-18）》（Lean4Human、EvoInf 等当日 Agent 项目）。
 
 - 2026-12-20 06:30：本轮落地 skills 3 条、mcp 3 条（合计 6 条，未触达 12 条上限、未使用「官方大发布」例外），并刷新 skills 95 条、mcp 89 条 Star（ungh.cc 批量取数，225 个仓库全部取到，165 条数值有变化，无「Star 未更新」新增标注）。community 2 条（腾讯云《从一句想法到上线网页：WorkBuddy + EdgeOne Makers Skills》、网易《做了两个画原型的 skills 后》）与 image-prompts 41 条 Star 刷新已去重并试写，但整文件写入未能在本轮预算内落地，故这两份文件与目录统计保持写入前数值，下一轮优先补齐。skills 三条：ibelick/skills（3,494 星，设计师向 UI 技能集，extract-taste 拆色板 / 字体 / 版式画布、refine-taste 逐版逼近原图，另含产品短片与设备框技能）、sybil-solutions/skill-distill（1,540 星，把 Claude Code / Codex 会话蒸馏成开放权重模型可照做的 skill）、zhenbai123/GPT-code-video-skills（1,166 星，中文纯代码做视频技能包，662 条索引 + rea-video 逆向拆解源码）。mcp 三条：andrewngcanton-gif/MCP-SuperAssistant-G（974 星，把 Gemini 网页版订阅接成本地 coding agent）、gogoymh/auto-ontology-mcp（615 星，本体 / 语义层 + 个人知识库 MCP，免 LLM key）、ssesweb/local-mcp（394 星，零中心服务器本地 MCP 运行时）。另：Claude Code v2.1.353（12-18）把 MCP 提供的 Skills 转为正式可用，与已收录的 Skills over MCP 规范条目同源，未重复收录。
 
