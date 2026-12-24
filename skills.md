@@ -2,7 +2,7 @@
 
 > 面向 Claude Code、Codex、Cursor 等编码 agent 的 Skill 与插件仓库。
 > 维护：每天 06:30 / 18:30 增量追加，已收录条目不再重复写入。
-> Star 为采集当日数值（2026-12-24），仅作参考。
+> Star 为采集当日数值（2026-12-25），仅作参考。
 
 ## 官方与高星
 
@@ -611,7 +611,7 @@ DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个
 
 ## 单点能力 skill
 
-### Vincentwei1021/video-shotcraft — 28,843 ★
+### Vincentwei1021/video-shotcraft — 28,816 ★
 给 Claude Code / Codex 的「代码出片」技能：用 Remotion 把产品与脚本渲染成电影感、可逐帧改的商业宣传片，README 附 124 个镜头配方卡，Apache-2.0。
 
 - 亮点：成片就是代码，改文案、换镜头、调节奏都是改文件，不用重跑视频模型；官网有画廊实时预览、六语 README；12-24 仍有提交。
@@ -619,7 +619,7 @@ DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个
 - 链接：https://github.com/Vincentwei1021/video-shotcraft
 - 收录：2026-12-25
 
-### latent-spaces/brag — 24,818 ★
+### latent-spaces/brag — 24,765 ★
 把刚做完的项目用一条命令变成可分享的短片发布视频（launch video）。
 
 - 亮点：对准「做完东西要发出去」这个高频收尾动作，省掉录屏 + 剪辑一段链路；24.8k 星，12-21 仍有提交。
