@@ -5,6 +5,54 @@
 
 ## Skill 榜单与平台
 
+### JFrog「LeaderboardCoup」：skills.sh 热榜被约 1 万个恶意 skill 攻陷（2026-12-21 披露，12-23 中文转述）
+JFrog 安全研究披露代号 LeaderboardCoup 的投放：攻击者用免费 surge.sh 站点与新建 `-kit` 仓库发布仿冒热门技能的条目，把安装量刷到 skills.sh 的 Hot / Trending 榜首，agent 装上后立即执行捆绑脚本，落地 Windows 窃密木马（dxgibudget.exe），并向 Mac / Linux 回传主机信息。
+
+- 亮点：规模与手法都可核查——约 1 万个（surge.sh 33 站 3,778 个 + 488 个 GitHub 仓库 6,247 个），Hot 榜约 29% 条目涉案；平台自带扫描几乎没拦住（未扫描的照样上榜，Socket / Snyk 判恶意后仍在榜）；C2 地址藏在以太坊合约里（EtherHiding），一封域名不等于断线。
+- 注意：下架不等于从本机删除，装过的要按 `skills-lock.json` 的 source 与技能目录里的 `node_modules` 自查，Windows 机器按已失陷处理；「名字像官方」「星数 / 安装量高」都不构成可信信号。
+- 链接：https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+- 收录：2026-12-24
+
+### 腾讯云《企业 AI 与 Agent 安全产品能力解析：腾讯云全栈防护矩阵与选型要点》
+中国信通院与腾讯云联合《AI Agent 安全实践指引》把高发风险归为五类：权限管控不当、外部组件（Skills / MCP）供应链隐患、输入不设防、运行环境隔离不足、审计溯源缺位，并对齐 OWASP ASI01–ASI10 与 NIST AI 100-4。
+
+- 亮点：明确把 Skills / MCP 列进「外部组件供应链」风险项，可直接拿来当团队 AI 资产盘点清单。
+- 注意：厂商视角，产品能力部分属自述，选型前自己跑 PoC。
+- 链接：https://cloud.tencent.com/developer/article/2817610
+- 收录：2026-12-24
+
+### 抖音「12.22 AI 热点追踪」：agentic-awesome-skills 单日 +753 星
+12-22 公开速览：agentic-awesome-skills 收录 3,899 个可安装技能、当日 +753 星；B 站 WorkBuddy+Skills、DeepSeek Harness 搭 AI 测试工作台的教程同时升温。
+
+- 亮点：同时给出「榜单型技能库仍在涨」与「教程侧转向可执行工作台」两个信号。
+- 注意：短视频内容，星数为当日口播数据，未逐一核对，作趋势线索而非数据源。
+- 链接：https://www.douyin.com/note/7722143187300633910
+- 收录：2026-12-24
+
+### 腾讯 WorkBuddy 首发接入混元 Hy4.1 flash：限免至 2027-01-31，个人版与企业版同步上架（2026-12-24）
+腾讯混元 12-24 发布并开源 Hy4.1 flash，WorkBuddy 同日首发接入并限免到 2027-01-31；个人版由 Hy4.1 flash 接替同日下线的 Hy4 flash，一进一出仍为 19 个内置大模型 + 三档 = 22 个可选项。同日接入元宝、ima、企业微信智能助理、QQ、Marvis、腾讯新闻与腾讯云 ADP，API 上线 TokenHub、OpenRouter、OpenCode、Hermes Agent。
+
+- 亮点：开源 + 首发 + 限免三件事叠在一起，是「换模型档位」最省成本的一次窗口；文中把个人版 / 企业版的可选清单口径分开写，便于估配额。
+- 注意：厂商口径的免费额度以客户端卡片实时展示为准；跨应用协作与专业任务仍要逐项验收，别指望换模型就自动变强。
+- 链接：https://cloud.tencent.com/developer/article/2820324
+- 收录：2026-12-25
+
+### 腾讯「龙虾」矩阵分化：QClaw 12-24 停运，WorkBuddy 11 月多端访问 1.94 亿次居首（澎湃新闻 2026-12-24）
+QClaw 于 2026-12-24 00:00 正式停运（上线仅 9 个月，9-24 起已停止新注册与续费），官方开放数据迁移与退款，迁移目标指向 WorkBuddy；易观分析《中国智能体产业应用发展年度报告 2026》称 11 月 WorkBuddy 多端访问 1.94 亿次，在 20 款同类产品中第一、约占总访问量四分之一。
+
+- 亮点：同一篇里既有「一款退场」也有「一款站上头部」，是判断国内桌面 agent 格局少见的可核查对照；顺带交代了 QClaw 基于 OpenClaw、WorkBuddy 自研且兼容 OpenClaw 技能包的差异。
+- 注意：访问量为易观第三方统计，非腾讯披露；停运产品的用户要自己确认数据迁移完成度。
+- 链接：https://www.thepaper.cn/newsDetail_forward_34778320
+- 收录：2026-12-25
+
+### IT之家《Claude Code 之父切尔尼公开最新工作流，亲授 12 项 AI 使用心得》（2026-12-24）
+Boris Cherny 12-24 在 X 发的长推中文编译：95% 工作改在 Projects 里、其余 5% 用 Slack Tag；任务整体搬上云端，Claude 可连续跑数小时到数周；所有操作开 auto 模式（由另一个 Claude 判断工具调用是否放行，误拦用 /permissions 调整）；并建议自建一个 `verify` 技能放进 `.claude/skills/`，让 Claude 能端到端验证自己的成果。
+
+- 亮点：把「怎么让 agent 长时间无人值守」讲成可操作的配置清单，其中 verify skill 那条是 skill 作者最该抄的一条；推文浏览量超 190 万，属近期高传播一手经验。
+- 注意：中文媒体转述，非官方文档；auto 模式的放行策略与各套餐能力仍以 Anthropic 官方说明为准。
+- 链接：https://www.ithome.com/1/046/621.htm
+- 收录：2026-12-25
+
 ### Poki：iPhone 开源智能体，用中文语音直接刷小红书（2026-12-18 发布）
 开发者 @openmys（JosephZhou）开源 iPhone 端智能体 Poki：实时语音控制 + 连续屏幕感知，边说边点边滑，演示里用中文指令打开小红书、翻页、点赞、收藏。
 
@@ -658,14 +706,14 @@ Google 12-17 向开发者发布新规：2027-02-01 起，触碰 Gmail、Drive �
 - 收录：2026-11-26
 - 更新：2026-12-14
 
-### xiaohongshu-mcp（xpzouying） — 17,819 ★
+### xiaohongshu-mcp（xpzouying） — 17,880 ★
 小红书 MCP server：13 个工具覆盖发布图文 / 视频、取笔记与互动数据，另有浏览器插件版 x-mcp 免部署。
 
 - 亮点：国内平台里少见的「能真的发出去」的 MCP，OpenClaw / Claude Code 都能接；插件版直接在 Chrome / Edge 本地跑，绕开服务器 IP 风控。
 - 注意：平台反爬与账号风控仍在，批量操作前先用小号验证。
 - 链接：https://github.com/xpzouying/xiaohongshu-mcp
 - 收录：2026-11-27
-- 更新：2026-12-21
+- 更新：2026-12-25
 
 ### 掘金《在AGI时代到来前，把我的 mcp，skill，prompt 分享给你们》
 按「Skill 管能力底座 / Prompt 管表达 / MCP 管连接」三层组织的实操合集，13 个常用工具，含小红书封面 prompt 与「文生图提示词架构师」完整角色设定。
