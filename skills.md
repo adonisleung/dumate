@@ -2,9 +2,33 @@
 
 > 面向 Claude Code、Codex、Cursor 等编码 agent 的 Skill 与插件仓库。
 > 维护：每天 06:30 / 18:30 增量追加，已收录条目不再重复写入。
-> Star 为采集当日数值（2026-12-25），仅作参考。
+> Star 为最近一次采集值（2026-12-25 或之后），本轮刷新项标注「更新：2026-12-26」。
 
 ## 官方与高星
+
+### google-gemini/demolab — 10,145 ★
+Gemini 团队开源的「demo 配方」技能库：4 个技能把 Gemini 模型演示里用到的检索、前端设计、2.5D 视差与信息图做法做成可安装的 Agent Skills。
+
+- 亮点：官方团队维护、Apache-2.0；四个技能分别是 deep-research（并行子代理检索并交叉核实一手来源，带引用的报告）、gemini-frontend-design（版式 / 配色 / 字体 / 动效，官方称用户偏好度比无技能高 67%、比流行第三方前端设计技能高 75%）、nano-banana-parallax（用 Nano Banana 3 原生透明通道 + Node.js/sharp 做滚动驱动 4K 多层视差站，带 Playwright 对比度 QA）、research-visuals（把证据变成 HTML/SVG 图表与剖面图）；12-24 仍在提交。
+- 注意：效果数据是 Gemini 4 模型下测的，换模型要自己重测；nano-banana-parallax 依赖 Nano Banana 3 的透明输出与 Playwright，环境不全跑不起来。
+- 链接：https://github.com/google-gemini/demolab
+- 收录：2026-12-26
+
+### githubnext/pdd-kit — 1,067 ★
+GitHub Next 与 Microsoft Research 的研究原型 PDD Kit（Proof-Driven Development）：给编码 agent 一整套「把需求写成逻辑规则 → 证明代码满足规则 → 把证明接进 CI」的技能与工具。
+
+- 亮点：官方出品、MIT；一条安装脚本把技能装进它找到的 Claude Code / Codex / Copilot CLI / Droid / OpenCode / Amp，并提示重启哪几个；按语言接不同证明后端——Lean、Rust（Verus）、TypeScript（LemmaScript）、C / C#（Pulse）、Go（Gobra），协议类可用 TLA+ 模型对照实现。
+- 注意：README 自述是研究原型，版本间可能大改；首次要装各语言证明工具链（Lean / Z3 / TLA+ 等），比普通 skill 重得多；证明只覆盖被建模的那部分代码，别当成整仓保证。
+- 链接：https://github.com/githubnext/pdd-kit
+- 收录：2026-12-26
+
+### facebookresearch/code-proof — 556 ★
+Meta FAIR 的 code-proof 技能：用 Lean 4 在真实代码里找 bug，并对 C 代码证明「不存在未定义行为」，按工作量分三条通道。
+
+- 亮点：breeze 几分钟内把小范围函数编码成 Lean 模型、证伪就回放反例；flight 跨函数与协议、把 15 种语言的语义引导翻译后证明；cert 把 C 抽到 CompCert 的 Csem 上证明无 UB；报告强制写明所用通道、定理覆盖范围与未检查项，禁止直接说「已验证」；`npx skills add facebookresearch/code-proof` 或 Claude Code 插件市场可装。
+- 注意：cert 只支持 Linux x86_64 的 C；flight 自带的语言语义是引导样例而非完整规范；需要 bash / python3.11+ / Lean(elan) 等工具链，flight 首次还要联网拉 Mathlib。
+- 链接：https://github.com/facebookresearch/code-proof
+- 收录：2026-12-26
 
 ### cloudflare/skills — 3,779 ★
 Cloudflare 官方 Agent Skills 集合：教 agent 在 Workers、Agents SDK 与整个 Cloudflare 开发者平台上动手，同一仓库同时充任 Codex / Claude Code / VS Code / Cursor 的插件市场源。
@@ -57,7 +81,7 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### virgiliojr94/book-to-skill — 40,878 ★
+### virgiliojr94/book-to-skill — 40,913 ★
 把技术书、文档文件夹或一批资料编译成一个统一 Agent Skill：产出结构化、可边干活边查的技能，支持 Claude Code、Codex、Copilot CLI、Amp、OpenCode、OpenClaw 等。
 
 - 亮点：输入可以是本地文件、目录或联网检索，生成物带 Search & Read（MCP）层按需取用；1,200+ 测试、已发 v2.0，MIT，文档含简体中文。
@@ -102,7 +126,7 @@ Anthropic 官方与美国 Learning Commons 共建的 K-12 教师技能库，技�
 - 收录：2026-12-15
 - 更新：2026-12-25
 
-### anthropics/skills — 212,115 ★
+### anthropics/skills — 212,229 ★
 Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx / xlsx）开源，附 skill 规范与模板。
 
 - 亮点：可直接当作 skill 写法参考；官方维护，兼容性最好。
@@ -110,7 +134,7 @@ Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### obra/superpowers — 343,497 ★
+### obra/superpowers — 343,714 ★
 agentic 技能框架与软件开发方法论。
 
 - 亮点：`/brainstorm` → `/write-plan` → `/execute-plan` 三段式，强制先问清需求再动手。
@@ -150,7 +174,7 @@ Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，�
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### affaan-m/ECC — 328,428 ★
+### affaan-m/ECC — 328,878 ★
 agent harness 性能优化系统：skills、instincts、memory、安全约束与研究优先的开发流程，一套装到 Claude Code / Codex / OpenCode / Cursor。
 
 - 亮点：以 `ecc@ecc` 插件形态安装，MIT 永久开源，Pro 是面向私有仓库的托管 GitHub App。
@@ -159,7 +183,7 @@ agent harness 性能优化系统：skills、instincts、memory、安全约束与
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### anthropics/claude-plugins-official — 50,582 ★
+### anthropics/claude-plugins-official — 50,619 ★
 Anthropic 官方的 Claude 插件市场与自维护插件仓库，第三方插件的提交入口已统一到 claude.ai/directory/manage。
 
 - 亮点：官方一手渠道，`/plugin install {plugin-name}@claude-plugins-official` 直接装；仓库分 `/plugins`（Anthropic 团队自研）与 `/plugins/example-plugin` 参考实现。
@@ -177,7 +201,7 @@ Google Stitch 的 Agent Skills 与插件集，按 Agent Skills 开放标准组�
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### github/awesome-copilot — 42,418 ★
+### github/awesome-copilot — 42,437 ★
 GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skills、hooks、workflows、plugins，内容由社区贡献。
 
 - 亮点：官网 awesome-copilot.github.com 支持全文检索，另有机器可读的 `llms.txt`；skills 以自包含文件夹交付，与 Agent Skills 结构一致。
@@ -186,7 +210,7 @@ GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skil
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### mattpocock/skills — 357,210 ★
+### mattpocock/skills — 357,484 ★
 Matt Pocock 公开的日常工程技能集，口号是「做真工程，不是 vibe coding」：不接管你的流程，每个 skill 都小而可改。
 
 - 亮点：Claude Code 走 `claude plugin install mattpocock-skills@claude-plugins-official` 自动更新，Codex / Copilot / Gemini CLI 各有安装入口。
@@ -195,7 +219,7 @@ Matt Pocock 公开的日常工程技能集，口号是「做真工程，不是 v
 - 收录：2026-11-29
 - 更新：2026-12-25
 
-### EveryInc/compound-engineering-plugin — 26,558 ★
+### EveryInc/compound-engineering-plugin — 26,561 ★
 Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑风暴 → 计划 → 构建 → 评审 → 沉淀」的闭环。
 
 - 亮点：官方团队维护，覆盖 14 个 agent 宿主；`ce-explain` 先问清既有行为与原因、`ce-pov` 给方案倾向。
@@ -224,7 +248,7 @@ Cloudflare 官方开源的安全审计 skill：把编码 agent 变成安全审�
 - 收录：2026-11-30
 - 更新：2026-12-25
 
-### addyosmani/agent-skills — 126,682 ★
+### addyosmani/agent-skills — 126,755 ★
 Addy Osmani 公开的工程技能集：25 个技能 + 9 个斜杠命令，把「定义 → 计划 → 构建 → 验证 → 审查 → 发布」做成一条可执行流水线。
 
 - 亮点：`/spec` `/plan` `/build` `/test` `/review` `/ship` 首尾相接，技能也会按任务自动触发。
@@ -288,7 +312,7 @@ Trail of Bits 官方的安全技能集：把审计工作流拆成可加载的 sk
 - 收录：2026-12-03
 - 更新：2026-12-25
 
-### vercel-labs/skills — 44,958 ★
+### vercel-labs/skills — 45,078 ★
 Vercel 官方的开放 Agent Skills 工具链（`npx skills`）：一条命令把技能装进 Claude Code / Codex / Cursor 等宿主，也能把自己写的技能发布出去。
 
 - 亮点：官方维护、MIT；`npx skills add` 与 `update` 覆盖安装和升级，同一份技能目录跨宿主通用。
@@ -634,6 +658,14 @@ DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个
 
 
 ## 单点能力 skill
+
+### lonely-dance-lab/viral-topic-distill — 717 ★
+「爆款选题蒸馏」：抓取 YouTube、TikTok、Reddit（可选 X / 小红书 / 抖音）某赛道的爆款、对标频道与热评，按这些数据出 10 个带依据的选题；同时给网页工作台与 Agent skill 两种用法。
+
+- 亮点：中文项目、输出本地报告；免费源每小时 50 次、每天 200 次额度，一次完整搜集约 10–20 次调用；付费源在开跑前就显示预计花费（小红书每关键词约 $0.01、抖音约 $0.01、X 每账号 50 条约 $0.00025）；看中的爆款粘链接还能复刻同款。
+- 注意：数据与选题都走 Monid 接口，要自备 Key；「出选题」调用 Monid 上的 Gemini 接口，单价以后台扣费为准；选题只是候选，仍需人工判断能不能做。
+- 链接：https://github.com/lonely-dance-lab/viral-topic-distill
+- 收录：2026-12-26
 
 ### Vincentwei1021/video-shotcraft — 28,816 ★
 给 Claude Code / Codex 的「代码出片」技能：用 Remotion 把产品与脚本渲染成电影感、可逐帧改的商业宣传片，README 附 124 个镜头配方卡，Apache-2.0。
