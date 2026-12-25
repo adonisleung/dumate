@@ -5,6 +5,14 @@
 
 ## 提示词库
 
+### RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts — 49 ★
+GPT Image 2.6 / ChatGPT Images 2.6 提示词与成图合集：1000+ 案例，覆盖 Flare 与 Sunburst 两档模型、原生 GIF 循环、SVG 矢量与标注式改图，README 同步 16 种语言。
+
+- 亮点：每条案例标了模型、变体、证据与复用许可，并带独立详情页；README 每天从 CMS 同步（12-25 当天仍在更新）；给出 `gpt-image-2.6-flare` / `gpt-image-2.6-sunburst` 的 API 调用范式示例；MIT。
+- 注意：仓库自己写明「prompt 缺失就保持缺失，不要从图反推」，部分第三方 prompt 的复用许可按条目而定；示例图走 R2 外链，离线看不到。
+- 链接：https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts
+- 收录：2026-12-25
+
 ### xianyu110/awesome-nanobananapro-prompts — 825 ★
 Nano Banana Pro 中文提示词合集：精选 50 例给完整原文与教程，另有每日从多个公开仓库合并去重的案例库（当前 941 条，2026-12-20 更新），配在线图库与结构化 `data/cases.json`。
 
@@ -802,3 +810,15 @@ CRITICAL V2 side2 RULES:
 - 链接：https://github.com/cayden970207/nb3-pixel-character-craft
 - 收录：2026-12-21
 - 更新：2026-12-25
+
+### 模板 19：铅笔手绘天文台，一镜四天气循环（GPT Image 2.6 Flare，1:1 方形 GIF） — 49 ★
+把同一座建筑、同一构图锁死，只让天气在云 → 阵雨 → 彩虹 → 星夜里循环，输出原生 GIF 短循环。
+
+- 可直接复用的 prompt（原文，来自仓库 `cases/raphael-observatory-weather-cycle`）：
+```text
+A small red-domed observatory on a rocky bluff against a locked circular composition, illustrated as colored pencil over paper. Clouds give way to a shower, dawn rainbow, clear starry sky and then back to drifting clouds. Preserve the building and horizon in every frame. Soft weather transitions in a short square loop.
+```
+- 参数与效果：GPT Image 2.6（`gpt-image-2.6-flare`），`output_format="gif"`，方形构图；成图里云、雨与夜空都清晰，彩虹偏淡——想让彩虹更抢眼，单独加一句强调 `dawn rainbow`。
+- 要点：`locked circular composition` 与 `Preserve the building and horizon in every frame` 是保一致性的两句关键；`short square loop` 控制帧数与循环感，别省。
+- 来源：https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts（cases/raphael-observatory-weather-cycle）
+- 收录：2026-12-25
