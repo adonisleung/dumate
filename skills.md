@@ -26,7 +26,7 @@ GitHub Next 与 Microsoft Research 的研究原型 PDD Kit（Proof-Driven Develo
 Meta FAIR 的 code-proof 技能：用 Lean 4 在真实代码里找 bug，并对 C 代码证明「不存在未定义行为」，按工作量分三条通道。
 
 - 亮点：breeze 几分钟内把小范围函数编码成 Lean 模型、证伪就回放反例；flight 跨函数与协议、把 15 种语言的语义引导翻译后证明；cert 把 C 抽到 CompCert 的 Csem 上证明无 UB；报告强制写明所用通道、定理覆盖范围与未检查项，禁止直接说「已验证」；`npx skills add facebookresearch/code-proof` 或 Claude Code 插件市场可装。
-- 注意：cert 只支持 Linux x86_64 的 C；flight 自带的语言语义是引导样例而非完整规范；需要 bash / python3.11+ / Lean(elan) 等工具链，flight 首次还要联网拉 Mathlib。
+- 注意：cert 只支持 Linux x86_64 的 C；flight 自带的语言语义是引导样例而非完整规范；需要 bash / python3.13+ / Lean(elan) 等工具链，flight 首次还要联网拉 Mathlib。
 - 链接：https://github.com/facebookresearch/code-proof
 - 收录：2026-12-26
 
@@ -100,10 +100,10 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 - 更新：2026-12-25
 
 ### microsoft/apm — 4,661 ★
-微软官方的 Agent 依赖管理器（Agent Package Manager）：一个 `apm.yml` 清单 + `apm.lock.yaml` 锁文件 + 组织策略，统一管理 skills、plugins、prompts 与 MCP servers。
+微软官方的 Agent 依赖管理器（Agent Package Manager）：一个 `apm.yml` 锁文件 + 组织策略，统一管理 skills、plugins、prompts 与 MCP servers。
 
 - 亮点：把 skill/MCP 当依赖管——`apm install` 按各 harness 自己的格式落盘，锁文件记录精确 commit 与每个文件的 SHA-256，换机与 CI 可复现，含传递依赖解析；官方文档在 microsoft.github.io/apm。
-- 注意：偏团队/工程治理，单人临时试 skill 会显得重；适配面很长（Copilot、Claude Code、Cursor、Codex、Gemini CLI、Windsurf 等），各端成熟度不一。
+- 注意：偏团队/工程治理，单人临时试 skill 会显得重；适配面很长（Copilot、Claude Code、Cursor、Codex、Gemini CLI、VS Code 等），各端成熟度不一。
 - 链接：https://github.com/microsoft/apm
 - 收录：2026-12-16
 - 更新：2026-12-25
@@ -112,7 +112,7 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 Anthropic 官方与美国 Learning Commons 共建的 K-12 教师技能库，技能与 eval 评分表（rubrics）一起开源。
 
 - 亮点：官方首个面向基础教育的 skills 集合，评测口径随技能一同交付，学校或教研组可按同一标准验收；备课、课堂活动设计这类重复劳动最适合先固化。
-- 注意：锚定美国 K-12 课标，迁移到国内教材需改学段与课标描述，别直接照搬。
+- 注意：锚定美国 K-12 课标，迁移到国内教材需改学段与课标描述，别直接搬。
 - 链接：https://github.com/anthropics/k12-teacher-skills
 - 收录：2026-12-16
 - 更新：2026-12-25
@@ -137,7 +137,7 @@ Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx
 ### obra/superpowers — 343,714 ★
 agentic 技能框架与软件开发方法论。
 
-- 亮点：`/brainstorm` → `/write-plan` → `/execute-plan` 三段式，强制先问清需求再动手。
+- 亮点：`/brainstorm` → `/write-plan` → `/execute-plan` 三步式，强制先问清需求再动手。
 - 链接：https://github.com/obra/superpowers
 - 收录：2026-11-26
 - 更新：2026-12-25
@@ -145,7 +145,7 @@ agentic 技能框架与软件开发方法论。
 ### VoltAgent/awesome-agent-skills — 38,558 ★
 1000+ 精选技能目录，人工筛选并标注兼容 Claude Code / Codex / Cursor / Gemini CLI 等。
 
-- 亮点：找技能比翻 GitHub topics 快，适合当索引用。
+- 亮点：找技能比翻 GitHub topics 快，适合当索引。
 - 链接：https://github.com/VoltAgent/awesome-agent-skills
 - 收录：2026-11-26
 - 更新：2026-12-25
@@ -187,7 +187,7 @@ agent harness 性能优化系统：skills、instincts、memory、安全约束与
 Anthropic 官方的 Claude 插件市场与自维护插件仓库，第三方插件的提交入口已统一到 claude.ai/directory/manage。
 
 - 亮点：官方一手渠道，`/plugin install {plugin-name}@claude-plugins-official` 直接装；仓库分 `/plugins`（Anthropic 团队自研）与 `/plugins/example-plugin` 参考实现。
-- 注意：官方明确声明不审核插件内含的 MCP server 与文件行为，装前仍要看插件主页；`marketplace.json` 正在收缩为只列 Anthropic 自家插件。
+- 注意：官方明确声明不审核插件内含的 MCP server 与文件行为，装前仍要自己看插件主页；`marketplace.json` 正在收窄为只列 Anthropic 自家插件。
 - 链接：https://github.com/anthropics/claude-plugins-official
 - 收录：2026-11-28
 - 更新：2026-12-25
@@ -234,7 +234,7 @@ Anthropic 官方开源的 Knowledge Work 插件集：11 个按岗位打包的插
 - 亮点：一个插件 = 一套岗位打法，把 skills、连接器、斜杠命令与子 agent 打成一包，接 Slack、Notion、Asana、Linear、Jira、Microsoft 365。
 - 注意：为 Cowork 场景设计，Claude Code 里能用但不是主形态；插件含连接器与预授权工具，整包安装前先按岗位挑。
 
-- 链接：https://github.com/anthropics/knowledge-work-plugins
+- 链接：https://github.com/anthropics/claude-plugins-official
 - 收录：2026-11-30
 - 更新：2026-12-25
 
@@ -369,7 +369,7 @@ Vercel 官方的 Agent Skills 合集：把 Vercel 平台与前端工程经验做
 - 更新：2026-12-25
 
 ### TencentCloud/TencentDB-Agent-Memory — 31,638 ★
-腾讯云官方的团队级 Agent 记忆中枢：把对话、文档、代码沉淀成可流通的资产，Skill 会被提炼成带版本、触发边界与验证规则的可复用单元。
+腾讯云官方的团队级 Agent 记忆中枢：把对话、文档、代码沉淀成可流通的资产，Skill 会被提炼成带版本、触及边界与验证规则的可复用单元。
 
 - 亮点：符号化短期记忆（把冗长工具日志压成 Mermaid 符号，省 token）+ 分层长期记忆；npm 包 `@tencentdb-agent-memory/memory-tencentdb`，MIT。
 - 链接：https://github.com/TencentCloud/TencentDB-Agent-Memory
@@ -395,7 +395,7 @@ Anthropic 官方维护的社区插件市场只读镜像：`.claude-plugin/market
 ### garrytan/gstack — 145,658 ★
 YC 总裁 Garry Tan 开源的一套「让 agent 写的代码敢上线」技能组：`/office-hours` 先懋你的方案、`/review` 读 diff 找生产级 bug、QA 真开浏览器。
 
-- 亮点：`/gstack-ship` 一次跑完评审面板 + 测试 + 提 PR；作者公开对照实验（30 个植入 bug 的真实 PR，90 次）：评审面板抓到 78.9%，单次通读只有 42.9%。
+- 亮点：`/gstack-ship` 一次跑完评审面板 + 测试 + 提 PR；作者公开对照实验（29 个植入 bug 的真实 PR，90 次）：评审面板抓到 78.9%，单次通读只有 42.9%。
 - 链接：https://github.com/garrytan/gstack
 - 收录：2026-12-08
 - 更新：2026-12-25
@@ -488,7 +488,7 @@ AWS 官方 AI-DLC（AI-Driven Development Life Cycle）：一套 harness 无关�
 - 更新：2026-12-25
 
 ### K-Dense-AI/scientific-agent-skills — 61,650 ★
-面向科研的 Agent Skills 库，把任意编码 agent 变成「AI 科学家」，官方称已有 25 万+ 科研用户。
+面向科研的 Agent Skills 库，把编码 agent 变成「AI 科学家」，官方称已有 25 万+ 科研用户。
 
 - 亮点：机构账号维护，覆盖文献、数据、实验流程等科研场景；近 30 天持续提交。
 - 链接：https://github.com/K-Dense-AI/scientific-agent-skills
@@ -639,7 +639,7 @@ VoltAgent 维护的 OpenClaw 技能索引：从 ClawHub 官方技能市场的 6,
 - 更新：2026-12-25
 
 ### MengTo/Skills — 13,818 ★
-DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个 SKILL.md 对应一个真实上线过的页面或场景，交给 Codex、Claude Code、Cursor 复刻同款。
+DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个 SKILL.md 对应一个真实上线过的页面或场景，交给 Claude Code、Cursor 复刻同款。
 
 - 亮点：技能从 Exuvia、Folvra、Saltmere 等已上线作品反推，README 表格写明每件作品用的模型与档位（如 GPT-6.2 Astra Extra High），可对照复现；2026-12-21 仍在提交。
 - 注意：偏视觉前端与 3D 交互，后端 / 数据类任务用不上；效果吃模型档位，换到低配模型落差明显。
@@ -650,8 +650,8 @@ DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个
 ### Leonxlnx/cinetic — 11,969 ★
 给编码 agent 的动效设计技能 Cinetic Studio（v3.0.0）：给一段发布 / 功能演示的 brief，agent 写脚本、做动画、卡点配乐并检查导出，交付影片加可改的代码。
 
-- 亮点：`npx skills add Leonxlnx/cinetic --skill cinetic-studio` 一条命令装；同时提供 Codex 与 Claude Code 插件，内置 Remotion 套件；官网那支 60 秒宣传片本身就是用它做的。
-- 注意：产物是 Remotion 代码工程，交付环境要能跑 Node 渲染链；节奏与镜头仍需人工把关，别指望一遍成片。
+- 亮点：`npx skills add Leonxlnx/cinetic --skill cinetic-studio` 一条命令装；同时提供 Codex与 Claude Code 插件，内置 Remotion 套件；官网那支 60 秒宣传片本身就是用它做的。
+- 注意：产物是 Remotion 工程，交付环境要能跑 Node 渲染链；节奏与镜头仍需人工把关，别指望一遍成片。
 - 链接：https://github.com/Leonxlnx/cinetic
 - 收录：2026-12-24
 - 更新：2026-12-25
@@ -659,19 +659,11 @@ DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个
 
 ## 单点能力 skill
 
-### lonely-dance-lab/viral-topic-distill — 717 ★
-「爆款选题蒸馏」：抓取 YouTube、TikTok、Reddit（可选 X / 小红书 / 抖音）某赛道的爆款、对标频道与热评，按这些数据出 10 个带依据的选题；同时给网页工作台与 Agent skill 两种用法。
-
-- 亮点：中文项目、输出本地报告；免费源每小时 50 次、每天 200 次额度，一次完整搜集约 10–20 次调用；付费源在开跑前就显示预计花费（小红书每关键词约 $0.01、抖音约 $0.01、X 每账号 50 条约 $0.00025）；看中的爆款粘链接还能复刻同款。
-- 注意：数据与选题都走 Monid 接口，要自备 Key；「出选题」调用 Monid 上的 Gemini 接口，单价以后台扣费为准；选题只是候选，仍需人工判断能不能做。
-- 链接：https://github.com/lonely-dance-lab/viral-topic-distill
-- 收录：2026-12-26
-
 ### Vincentwei1021/video-shotcraft — 28,816 ★
 给 Claude Code / Codex 的「代码出片」技能：用 Remotion 把产品与脚本渲染成电影感、可逐帧改的商业宣传片，README 附 124 个镜头配方卡，Apache-2.0。
 
-- 亮点：成片就是代码，改文案、换镜头、调节奏都是改文件，不用重跑视频模型；官网有画廊实时预览、六语 README；12-24 仍有提交。
-- 注意：Remotion 渲染吃 CPU、需 Node 环境；配方卡是镜头模板、不含素材，实拍人物要自己提供。
+- 亮点：成片就是代码，改文案、改镜头、调节奏都是改文件，不用重跑视频模型；官网有画廊实时预览、六语 README；12-24 仍有提交。
+- 注意：Remotion 渲染吃 CPU、需 Node 环境；配方卡是镜头模板、不包素材，实拍人物要自己提供。
 - 链接：https://github.com/Vincentwei1021/video-shotcraft
 - 收录：2026-12-25
 
@@ -686,7 +678,7 @@ DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个
 ### teng-lin/notebooklm-py — 20,650 ★
 Google Gemini Notebook（原 NotebookLM）的非官方 Python API + agent skill：CLI、Python 与 Claude Code / Codex / OpenClaw 都能驱动它，包括网页 UI 没暴露的能力。
 
-- 亮点：MIT、PyPI 发版、带 CI 与测试徽章；2026-07 官方把 NotebookLM 更名 Gemini Notebook 后包名不变、旧链接自动跳转，仍驱动同一服务；Trendshift 收录。
+- 亮点：MIT、PyPI 发行、带 CI 与测试徽章；2026-07 官方把 NotebookLM 更名 Gemini Notebook 后包名不变、旧链接自动跳转，仍驱动同一服务；Trendshift 收录。
 - 注意：非官方实现，依赖 Google 账号登录态，产品一改就可能失效；账号风控与使用条款风险自担。
 - 链接：https://github.com/teng-lin/notebooklm-py
 - 收录：2026-12-25
@@ -722,7 +714,7 @@ Google Gemini Notebook（原 NotebookLM）的非官方 Python API + agent skill�
 把一次成功的 Claude Code / Codex 会话蒸馏成「开放权重模型也能照做」的 skill，而不是只留一段聊天记录。
 
 - 亮点：输入是完整 session，输出是可复现任务的技能文件，正对「自研模型拿不到 Claude 手感」这个落差；代码量小、结构易读，适合当蒸馏模板。
-- 注意：11-21 建库后当日即停更，已贴到 30 天活跃线；蒸馏质量取决于原会话是否干净，当参考模板而非成熟工具链。
+- 注意：11-21 建库后当日即停更，已到 30 天活跃线；蒸馏质量取决于原会话是否干净，当参考模板而非成熟工具链。
 - 链接：https://github.com/sybil-solutions/skill-distill
 - 收录：2026-12-20
 - 更新：2026-12-25
@@ -1041,7 +1033,7 @@ Claude Code 的开源 SEO 审计插件：30 个子技能 + 20 个专家 agent，
 
 ## 候选待观察
 ### microsoft/FreeHand — 14,378 ★
-微软官方 11-17 开源的 agent harness：把「苦教训」用在脚手架本身——只留一个 bash 工具、约 200 词提示词、让模型自己管上下文，另配上下文 / 成本 / 时间三块表。
+微软官方 11-17 开源的 agent harness：把「苦教训」用在脚手架本身——只用一个 bash 工具、约 200 词提示词、让模型自己管上下文，另配上下文 / 成本 / 时间三块表。
 
 - 亮点：官方一手的反向实验，主张预设工作流帮弱模型、却拖住前沿模型；12-18 仍在提交，可当作「少即是多」的对照实现。
 - 注意：形态是终端 agent harness，不是 skill 本体，放此仅作观察；要接 Claude Code 的 skill 体系需另配。
@@ -1072,6 +1064,6 @@ WebGL2 的 Live2D 虚拟形象工作室：本地人脸追踪、物理、角色�
 - 亮点：12-14 仍在更新；把「角色一致性」做成一整套前端 + skill 的组合，适合当虚拟形象的二次开发底座。
 
 - 注意：主体是前端工作室而非纯 skill，skill 侧文档还薄，先进候选待观察。
-- 链接：https://github.com/Misakago/banana-live2d-studio
+- 链接：https://github.com/Misakago/nano-live2d-studio
 - 收录：2026-12-14
 - 更新：2026-12-25
