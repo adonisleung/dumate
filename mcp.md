@@ -5,7 +5,15 @@
 
 ## 官方 server
 
-### modelcontextprotocol/rust-sdk — 4,276 ★
+### google/mcp — 4,803 ★
+Google 官方 MCP 入口仓：一份清单收齐 Google 托管的远程 MCP（BigQuery、Cloud SQL、Bigtable、Spanner、Firestore、GKE、Cloud Run、Cloud Storage、Maps、Security Operations 等），外加开源 server 与部署到 Google Cloud 的指引。
+
+- 亮点：远程 server 由 Google 托管、按端点开关，不必自己搭；开源侧覆盖 Workspace、Firebase、gcloud CLI、Google Analytics、Genmedia（Imagen / Veo）与 MCP Toolbox for Databases；Apache-2.0，12-19 仍有提交。
+- 注意：远程 server 多绑 GCP 项目与 IAM，需先开通对应 API 并授权；仓库只是入口与文档，具体工具清单以各产品文档与 supported-products 页为准。
+- 链接：https://github.com/google/mcp
+- 收录：2026-12-25
+
+### modelcontextprotocol/rust-sdk — 4,277 ★
 MCP 官方 Rust SDK（与社区协作维护）：用 Rust 写 MCP server 与 client，仓库含协议类型、Transport 实现与示例。
 
 - 亮点：官方仓库、12-24 仍有提交；把 JSON-RPC、初始化握手与能力协商这些易错细节收进类型系统，适合要塞进现有 Rust 服务或做单二进制 server 的场景。
@@ -22,7 +30,7 @@ MCP 官方 Skills 扩展（`io.modelcontextprotocol/skills`）的规范仓：SEP
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### awslabs/iam-policy-autopilot — 513 ★
+### awslabs/iam-policy-autopilot — 512 ★
 AWS 官方开源的 IAM 策略静态分析工具，CLI 与 MCP server 双形态，让编码 agent 直接产出可迭代的最小权限策略基线。
 
 - 亮点：官方维护，读代码推断所需 IAM action 再生成可改的基线策略；对"agent 图省事给 `*:*`"这类事故是硬约束。
@@ -31,7 +39,7 @@ AWS 官方开源的 IAM 策略静态分析工具，CLI 与 MCP server 双形态�
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### modelcontextprotocol/mcpb — 2,203 ★
+### modelcontextprotocol/mcpb — 2,204 ★
 MCP 官方的 Desktop Extensions 格式与 CLI（`.mcpb` 包）：把本地 MCP server 打成一键双击安装的桌面扩展。
 
 - 亮点：省掉"改 JSON 配置 + 填绝对路径"的安装环节，适合把自建 server 分发给不写代码的同事。
@@ -40,7 +48,7 @@ MCP 官方的 Desktop Extensions 格式与 CLI（`.mcpb` 包）：把本地 MCP 
 - 收录：2026-12-15
 - 更新：2026-12-25
 
-### microsoft/playwright-mcp — 41,421 ★
+### microsoft/playwright-mcp — 41,451 ★
 微软官方浏览器自动化 MCP，让 agent 真实操作网页而不是"想象网页"。
 
 - 适用：抓取、表单填写、页面回归验证。
@@ -48,7 +56,7 @@ MCP 官方的 Desktop Extensions 格式与 CLI（`.mcpb` 包）：把本地 MCP 
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### awslabs/mcp — 10,062 ★
+### awslabs/mcp — 10,063 ★
 AWS 官方 MCP servers 集合，覆盖文档、成本、基础设施等。
 
 - 状态：持续更新（当日有提交）。
@@ -56,7 +64,7 @@ AWS 官方 MCP servers 集合，覆盖文档、成本、基础设施等。
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### ChromeDevTools/chrome-devtools-mcp — 64,563 ★
+### ChromeDevTools/chrome-devtools-mcp — 64,683 ★
 Chrome DevTools 团队的官方 MCP：把 Performance 面板、网络请求、控制台、堆快照暴露给编码 agent。
 
 - 亮点：性能剖析和页面回归从"看截图猜"变成可读的 trace 与请求记录；调试真实浏览器而不是模拟环境。
@@ -64,7 +72,7 @@ Chrome DevTools 团队的官方 MCP：把 Performance 面板、网络请求、�
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### github/github-mcp-server — 35,503 ★
+### github/github-mcp-server — 35,535 ★
 GitHub 官方 MCP server：仓库、Issue、PR、代码搜索全流程。
 
 - 亮点：官方维护，工具按 toolsets 分组，可开只读模式收紧权限；本仓库的每日写入即用它完成。
@@ -80,7 +88,7 @@ MCP 官方 Python SDK，写 server / client 的参考实现。
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### modelcontextprotocol/servers — 93,148 ★
+### modelcontextprotocol/servers — 93,168 ★
 MCP 官方参考 servers 仓库：filesystem、git、fetch、memory、time 等基础 server 的规范实现。
 
 - 亮点：写自己的 server 前先读这里的实现——工具定义、错误处理、传输层都贴着规范走；官方维护。
@@ -88,7 +96,7 @@ MCP 官方参考 servers 仓库：filesystem、git、fetch、memory、time 等�
 - 收录：2026-11-27
 - 更新：2026-12-25
 
-### googleapis/mcp-toolbox — 17,355 ★
+### googleapis/mcp-toolbox — 17,361 ★
 Google 官方开源的数据库 MCP server（原 genai-toolbox，已正式改名）：把 agent 直接连到企业数据库。
 
 - 亮点：两种用法——开箱即用的通用工具（`list_tables`、`execute_sql`）可直接接 Gemini CLI、Antigravity、Claude Code、Codex；也能当自建工具框架，内置连接池、IAM 鉴权与 OpenTelemetry 观测。
@@ -116,7 +124,7 @@ Prefect 官方维护的 MCP 应用框架：装饰器定义工具，schema、参�
 - 收录：2026-11-29
 - 更新：2026-12-25
 
-### apify/apify-mcp-server — 22,214 ★
+### apify/apify-mcp-server — 22,421 ★
 Apify 官方 MCP server：一次接入就能让 agent 调用 Apify Store 上数千个现成 Actor，做抓取、数据提取、SERP 监控与浏览器自动化。
 
 - 亮点：agent 可以先查某个 Actor 的输入字段与价格再决定跑哪个；支持 OAuth 托管与本地 stdio 两种接法。
@@ -125,7 +133,7 @@ Apify 官方 MCP server：一次接入就能让 agent 调用 Apify Store 上数�
 - 收录：2026-11-29
 - 更新：2026-12-25
 
-### cloudflare/mcp — 1,305 ★
+### cloudflare/mcp — 1,308 ★
 Cloudflare 官方 MCP server：用一个极省 token 的入口覆盖整个 Cloudflare API，2500 个端点压到约 1 千 token。
 
 - 亮点：走 Code Mode 思路——只暴露 3 个工具，让模型写代码去调 API；托管端点是 `https://mcp.cloudflare.com/mcp`。
@@ -145,7 +153,7 @@ Vercel 官方的 Next.js DevTools MCP：把正在跑的 Next.js 16+ dev server �
 - 收录：2026-11-30
 - 更新：2026-12-25
 
-### modelcontextprotocol/registry — 7,596 ★
+### modelcontextprotocol/registry — 7,600 ★
 MCP 官方注册表服务，相当于 MCP server 的「应用商店」：客户端从这里拉取可发现、可信任的 server 列表。
 
 - 亮点：Registry API 已 freeze 到 v0.1；发布走 `mcp-publisher` CLI 与 server.json，发布时与每日扫描都接 OSV.dev 恶意包检查。
@@ -154,7 +162,7 @@ MCP 官方注册表服务，相当于 MCP server 的「应用商店」：客户�
 - 收录：2026-12-01
 - 更新：2026-12-25
 
-### modelcontextprotocol/ext-apps — 3,287 ★
+### modelcontextprotocol/ext-apps — 3,292 ★
 MCP Apps 官方规范与 SDK：让 MCP server 返回可在对话里内联渲染的交互 UI（图表、表单、看板、播放器）。
 
 - 亮点：一套 UI 在 Claude、ChatGPT 等兼容宿主通用；npm 包 `@modelcontextprotocol/ext-apps`，Apache-2.0。
@@ -172,7 +180,7 @@ Firecrawl 官方 MCP server：把 search、scrape、crawl、map、extract 这些
 - 收录：2026-12-03
 - 更新：2026-12-25
 
-### apache/gravitino — 3,521 ★
+### apache/gravitino — 3,522 ★
 Apache Gravitino 官方博客公布的 MCP Gateway 0.1.0（首个版本）：给一堆 MCP server 加一个统一入口，人登录一次，身份就被带到后面每个 server。
 
 - 亮点：一次 OAuth 登录，按 server 分别下发调用方自己的 token、RFC 8693 token exchange 或 Entra ID on-behalf-of；管理员在一处决定谁能用哪个 server。
@@ -181,7 +189,7 @@ Apache Gravitino 官方博客公布的 MCP Gateway 0.1.0（首个版本）：给
 - 收录：2026-12-03
 - 更新：2026-12-25
 
-### exa-labs/exa-mcp-server — 5,370 ★
+### exa-labs/exa-mcp-server — 5,372 ★
 Exa 官方 MCP server：把语义搜索与网页抓取交给 agent，拿到的是可选正文、可直接引用的结果。
 
 - 亮点：官方维护、跟 Exa API 同步升级；检索按语义而非关键词，MIT。
@@ -364,6 +372,22 @@ AWS 官方威胁建模 MCP：把 STRIDE 流程拆成阶段状态机，含业务�
 - 更新：2026-12-25
 
 ## 垂直领域
+
+### wonderwhy-er/DesktopCommanderMCP — 10,692 ★
+桌面级「终端 + 文件」MCP server：在 MCP Filesystem Server 之上补搜索与替换式编辑，能跑长任务命令、管进程，并带文件预览与 Markdown 编辑 UI。
+
+- 亮点：不吃 API token，直接用宿主客户端的订阅额度；npm 周下载量与 Smithery / Archestra 目录评分可查，12-24 仍有提交，MIT。
+- 注意：等于把终端与文件系统交给模型，务必限定允许目录与命令白名单，别在存有生产凭据的机器上直接开；open issue 400+，踩坑先搜 issue。
+- 链接：https://github.com/wonderwhy-er/DesktopCommanderMCP
+- 收录：2026-12-25
+
+### 21st-dev/magic-mcp — 7,240 ★
+21st.dev 的「设计手感」MCP：让 agent 先找真实 UI 组件与源码、给出候选方案，再回头检查自己写出来的界面。
+
+- 亮点：把「让 agent 有品味」做成可调用工具，前端与原型场景直接受益；老包 `@21st-dev/magic` 仍以兼容代理形式转发到新的 21st MCP，旧配置不用改。
+- 注意：官方已把能力收进 21st CLI（21st.dev/mcp），新装建议走新入口；组件库与站点强绑定，离线不可用。
+- 链接：https://github.com/21st-dev/magic-mcp
+- 收录：2026-12-25
 
 ### mirabase/mirabase — 1,292 ★
 开源上下文系统（Apache-2.0）：Context Compiler 把版本化文件、可检索知识与长期记忆压成一份带引用、按 token 预算的任务上下文包，引擎在 `/mcp` 直接提供 Streamable HTTP MCP server。
