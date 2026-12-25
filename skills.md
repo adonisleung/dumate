@@ -6,7 +6,31 @@
 
 ## 官方与高星
 
-### cathrynlavery/diagram-design — 83,897 ★
+### cloudflare/skills — 3,779 ★
+Cloudflare 官方 Agent Skills 集合：教 agent 在 Workers、Agents SDK 与整个 Cloudflare 开发者平台上动手，同一仓库同时充任 Codex / Claude Code / VS Code / Cursor 的插件市场源。
+
+- 亮点：一次把「Cloudflare 知识 + Cloudflare MCP server」装进 agent，`npx skills add`、`/plugin marketplace add cloudflare/skills`、Codex marketplace 三条通道都能装；Apache-2.0，12-17 仍有提交。
+- 注意：内容偏平台构建（Workers、D1、R2、Agents SDK），不做 Cloudflare 部署的项目装了用不上；插件形态与纯 SKILL.md 形态在不同工具里装法不同，别混装。
+- 链接：https://github.com/cloudflare/skills
+- 收录：2026-12-25
+
+### microsoft/hve-core — 1,710 ★
+微软 HVE（Hypervelocity Engineering）核心包：按 Agent Plugins 规范把 instructions / prompts / agents / skills 编进 `plugins/` 目录，v4.0.0 起可从 VS Code 市场、VSIX 与 GitHub Release 安装。
+
+- 亮点：官方维护，仓库自带 OpenSSF Scorecard、CodeQL 与依赖审查流水线，另有独立文档站（microsoft.github.io/hve-core）；把 RPI（Research-Plan-Implement）这类工程流程固化成可安装组件，适合团队统一 agent 行为。
+- 注意：定位是给微软 / Azure 技术栈加工程护栏，非微软栈收益有限；4.0 改了包与 prompt 目录结构，旧包升级要照 Migration Guide 走。
+- 链接：https://github.com/microsoft/hve-core
+- 收录：2026-12-25
+
+### KKKKhazix/khazix-skills — 24,663 ★
+数字生命卡兹克开源的 7 个自用 AI Skill 合集：agent-cast（把本机其它模型叫来一起出方案 / 审改动）、leader（把模糊想法问成能跑数小时的目标）、storage-analyzer（整机磁盘扫描与三色分级）、aihot、neat-freak、hv-analysis、khazix-writer。
+
+- 亮点：全中文、遵循 Agent Skills 开放标准，Claude Code / Codex / Cursor 等 40+ agent 可装；每个技能配一篇公众号讲解，作者称在自己项目里跑通一段时间才开源；MIT，12-09 仍有提交。
+- 注意：安装要连整个 skill 文件夹（含配套脚本与参考资料），只复制 SKILL.md 跑不起来；扫盘、联网调研、写文件都需要 agent 有对应权限，纯网页聊天框用不了。
+- 链接：https://github.com/KKKKhazix/khazix-skills
+- 收录：2026-12-25
+
+### cathrynlavery/diagram-design — 83,982 ★
 给编码 agent 的「编辑级图表」技能：把图直接画成自包含的 HTML + SVG，54 种图型，按品牌样式出图。
 
 - 亮点：不用 Mermaid、不靠截图拼贴，产物是单文件可交付；skills.sh 有安装量徽章；12-22 仍在提交。
@@ -15,7 +39,7 @@
 - 收录：2026-12-23
 - 更新：2026-12-25
 
-### awslabs/agent-plugins — 971 ★
+### awslabs/agent-plugins — 972 ★
 AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copilot、Kiro 等装上「架构 → 部署 → 运维 AWS」的插件与技能，遵循 Agent Plugins 规范。
 
 - 亮点：云厂商把自家最佳实践做成 agent 插件而不是散装提示词，装上就能对着真实账号干活；官方 README 同时指明后继方案 Agent Toolkit for AWS（IAM 条件键区分 agent 与人、CloudWatch / CloudTrail 可观测）。
@@ -24,7 +48,7 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 - 收录：2026-12-19
 - 更新：2026-12-25
 
-### microsoft/SkillOpt — 20,284 ★
+### microsoft/SkillOpt — 20,293 ★
 微软官方的 skill 优化器：借训练神经网络的那套（epoch、batch、学习率、验证门控）在文本空间里训练可复用的自然语言 skill，全程不动模型权重，属 AgentOpt 系列（SkillLens / Resource2Skill / EnvOpt / EvalOpt 等）。
 
 - 亮点：把「skill 写得好不好」变成可度量的训练—验证流程，有 arXiv 论文与项目页；MIT，`pip install skillopt` 即可跑，适合对同一个技能反复迭代的团队。
@@ -33,7 +57,7 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### virgiliojr94/book-to-skill — 40,833 ★
+### virgiliojr94/book-to-skill — 40,878 ★
 把技术书、文档文件夹或一批资料编译成一个统一 Agent Skill：产出结构化、可边干活边查的技能，支持 Claude Code、Codex、Copilot CLI、Amp、OpenCode、OpenClaw 等。
 
 - 亮点：输入可以是本地文件、目录或联网检索，生成物带 Search & Read（MCP）层按需取用；1,200+ 测试、已发 v2.0，MIT，文档含简体中文。
@@ -42,7 +66,7 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### OthmanAdi/planning-with-files — 28,781 ★
+### OthmanAdi/planning-with-files — 28,792 ★
 给 coding agent 的「可重开计划」skill：用三个 Markdown 文件记下下一步、这么做的理由、上一次跑过的检查，`/clear` 或上下文重置后能接着干。
 
 - 亮点：专治长任务中途断线——v3.33 起加了写回提醒与六组恢复试验，验收直接对着「上下文重置」这个真实痛点做。
@@ -51,7 +75,7 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### microsoft/apm — 4,650 ★
+### microsoft/apm — 4,661 ★
 微软官方的 Agent 依赖管理器（Agent Package Manager）：一个 `apm.yml` 清单 + `apm.lock.yaml` 锁文件 + 组织策略，统一管理 skills、plugins、prompts 与 MCP servers。
 
 - 亮点：把 skill/MCP 当依赖管——`apm install` 按各 harness 自己的格式落盘，锁文件记录精确 commit 与每个文件的 SHA-256，换机与 CI 可复现，含传递依赖解析；官方文档在 microsoft.github.io/apm。
@@ -60,7 +84,7 @@ AWS 官方 Agent Plugins 集合：给 Claude Code、Codex、Cursor、GitHub Copi
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### anthropics/k12-teacher-skills — 708 ★
+### anthropics/k12-teacher-skills — 713 ★
 Anthropic 官方与美国 Learning Commons 共建的 K-12 教师技能库，技能与 eval 评分表（rubrics）一起开源。
 
 - 亮点：官方首个面向基础教育的 skills 集合，评测口径随技能一同交付，学校或教研组可按同一标准验收；备课、课堂活动设计这类重复劳动最适合先固化。
@@ -69,7 +93,7 @@ Anthropic 官方与美国 Learning Commons 共建的 K-12 教师技能库，技�
 - 收录：2026-12-16
 - 更新：2026-12-25
 
-### microsoft/skills — 3,369 ★
+### microsoft/skills — 3,375 ★
 微软官方 Agent Skills 仓库：面向 Azure SDK 与 Microsoft AI Foundry 的 175 个技能，外加 custom agents、AGENTS.md 模板与 MCP 配置。
 
 - 亮点：官方维护，自带 eval 流水线（test-harness、Copilot SDK skill-evaluation），技能不是"写完就发"；`npx skills add microsoft/skills` 一行安装，microsoft.github.io/skills 可逐条浏览并一键装。
@@ -78,7 +102,7 @@ Anthropic 官方与美国 Learning Commons 共建的 K-12 教师技能库，技�
 - 收录：2026-12-15
 - 更新：2026-12-25
 
-### anthropics/skills — 211,663 ★
+### anthropics/skills — 212,115 ★
 Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx / xlsx）开源，附 skill 规范与模板。
 
 - 亮点：可直接当作 skill 写法参考；官方维护，兼容性最好。
@@ -86,7 +110,7 @@ Anthropic 官方 Agent Skills 仓库，生产级文档技能（docx / pdf / pptx
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### obra/superpowers — 343,200 ★
+### obra/superpowers — 343,497 ★
 agentic 技能框架与软件开发方法论。
 
 - 亮点：`/brainstorm` → `/write-plan` → `/execute-plan` 三段式，强制先问清需求再动手。
@@ -94,7 +118,7 @@ agentic 技能框架与软件开发方法论。
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### VoltAgent/awesome-agent-skills — 38,536 ★
+### VoltAgent/awesome-agent-skills — 38,558 ★
 1000+ 精选技能目录，人工筛选并标注兼容 Claude Code / Codex / Cursor / Gemini CLI 等。
 
 - 亮点：找技能比翻 GitHub topics 快，适合当索引用。
@@ -102,7 +126,7 @@ agentic 技能框架与软件开发方法论。
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### heygen-com/hyperframes — 113,097 ★
+### heygen-com/hyperframes — 113,614 ★
 HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude Code / Codex 从零重做一条视频。
 
 - 亮点：写 HTML 再渲成 MP4，动效走 GSAP，成片可版本化；Apache-2.0，另有免费 Studio 桌面版。
@@ -110,7 +134,7 @@ HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude C
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### alibaba/open-code-review — 60,769 ★
+### alibaba/open-code-review — 61,056 ★
 阿里开源的代码审查工具：确定性流水线 + LLM Agent 混合架构，精确到行级评论。
 
 - 亮点：内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI / Anthropic 接口，可挂 Claude Code、Codex、Cursor。
@@ -118,7 +142,7 @@ HeyGen 官方开源的 AI 视频编辑器：改自己的素材，或用 Claude C
 - 收录：2026-11-26
 - 更新：2026-12-25
 
-### obsidianmd/obsidian-skills — 59,789 ★
+### obsidianmd/obsidian-skills — 59,877 ★
 Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，以及 Markdown、Bases、JSON Canvas 这些开放格式。
 
 - 亮点：严格按 Agent Skills 规范写，Claude / ChatGPT / Codex / Cursor / Copilot / OpenCode 都能装；Claude Code 里 `claude plugin marketplace add obsidianmd/obsidian-skills` 两行装完，之后 `claude plugin update` 跟着官方升级。
@@ -126,7 +150,7 @@ Obsidian 官方开源的 Agent Skills 集合：让 agent 读写 Obsidian 库，�
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### affaan-m/ECC — 327,973 ★
+### affaan-m/ECC — 328,428 ★
 agent harness 性能优化系统：skills、instincts、memory、安全约束与研究优先的开发流程，一套装到 Claude Code / Codex / OpenCode / Cursor。
 
 - 亮点：以 `ecc@ecc` 插件形态安装，MIT 永久开源，Pro 是面向私有仓库的托管 GitHub App。
@@ -135,7 +159,7 @@ agent harness 性能优化系统：skills、instincts、memory、安全约束与
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### anthropics/claude-plugins-official — 50,509 ★
+### anthropics/claude-plugins-official — 50,582 ★
 Anthropic 官方的 Claude 插件市场与自维护插件仓库，第三方插件的提交入口已统一到 claude.ai/directory/manage。
 
 - 亮点：官方一手渠道，`/plugin install {plugin-name}@claude-plugins-official` 直接装；仓库分 `/plugins`（Anthropic 团队自研）与 `/plugins/example-plugin` 参考实现。
@@ -144,7 +168,7 @@ Anthropic 官方的 Claude 插件市场与自维护插件仓库，第三方插�
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### google-labs-code/stitch-skills — 18,844 ★
+### google-labs-code/stitch-skills — 18,964 ★
 Google Stitch 的 Agent Skills 与插件集，按 Agent Skills 开放标准组织，把「设计稿 → 可运行前端」这一段落进编码 agent。
 
 - 亮点：拆成 stitch-design / stitch-build / stitch-utilities 三个插件，按需要装；Codex、Antigravity、Gemini CLI、Claude Code、Cursor、OpenCode 均支持。
@@ -153,7 +177,7 @@ Google Stitch 的 Agent Skills 与插件集，按 Agent Skills 开放标准组�
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### github/awesome-copilot — 42,399 ★
+### github/awesome-copilot — 42,418 ★
 GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skills、hooks、workflows、plugins，内容由社区贡献。
 
 - 亮点：官网 awesome-copilot.github.com 支持全文检索，另有机器可读的 `llms.txt`；skills 以自包含文件夹交付，与 Agent Skills 结构一致。
@@ -162,7 +186,7 @@ GitHub 官方组织维护的 Copilot 定制合集：agents、instructions、skil
 - 收录：2026-11-28
 - 更新：2026-12-25
 
-### mattpocock/skills — 356,318 ★
+### mattpocock/skills — 357,210 ★
 Matt Pocock 公开的日常工程技能集，口号是「做真工程，不是 vibe coding」：不接管你的流程，每个 skill 都小而可改。
 
 - 亮点：Claude Code 走 `claude plugin install mattpocock-skills@claude-plugins-official` 自动更新，Codex / Copilot / Gemini CLI 各有安装入口。
@@ -171,7 +195,7 @@ Matt Pocock 公开的日常工程技能集，口号是「做真工程，不是 v
 - 收录：2026-11-29
 - 更新：2026-12-25
 
-### EveryInc/compound-engineering-plugin — 26,547 ★
+### EveryInc/compound-engineering-plugin — 26,558 ★
 Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑风暴 → 计划 → 构建 → 评审 → 沉淀」的闭环。
 
 - 亮点：官方团队维护，覆盖 14 个 agent 宿主；`ce-explain` 先问清既有行为与原因、`ce-pov` 给方案倾向。
@@ -180,7 +204,7 @@ Every 官方维护的 Compound Engineering 插件：38 个技能围成「头脑�
 - 收录：2026-11-29
 - 更新：2026-12-25
 
-### anthropics/knowledge-work-plugins — 38,575 ★
+### anthropics/knowledge-work-plugins — 38,604 ★
 Anthropic 官方开源的 Knowledge Work 插件集：11 个按岗位打包的插件，面向 Claude Cowork，同时兼容 Claude Code。
 
 - 亮点：一个插件 = 一套岗位打法，把 skills、连接器、斜杠命令与子 agent 打成一包，接 Slack、Notion、Asana、Linear、Jira、Microsoft 365。
@@ -190,7 +214,7 @@ Anthropic 官方开源的 Knowledge Work 插件集：11 个按岗位打包的插
 - 收录：2026-11-30
 - 更新：2026-12-25
 
-### cloudflare/security-audit-skill — 90,073 ★
+### cloudflare/security-audit-skill — 90,161 ★
 Cloudflare 官方开源的安全审计 skill：把编码 agent 变成安全审计员，六阶段跑完侦察 → 覆盖式排查 → 候选验证 → 结构化输出 → 独立复核 → 中立报告。
 
 - 亮点：就是 Cloudflare 内部漏洞挖掘 harness 的起点版本；每个候选漏洞都交给全新的 verifier 去「证伪」，findings 落成 confirmed / needs_validation / rejected。
@@ -200,7 +224,7 @@ Cloudflare 官方开源的安全审计 skill：把编码 agent 变成安全审�
 - 收录：2026-11-30
 - 更新：2026-12-25
 
-### addyosmani/agent-skills — 126,535 ★
+### addyosmani/agent-skills — 126,682 ★
 Addy Osmani 公开的工程技能集：25 个技能 + 9 个斜杠命令，把「定义 → 计划 → 构建 → 验证 → 审查 → 发布」做成一条可执行流水线。
 
 - 亮点：`/spec` `/plan` `/build` `/test` `/review` `/ship` 首尾相接，技能也会按任务自动触发。
@@ -210,7 +234,7 @@ Addy Osmani 公开的工程技能集：25 个技能 + 9 个斜杠命令，把「
 - 收录：2026-11-30
 - 更新：2026-12-25
 
-### google/skills — 27,366 ★
+### google/skills — 27,626 ★
 Google 官方 Agent Skills 仓库，把 Google Cloud 及各产品线的操作整理成可安装技能，`npx skills add google/skills` 一条命令装进 Claude Code / Codex / Cursor。
 
 - 亮点：13 个分类覆盖上手 Google Cloud、AI/ML、基础设施、数据库与分析、开发工具、安全与身份等；官方维护并提供 `npx skills update` 升级与清理。
@@ -219,7 +243,7 @@ Google 官方 Agent Skills 仓库，把 Google Cloud 及各产品线的操作整
 - 收录：2026-12-01
 - 更新：2026-12-25
 
-### google/agents-cli — 6,639 ★
+### google/agents-cli — 6,641 ★
 Google 官方 agents-cli：一套 CLI + 7 个 Agent Skills，把任意编码 agent 变成「在 Gemini 平台上建、评测、部署 agent」的专家。
 
 - 亮点：技能分为工作流、ADK Python API、脚手架、评测方法论（指标、数据集、LLM-as-judge、自适应 rubric）、部署与可观测性；PyPI 包 google-agents-cli。
