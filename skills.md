@@ -2,9 +2,33 @@
 
 > 面向 Claude Code、Codex、Cursor 等编码 agent 的 Skill 与插件仓库。
 > 维护：每天 06:30 / 18:30 增量追加，已收录条目不再重复写入。
-> Star 为最近一次采集值（2026-12-25 或之后），本轮刷新项标注「更新：2026-12-26」。
+> Star 为最近一次采集值（2026-12-25 或之后），本轮新增条目为 2026-12-28 采集值；既有条目本轮未批量重刷，沿用旧值。
 
 ## 官方与高星
+
+### android/skills — 11,187 ★
+Google Android 团队官方的 Agent Skills 仓库：只把「评测里 LLM 做得不好」的 Android 任务写成 SKILL.md，覆盖 AGP 9 迁移、CameraX、Compose、性能、Play、安全、测试、车机、Wear、XR 等。
+
+- 亮点：官方一手、Apache-2.0，明确「Jetpack Compose 基础这类模型已经擅长的先不做」，所以技能都冲着真实短板去；用 Android CLI 安装（`android skills add <name>`），文档在 developer.android.com/tools/agents/android-skills，也可在 Android Studio 的 Gemini 里直接用；12-24 仍有提交。
+- 注意：当前不接受公开贡献，只能提 issue 申请；只服务 Android 技术栈，跨栈项目装了多半用不上。
+- 链接：https://github.com/android/skills
+- 收录：2026-12-28
+
+### unitreerobotics/unitree_robotskills — 381 ★
+宇树（Unitree）官方的机器人 Skill 库：16 个「SKILL.md + 代码工具」把 R1-D / R1-7a / G1-D 接给 Codex、Claude Code、DeepSeek-Harness 等 agent，不采数据、不训模型。
+
+- 亮点：官方一手、Apache-2.0；任务含导航、画画、下中国象棋、五子棋、做三明治、整理卧室 / 会议室 / 洗手台、微波炉热面包、叠衣服、分拣马克笔；`git sparse-checkout` 可只取需要的技能；供组合的模型含 GPT6-Astra、Claude Fable 5.2、DeepSeek 4.1 Flash、Gemini4-Neon。
+- 注意：部分家用技能的 R1-D 真机全量验证尚未完成，演示视频有加速与剪辑；操作实体机器人有物理风险，测试时保持急停可达。
+- 链接：https://github.com/unitreerobotics/unitree_robotskills
+- 收录：2026-12-28
+
+### googlecreativelab/agent-skills — 285 ★
+Google Creative Lab 开源的 Agent Skills 仓库，首个合集 GemJam：8 个技能把音乐理论、记谱、MIDI 与 Web Audio 拆成 agent 能读的 SKILL.md、参考文档与脚本，用来搭浏览器音乐应用。
+
+- 亮点：官方 Creative Lab 出品、Apache-2.0；覆盖拍点级音乐数据与调性识别、VexFlow 乐谱、钢琴卷帘、Web Audio 合成与走带、键盘 / MIDI 输入、演奏打分、Gemini 生成练习与录音和声分析，技能可自由组合；12-22 官方在 X 公布、12-14 仍有提交。
+- 注意：仓库只授予代码与技能文档，不授予第三方歌曲 / 乐谱 / MIDI / 录音的权利；示例应用的 Gemini 功能要自备 GEMINI_API_KEY 与额度。
+- 链接：https://github.com/googlecreativelab/agent-skills
+- 收录：2026-12-28
 
 ### google-gemini/demolab — 10,145 ★
 Gemini 团队开源的「demo 配方」技能库：4 个技能把 Gemini 模型演示里用到的检索、前端设计、2.5D 视差与信息图做法做成可安装的 Agent Skills。
