@@ -372,6 +372,30 @@ AWS 官方威胁建模 MCP：把 STRIDE 流程拆成阶段状态机，含业务�
 - 收录：2026-12-22
 - 更新：2026-12-25
 
+### makenotion/notion-mcp-server — 4,762 ★
+Notion 官方 MCP Server：让 agent 通过 Notion API 检索、读取与写入页面和数据库，把团队知识库接进编码 agent。
+
+- 亮点：Notion 团队官方维护、MIT，12-18 仍在提交；走 Notion integration 授权，能力边界由被共享的页面决定，比自建抓取脚本更容易控权限。
+- 注意：只能访问显式共享给该 integration 的页面与数据库，没共享的一律看不见；写入类工具默认可用，接生产知识库前先收窄 token 权限、先在测试库跑一遍。
+- 链接：https://github.com/makenotion/notion-mcp-server
+- 收录：2026-12-27
+
+### cloudflare/mcp-server-cloudflare — 4,558 ★
+Cloudflare 官方按产品拆分的远程 MCP server 集合：文档检索、容器沙箱、浏览器渲染、DEX 监测、CASB、博客检索、Demo 各一个端点。
+
+- 亮点：官方维护；已全面切到无状态 Streamable HTTP，每个 server 在 `/mcp` 暴露，旧 `/sse` 一律返回 410 并提示新地址；多数 server 有官方托管端点（如 `docs.mcp.cloudflare.com/mcp`、`browser.mcp.cloudflare.com/mcp`），不必自建自托管。
+- 注意：仓库自己说明「跨 Cloudflare API 的广谱访问」应改用 cloudflare/mcp（API MCP Server），本仓库的产品级 server 只覆盖单点能力；AI Gateway、Audit Logs、AutoRAG 三个 server 已列入弃用清单，别新接。
+- 链接：https://github.com/cloudflare/mcp-server-cloudflare
+- 收录：2026-12-27
+
+### matlab/matlab-mcp-server — 2,015 ★
+MathWorks 官方 MATLAB MCP Server：让 AI 应用启动 / 退出 MATLAB、写并运行 MATLAB 代码、检查代码风格与正确性。
+
+- 亮点：官方出品；Claude Code、GitHub Copilot CLI、OpenAI Codex 三种 agent 推荐用官方 Agentic Toolkit Installer 一键配置，其它客户端按 Manual Setup 手动接；README 提供简中版本。
+- 注意：本机必须装有 MATLAB 才可用，非 MATLAB 用户装了是空转；遥测默认开启，介意的话按 README 的 Telemetry 段关掉。
+- 链接：https://github.com/matlab/matlab-mcp-server
+- 收录：2026-12-27
+
 ## 垂直领域
 
 ### hridaya423/kelvin — 1,111 ★
