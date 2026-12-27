@@ -675,7 +675,7 @@ Claude Code 状态栏插件：把上下文占用、速率限制、正在跑的�
 ### Jeffallan/claude-skills — 12,812 ★
 面向全栈开发者的 Claude Code 技能包（71 个专用 skill 以插件形态分发）：一个 marketplace 装成整套「结对程序员」工作流。
 
-- 亮点：MIT，有独立文档站 jeffallan.github.io/claude-skills；`/plugin marketplace add Jeffallan/claude-skills` 后装 `fullstack-dev-skills@fullstack-dev-skills`；v0.7.0 加了 Launcher 接口——`rubric next --json` 列出每个 spec 下一步能做什么、`rubric tickets --json` 导出 GitHub / Jira / Linear / Backlog.md 的任务快照（两者只读、输出走公开 JSON schema），并把 spec 的比对基线钉在切出它的分支上。
+- 亮点：MIT，有独立文档站 jeffallan.github.io/claude-skills；`/plugin marketplace add jeffallan/claude-skills` 后装 `fullstack-dev-skills@fullstack-dev-skills`；v0.7.0 加了 Launcher 接口——`rubric next --json` 列出每个 spec 下一步能做什么、`rubric tickets --json` 导出 GitHub / Jira / Linear / Backlog.md 的任务快照（两者只读、输出走公开 JSON schema），并把 spec 的比对基线钉在切出它的分支上。
 - 注意：装齐 71 个 skill 前先按团队技术栈裁剪，避免无关 skill 抢占触发；spec / 审阅那套流程偏重，个人小改动会觉得绕。
 - 链接：https://github.com/Jeffallan/claude-skills
 - 收录：2026-12-27
