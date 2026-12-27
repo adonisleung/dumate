@@ -4,16 +4,16 @@
 
 每天 **06:30** 与 **18:30**（Asia/Shanghai）自动搜集一次，去重后增量追加到对应分类文件；无新增则不产生提交。
 
-最近更新：2026-12-25 06:30（Asia/Shanghai）
+最近更新：2026-12-27 18:30（Asia/Shanghai）
 
 ## 目录
 
 | 文件 | 内容 | 当前条目 |
 | --- | --- | --- |
-| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 116 |
-| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 112 |
-| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 46 库 + 19 模板 |
-| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 98 |
+| [skills.md](skills.md) | Agent Skill 与插件仓库（官方 / 单点能力 / 候选） | 125 |
+| [mcp.md](mcp.md) | MCP 服务器、垂直领域与调试评测工具 | 121 |
+| [image-prompts.md](image-prompts.md) | 生图提示词库与可复用模板 | 48 库 + 20 模板 |
+| [community.md](community.md) | 小红书、腾讯 SkillHub、国内社区工具 | 100 |
 
 ## 条目格式
 
@@ -25,6 +25,8 @@
 - 国内平台条目为公开文章 / 聚合页的转述，均附原文链接；小红书站内需登录，不做直接抓取。
 
 ## 更新日志
+
+- 2026-12-27 18:30：新增 9 条（skills 3 / mcp 3 / image-prompts 1 / community 2），四类均未超每日 3 条上限，合计 9 条未触达 12 条上限，未使用「官方大发布」例外。本轮未批量刷新既有条目 Star（GitHub 未授权 API 每小时 60 次配额已用于候选核查，ungh.cc 镜像本轮未接入），新增条目 Star 为 2026-12-27 采集值，既有条目保留旧值。skills 三条：jarrodwatts/claude-hud（29,446 星，Claude Code 状态栏插件，常驻显示上下文占用 / 速率限制 / 活跃工具与子代理 / todo 进度）、doorlessai/stickman-video-director（14,489 星，一句话脚本出火柴人动画成片的 Agent Skill，20 套画风、脚本 + 配音 + 字幕 + 音效一条龙）、Jeffallan/claude-skills（12,812 星，71 个全栈专用 skill 以插件市场分发，v0.7.0 加 Launcher 只读 JSON 接口与 spec 基线比对）。mcp 三条均为官方：makenotion/notion-mcp-server（4,762 星）、cloudflare/mcp-server-cloudflare（4,558 星，已全量切无状态 /mcp，旧 /sse 一律返 410）、matlab/matlab-mcp-server（2,015 星，MathWorks 官方，配套 Agentic Toolkit Installer 一键接 Claude Code / Copilot CLI / Codex）。image-prompts 一条：flatkey-ai/awesome-images（757 星，商用图 Prompt 库 + image-buddy CLI，模板用 {{变量}} 占位批量套用；仓库无 LICENSE、出图需付费 API key）。community 两条：8 家券商把 AI 能力做成 Skill 上架「机构 AI 旗舰店」（21 世纪经济报道 12-26，国泰海通「灵犀 Skills」累计服务 8,300 万人次）、腾讯云《AI 一日热点（20261226）》（面壁 MiniCPM-o 5.5 与 OmniAgent-Flow / CPMo-Desktop 两个智能体框架）。另：候选中的 anthropics/oss-scanner（2,166 星）是官方开源仓库安全扫描服务而非 skill 本体、paperclipai/paperclip（124,668 星）是 agent 管理应用，均未按 skills 收录；EvoLinkAI 的 nano-banana-3 提词库已更名为 Awesome-Nano-Banana-3-use-cases-and-prompts-library，按同一项目去重未重复收录。
 
 - 2026-12-25 06:30：新增 14 条（skills 3 / mcp 6 / image-prompts 2 / community 6），其中 mcp 3 条、community 3 条与 image-prompts 2 条是 12-24 两轮已核实但未落地的条目，本轮按原收录日 2026-12-24 并入；本日自身新增为 skills 3 / mcp 3 / community 3 = 9 条，各类均未超每日 3 条上限，未使用「官方大发布」例外。同时刷新 skills 113 条、mcp 105 条、image-prompts 51 条、community 1 条 Star（ungh.cc 取数，全部取到，无「Star 未更新」）。skills 三条：Vincentwei1021/video-shotcraft（28,816 星，Remotion 代码出片的电影感商业宣传片技能，附 124 个镜头配方卡，12-24 有提交）、latent-spaces/brag（24,765 星，一条命令把刚做完的项目变成可分享的发布短片）、teng-lin/notebooklm-py（20,650 星，Gemini Notebook / 原 NotebookLM 的非官方 Python API + agent skill，MIT、PyPI 发版）。mcp 六条：官方 modelcontextprotocol/rust-sdk（4,276 星，补齐 Rust 语言栈）；mirabase/mirabase（上下文编译器 + Streamable HTTP MCP，官方称 LoCoMo 上输入 token 少 82%）、hejingzhouai/geminidock（把 macOS 原生 Gemini.app 封成零弹窗 stdio MCP 子代理）、qybaihe/skyphone（电脑与 Android 手机的语音操作通道，同带 Skill 与 MCP）三条为 12-24 补写；zenbu-labs/terminal-browser（5,491 星，终端里跑真浏览器、agent 与自己共用同一标签页）、Manavarya09/design-extract（5,401 星，`npx designlang` 抓站点设计令牌，带 MCP）。image-prompts 两条：xianyu110/awesome-nanobananapro-prompts（825 星，Nano Banana Pro 中文提示词合集 + 941 条合并案例）、fujc683/awesome-nano-banana-2-prompts（64 星，252 条按 9 类目分组、字段规整）。community 六条：12-24 补写的 JFrog「LeaderboardCoup」（约 1 万个恶意 skill 刷上 skills.sh 热榜、C2 藏在以太坊合约）、中国信通院 × 腾讯云《AI Agent 安全实践指引》解读（Skills / MCP 列入外部组件供应链风险）、抖音 12.22 热点追踪；12-25 新增腾讯 WorkBuddy 首发接入并开源混元 Hy4.1 flash（限免至 2027-01-31）、腾讯 QClaw 12-24 停运而 WorkBuddy 11 月多端访问 1.94 亿次居首（易观数据）、IT之家编译 Claude Code 之父 12 条工作流心得（含自建 verify skill 的建议）。另：本轮把 skills.md 页首采集日与 3 条新增条目的 Star 校正到 12-25 口径；README 目录条目数按实际统计修正（此前 skills / mcp 记数低于实际）。
 - 2026-12-23 18:30：本轮落地 skills 3 / mcp 3（合计 6 条），刷新 skills 107 条、mcp 102 条 Star（ungh.cc 批量取数，251 个仓库全部取到，其中 34 个首轮超时、二次补取成功，无「Star 未更新」残留）。补写的是今早 06:30 轮已核实但只落了 digest 文件的条目：skills 三条 — cathrynlavery/diagram-design（83,449 星，把图表直接画成自包含 HTML + SVG 的 54 种图型技能，12-22 仍在提交）、zhaoxuya520/reverse-skill（46,708 星，中文逆向路由包，把「先判断该用哪套手法」写成路由层）、mukul975/Anthropic-Cybersecurity-Skills（38,022 星，818 条按 34 个安全域分类、映射 ATT&CK / NIST CSF 2.0 的技能，注意非 Anthropic 官方且 12-10 后无提交）；mcp 三条 — Bndrwe/bob（3,016 星，1.16 MB 单文件 3D 建模引擎 + MCP，部件返回几何校验让 agent 自查）、QwinkleTee/fastsh（2,789 星，Windows 常驻命令执行器 MCP，`run_batch` 减少 LLM 往返）、INK-Q/agy-fast（6,178 星，Antigravity 专用 MCP 加速插件）。community 3 条（JFrog「Leaderboard」恶意 skill 冲上 skills.sh 热榜、腾讯云 × 中国信通院 Agent 安全实践指引把 Skills / MCP 列入供应链风险、抖音 12.22 热点追踪）与 image-prompts 的 Star 刷新未能在本轮写入预算内落地，条目原稿在 `digest/2026-12-23-0630.md`，下一轮优先补写；本轮未使用「官方大发布」例外。
