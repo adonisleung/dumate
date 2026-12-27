@@ -448,6 +448,14 @@ Using GPT‑6.3 Astra, make a short launch film like @OpenAI's GPT‑6.3 Astra l
 - 收录：2026-12-21
 - 更新：2026-12-25
 
+### flatkey-ai/awesome-images — 757 ★
+Flatkey 的商用图 Prompt 库 + CLI（Image Buddy）：面向产品图、电商主图、社交广告、头像、App 视觉与海报的可套用模板，一条命令出图而不是停在「给你一段 prompt」。
+
+- 亮点：`npx @flatkey-ai/image-buddy generate --prompt "..."` 直接生成，`render <模板> --var "产品名称=..."` 按变量批量套模板；模板统一用 `{{变量}}` 占位，官方示例 `premium-product-hero` 就给 4 个可替换变量（产品名称 / 品牌调性 / 核心卖点 / 主色）；默认走 Nano Banana，`--model gpt` 才切 GPT Image；12-25 仍在更新，多语言 README（含简中）。
+- 注意：仓库没有 LICENSE 文件，模板的商用与再分发条款要自己确认；出图依赖 Flatkey 付费 API key（新号充 5 美元到 10 美元额度，活动写到 2026-12-31），不是纯本地免费方案；「比官方便宜 20%」是官方自述，下单前自己比价。
+- 链接：https://github.com/flatkey-ai/awesome-images
+- 收录：2026-12-27
+
 ## 可复用模板
 ### 模板 17：七件套公式（Subject → Style → Environment → Lighting → Action → Camera → Texture）
 Claude Banana 主张每条生图提示词按七个固定位置填满，缺哪格补哪格，比堆形容词稳定。下面是 README 里 7-Piece Formula 表的示例值拼成的一整句（英文原句，主体可整体替换）。
@@ -730,7 +738,7 @@ Create a 9:16 high-end multi-character editorial poster about [THEME]. Include 4
 
 原文（直接套用，替换品类与配件描述）：
 
-> 以实拍为准，保持米白直筒杯的高宽比、同色旋盖的厚度和接缝。杯身直立居中，黑色小标正对镜头，杯盖与杯底完整入画。纯白无缝背景，左前方柔光沿杯身拉出一道窄亮带，杯底只留自然接触影。输出 1:1 商品首图，不添加文字、水印或道具。
+> 以实拍为准，保持米白直筒杯的高宽比、同色旋盖的厚度和接缝。杯身直立居中，黑色小标正对镜头，杯盖与杯底完整入画。纯白无缝背景，左前方柔光沿杯身拉出一道窄亮带，杯底只留自然接触影。输出 1:1 商品主图，不添加文字、水印或道具。
 
 - 结构：以实拍为准（锁形）→ 姿态与朝向 → 背景 → 布光与影子 → 输出规格与禁止项。
 - 用法：把「米白直筒杯 / 同色旋盖 / 黑色小标」换成你的品类与特征；要场景图就把背景那句换掉，其余结构保持不动。
