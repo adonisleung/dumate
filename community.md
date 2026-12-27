@@ -675,6 +675,22 @@ Google 12-17 向开发者发布新规：2027-02-01 起，触碰 Gmail、Drive �
 - 链接：https://www.cnblogs.com/itech/p/archive/2026/12/19
 - 收录：2026-12-21
 
+### 8 家券商把 AI 能力做成 Skill 上架「机构 AI 旗舰店」（21 世纪经济报道，2026-12-26）
+多家券商把投研能力封装成 Skill，上架华为小艺、腾讯 SkillHub 等平台；本期 8 家券商入驻「机构 AI 旗舰店」，国泰海通「灵犀 Skills」截至 6 月末累计服务 8,300 万人次。
+
+- 亮点：Skill 作为「金融投研能力」的分发形态已跑出真实调用量，链路是「券商 → SkillHub / 小艺 → 终端用户」，可当作 B 端 Skill 商业化样本。
+- 注意：报道主体是机构 AI 旗舰店与投研工具，未披露 Skill 的实现方式与权限模型；8,300 万人次为券商自述口径，引用时注明来源与统计截止时间。
+- 链接：https://finance.eastmoney.com/a/202612263965108263.html
+- 收录：2026-12-27
+
+### 腾讯云开发者社区《AI 一日热点（20261226）》：OmniAgent-Flow 与 CPMo-Desktop 两个智能体框架
+12-26 日更稿：面壁智能在 TECHDAY 2026 发布全双工全模态模型 MiniCPM-o 5.5（35B，称已在搭载 M4 芯片的 iPad 上跑通本地全双工实时交互），配套推出 OmniAgent-Flow 流式框架与 CPMo-Desktop 桌面智能体框架；同篇另收 OpenAI 为 ChatGPT / Codex 升级声音生成等条目。
+
+- 亮点：官方开发者社区日更，模型、产品、agent 框架混编，适合当每日 agent 侧情报的固定入口；带现场发布信息而非二手转述的部分标注较清楚。
+- 注意：跑分与「本地跑通」均为厂商自述、未给复现条件；OmniAgent-Flow / CPMo-Desktop 是否可直接接入 Claude Code / WorkBuddy 这类 agent 尚无说明，接入前自己验证；同页部分条目为转述，引用应回溯一手来源。
+- 链接：https://developer.cloud.tencent.com/article/2821773
+- 收录：2026-12-27
+
 ## 小红书相关工具
 
 ### 红鸦 AI「小红书图文批量生成与发布」
