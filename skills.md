@@ -656,6 +656,30 @@ DesignCode 作者 Meng To 开源的落地页 / 游戏 / 影片技能集：每个
 - 收录：2026-12-24
 - 更新：2026-12-25
 
+### jarrodwatts/claude-hud — 29,446 ★
+Claude Code 状态栏插件：把上下文占用、速率限制、正在跑的工具与子代理、todo 进度常驻显示在输入框下方，不必反复敲命令去查。
+
+- 亮点：`/plugin marketplace add jarrodwatts/claude-hud` + `/plugin install claude-hud` + `/reload-plugins` 三条命令装完，`/hud` 会自检环境并帮你把 status line 指向 HUD；终端党有等价的 `claude plugin marketplace add` 写法；仓库带中文 README。
+- 注意：要求 Node.js 22.18+，版本低了 `/hud` 会在机器上找更新的 Node 或引导安装；第三方插件默认不自动更新，要到 `/plugin` → Marketplaces 手动 Enable auto-update，否则看到的是旧数据。
+- 链接：https://github.com/jarrodwatts/claude-hud
+- 收录：2026-12-27
+
+### doorlessai/stickman-video-director — 14,489 ★
+把一句话脚本变成火柴人动画成片的 Agent Skill：脚本、配音、字幕、音效一次出，为「无露脸频道」批量产片设计。
+
+- 亮点：MIT；内置 20 种画风模板（黑白经典、极简线稿、现代波普、复古电视、生存惊悚等）；流程是「一条消息 → 确认脚本与预览 → 出片」，Claude Code / Codex 等 agent 可装，省掉 After Effects 与月费 SaaS。
+- 注意：README 定位是批量做无露脸短视频，中文选题要先自测配音与字幕；风格模板是固定的 20 套，换风格要等作者更新或自己改技能文件。
+- 链接：https://github.com/doorlessai/stickman-video-director
+- 收录：2026-12-27
+
+### Jeffallan/claude-skills — 12,812 ★
+面向全栈开发者的 Claude Code 技能包（71 个专用 skill 以插件形态分发）：一个 marketplace 装成整套「结对程序员」工作流。
+
+- 亮点：MIT，有独立文档站 jeffallan.github.io/claude-skills；`/plugin marketplace add Jeffallan/claude-skills` 后装 `fullstack-dev-skills@fullstack-dev-skills`；v0.7.0 加了 Launcher 接口——`rubric next --json` 列出每个 spec 下一步能做什么、`rubric tickets --json` 导出 GitHub / Jira / Linear / Backlog.md 的任务快照（两者只读、输出走公开 JSON schema），并把 spec 的比对基线钉在切出它的分支上。
+- 注意：装齐 71 个 skill 前先按团队技术栈裁剪，避免无关 skill 抢占触发；spec / 审阅那套流程偏重，个人小改动会觉得绕。
+- 链接：https://github.com/Jeffallan/claude-skills
+- 收录：2026-12-27
+
 
 ## 单点能力 skill
 
